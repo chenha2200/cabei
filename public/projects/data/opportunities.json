@@ -1,50 +1,7 @@
 {
-  "generatedAt": "2026-11-27T08:45:48.244Z",
+  "generatedAt": "2026-12-01T16:14:48.490Z",
   "source": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion",
   "opportunities": [
-    {
-      "id": "281",
-      "document": "281",
-      "process": "GTM-ODSJ-2181JUDICIAL-1622-O",
-      "originalTitle": "Construcción Complejo Judicial, municipio de Malacatán, San Marcos.",
-      "title": "聖馬科斯州馬拉卡坦市建築司法綜合體。",
-      "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/281-GTM-ODSJ-2181JUDICIAL-1622-O",
-      "officialSummary": "El Organismo Judicial, a través de la Unidad Especial de Ejecución del Contrato de Préstamo -UEEP-, desea recibir ofertas para la ejecución de las OBRAS consistentes en la Construcción Complejo Judicial, municipio de Malacatán, San Marcos, con el objetivo de mejorar la atención de los usuarios, a través de un edificio propio que reúna las condiciones adecuadas para las gestiones judiciales.",
-      "executor": "Organismo Judicial Guatemala (OJ)",
-      "sourceLanguage": "es",
-      "country": "瓜地馬拉",
-      "industry": "基礎設施與工程",
-      "category": "工程／服務",
-      "method": "國際公開招標／一階段一信封",
-      "originalMethod": "Licitación Pública Internacional-1E-1S-Una etapa - un sobre",
-      "published": "2026-10-14",
-      "deadlineUtc": "2026-12-01T06:00:00.000Z",
-      "deadlineDate": "2026-12-01",
-      "capabilities": [
-        "水利工程",
-        "土木施工",
-        "測量與施工管理"
-      ],
-      "fit": 65,
-      "reason": "台灣相關技術與工程供應鏈可評估；仍須確認在地履約、實績與聯合投標條款。",
-      "noCompanyReason": "暫無經逐案核對的具名台灣廠商；可先評估供應鏈及當地合作通路。",
-      "amount": "未載明",
-      "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
-      "sourceAmount": "9575573.00",
-      "summary": "CABEI 公開採購「聖馬科斯州馬拉卡坦市建築司法綜合體。」。司法機關透過執行貸款合同特別股UEEP希望收到執行OBRAS的提議,該合同由聖馬科斯馬拉卡坦市的複雜司法建築公司組成,目的是提高使用者的注意。 透過符合司法程式適當條件的建築物。",
-      "qualifications": [
-        "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
-      ],
-      "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：司法機關透過執行貸款合同特別股UEEP希望收到執行OBRAS的提議,該合同由聖馬科斯馬拉卡坦市的複雜司法建築公司組成,目的是提高使用者的注意。 透過符合司法程式適當條件的建築物。",
-      "analysisMode": "offline-translation",
-      "documentAccess": "https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=31283454&o=5 Sistema de Información de Contrataciones y Adquisiciones del Estado –GUATECOMPRAS- (www.guatecompras.gt) NOG 31283454",
-      "translationFingerprint": "e8b99fc339338d916c5a8101406751c100e064d4ea38a3b97ba7470d88487a2b",
-      "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
-      "translationVersion": "offline-opus-v2",
-      "translationUpdatedAt": "2026-10-15T00:24:37.259169+00:00",
-      "documentAccessZh": "https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=31283454&o=5 國家採購和採購資訊系統 - GUATECOMPRAS - (www.guatecompras.gt) NOG 31283454",
-      "translationWarnings": []
-    },
     {
       "id": "284",
       "document": "284",
@@ -216,46 +173,44 @@
       "translationWarnings": []
     },
     {
-      "id": "292",
-      "document": "292",
-      "process": "GTM-2026-2230-38875-O",
-      "originalTitle": "Contrato Llave en Mano para el Diseño, Construcción, Equipamiento y Puesta en Marcha del Nuevo Hospital de Cobán, Alta Verapaz (SNIP 336761)",
-      "title": "上韋拉帕斯科萬新醫院設計、建造、裝置和開辦的手鑰匙合同(SNIP 336761)",
-      "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/292-GTM-2026-2230-38875-O",
-      "officialSummary": "Licitación Pública Internacional -Contrato Llave en Mano para el Diseño, Construcción, Equipamiento y Puesta en Marcha del Nuevo Hospital de Cobán, Alta Verapaz (SNIP 336761) -LPI BCIE 2230 01-2026",
-      "executor": "Ministerio de Salud Pública y Asistencia Social (MSPAS)",
+      "id": "304",
+      "document": "304",
+      "process": "SLV-2025-2337-12836-CI",
+      "originalTitle": "Coordinador General. Salario mensual es de: $7,000.00 con IVA, por un período de 3 años.",
+      "title": "總協調員 月薪為:IVA的7,000.00, 為期3年。",
+      "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/304-SLV-2025-2337-12836-CI",
+      "officialSummary": "Contratar los Servicios de Consultoría Individual de un “COORDINADOR GENERAL”, que vele por la efectiva administración, ejecución y liquidación de los Programas Surf City Fase I y Surf City Fase II y la ejecución de los Proyectos correspondientes con base a lo establecido en los Contratos de Préstamos BCIE No. 2337, BCIE No. 2347, y OFID No. 16719P; así como la coordinación de la Unidad Ejecutora, que estará conformada por consultores individuales de diferentes especialidades que garantizarán el cumplimiento y alcance del Programa y de los términos establecidos en los Contratos de Préstamo que financien el Programa.",
+      "executor": "Ministerio de Obras Públicas y de Transporte (MOPT)",
       "sourceLanguage": "es",
-      "country": "瓜地馬拉",
-      "industry": "基礎設施與工程",
-      "category": "工程／服務",
-      "method": "國際公開招標／一階段兩信封",
-      "originalMethod": "Licitación Pública Internacional-1E-2S-Una etapa - dos sobres",
-      "published": "2026-10-30",
+      "country": "薩爾瓦多",
+      "industry": "個人顧問",
+      "category": "個人顧問",
+      "method": "資格比較",
+      "originalMethod": "Comparación de Calificaciones-CC-Comparación de Calificaciones",
+      "published": "2026-12-01",
       "deadlineUtc": "2026-12-15T06:00:00.000Z",
       "deadlineDate": "2026-12-15",
       "capabilities": [
-        "水利工程",
-        "土木施工",
-        "測量與施工管理"
+        "專案顧問"
       ],
-      "fit": 65,
-      "reason": "台灣相關技術與工程供應鏈可評估；仍須確認在地履約、實績與聯合投標條款。",
-      "noCompanyReason": "暫無經逐案核對的具名台灣廠商；可先評估供應鏈及當地合作通路。",
+      "fit": 20,
+      "reason": "本案採購個人顧問，不應以台灣企業名單替代個人資格審查。",
+      "noCompanyReason": "個人顧問或行政職務，需由符合官方條件的個人申請；公司不是直接投標候選。",
       "amount": "未載明",
       "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
-      "sourceAmount": "78920000.00",
-      "summary": "CABEI 公開採購「上韋拉帕斯科萬新醫院設計、建造、裝置和開辦的手鑰匙合同(SNIP 336761)」。【待校訂：分段翻譯】國際公共標書 -- -- 上維拉帕斯科萬新醫院設計、建造、裝置和開辦的手持鑰匙合同 SNIP 336761 ) - LPI BCIE 2230 01-2026",
+      "sourceAmount": "252000.00",
+      "summary": "CABEI 公開採購「總協調員 月薪為:IVA的7,000.00, 為期3年。」。僱用“COORDINADOR GENERAL”個人諮詢服務,以確保對Surf市第一階段和Surf 市一級II方案的有效管理、執行和清算,並根據《公約》的規定執行相應的專案。 【待校訂：分段翻譯】貸款 BCIE 沒有 2337, BCIE 沒有 2347, 與 OFID 沒有 16719 P;以及執行股的協調,執行股將由不同專業的個別顧問組成,以確保該方案的遵守和範圍以及《行動綱領》所規定的條件。 為該方案提供資金的貸款。",
       "qualifications": [
         "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
       ],
-      "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：【待校訂：分段翻譯】國際公共標書 -- -- 上維拉帕斯科萬新醫院設計、建造、裝置和開辦的手持鑰匙合同 SNIP 336761 ) - LPI BCIE 2230 01-2026",
+      "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：僱用“COORDINADOR GENERAL”個人諮詢服務,以確保對Surf市第一階段和Surf 市一級II方案的有效管理、執行和清算,並根據《公約》的規定執行相應的專案。 【待校訂：分段翻譯】貸款 BCIE 沒有 2337, BCIE 沒有 2347, 與 OFID 沒有 16719 P;以及執行股的協調,執行股將由不同專業的個別顧問組成,以確保該方案的遵守和範圍以及《行動綱領》所規定的條件。 為該方案提供資金的貸款。",
       "analysisMode": "offline-translation",
-      "documentAccess": "https://www.guatecompras.gt/ NOG: 32285825 https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=32285825&o=5 En la pestaña: Documentos del Proceso de Contratación En el apartado: Bases, especificaciones generales o términos de referencia",
-      "translationFingerprint": "6dda1b52fb4fac2e73bbac84f200ce4c13cb2ac94012bc1fe4b07e2f10231e2b",
+      "documentAccess": "Solicitar los TDR en la dirección electrónica ucp@mop.gob.sv o descargarlos en el sitio www.comprasal.gob.sv ucp@mop.gob.sv",
+      "translationFingerprint": "673de976a22ad8d9c43ff00fc2af152ed6a1c8e009a9720ba9537bb8a7cfb535",
       "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
       "translationVersion": "offline-opus-v2",
-      "translationUpdatedAt": "2026-10-31T05:55:29.791375+00:00",
-      "documentAccessZh": "【待校訂：分段翻譯】https://www.guatecompras.gt/ NOG : 32285825 https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=32285825&o=5 欄目:採購過程檔案,欄目:基礎、一般規格或職權範圍",
+      "translationUpdatedAt": "2026-12-01T16:15:07.800945+00:00",
+      "documentAccessZh": "在 ucp@mop.gob.sv 的電子郵件地址申請TDR,或在www.comprasal.gob.sv ucp@mop.gob.sv上下載這些地址",
       "translationWarnings": [
         "重要資料檢查未通過，保留原文"
       ]
@@ -301,6 +256,51 @@
       "translationVersion": "offline-opus-v2",
       "translationUpdatedAt": "2026-11-07T06:09:56.111575+00:00",
       "documentAccessZh": "可在以下網址下載:www.honducompras.gob.hn,可在以下網址上下載:http://www.handucompras.gov.hn。",
+      "translationWarnings": [
+        "重要資料檢查未通過，保留原文"
+      ]
+    },
+    {
+      "id": "292",
+      "document": "292",
+      "process": "GTM-2026-2230-38875-O",
+      "originalTitle": "Contrato Llave en Mano para el Diseño, Construcción, Equipamiento y Puesta en Marcha del Nuevo Hospital de Cobán, Alta Verapaz (SNIP 336761)",
+      "title": "上韋拉帕斯科萬新醫院設計、建造、裝置和開辦的手鑰匙合同(SNIP 336761)",
+      "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/292-GTM-2026-2230-38875-O",
+      "officialSummary": "Licitación Pública Internacional -Contrato Llave en Mano para el Diseño, Construcción, Equipamiento y Puesta en Marcha del Nuevo Hospital de Cobán, Alta Verapaz (SNIP 336761) -LPI BCIE 2230 01-2026",
+      "executor": "Ministerio de Salud Pública y Asistencia Social (MSPAS)",
+      "sourceLanguage": "es",
+      "country": "瓜地馬拉",
+      "industry": "基礎設施與工程",
+      "category": "工程／服務",
+      "method": "國際公開招標／一階段兩信封",
+      "originalMethod": "Licitación Pública Internacional-1E-2S-Una etapa - dos sobres",
+      "published": "2026-10-30",
+      "deadlineUtc": "2026-12-18T06:00:00.000Z",
+      "deadlineDate": "2026-12-18",
+      "capabilities": [
+        "水利工程",
+        "土木施工",
+        "測量與施工管理"
+      ],
+      "fit": 65,
+      "reason": "台灣相關技術與工程供應鏈可評估；仍須確認在地履約、實績與聯合投標條款。",
+      "noCompanyReason": "暫無經逐案核對的具名台灣廠商；可先評估供應鏈及當地合作通路。",
+      "amount": "未載明",
+      "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
+      "sourceAmount": "78920000.00",
+      "summary": "CABEI 公開採購「上韋拉帕斯科萬新醫院設計、建造、裝置和開辦的手鑰匙合同(SNIP 336761)」。【待校訂：分段翻譯】國際公共標書 -- -- 上維拉帕斯科萬新醫院設計、建造、裝置和開辦的手持鑰匙合同 SNIP 336761 ) - LPI BCIE 2230 01-2026",
+      "qualifications": [
+        "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
+      ],
+      "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：【待校訂：分段翻譯】國際公共標書 -- -- 上維拉帕斯科萬新醫院設計、建造、裝置和開辦的手持鑰匙合同 SNIP 336761 ) - LPI BCIE 2230 01-2026",
+      "analysisMode": "offline-translation",
+      "documentAccess": "https://www.guatecompras.gt/ NOG: 32285825 https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=32285825&o=5 En la pestaña: Documentos del Proceso de Contratación En el apartado: Bases, especificaciones generales o términos de referencia",
+      "translationFingerprint": "6dda1b52fb4fac2e73bbac84f200ce4c13cb2ac94012bc1fe4b07e2f10231e2b",
+      "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
+      "translationVersion": "offline-opus-v2",
+      "translationUpdatedAt": "2026-10-31T05:55:29.791375+00:00",
+      "documentAccessZh": "【待校訂：分段翻譯】https://www.guatecompras.gt/ NOG : 32285825 https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=32285825&o=5 欄目:採購過程檔案,欄目:基礎、一般規格或職權範圍",
       "translationWarnings": [
         "重要資料檢查未通過，保留原文"
       ]
@@ -570,12 +570,6 @@
     }
   ],
   "officialAttachments": {
-    "281": [
-      {
-        "name": "官方文件取得入口",
-        "url": "https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=31283454&o=5"
-      }
-    ],
     "284": [],
     "285": [],
     "288": [
@@ -621,29 +615,10 @@
         "name": "官方文件取得入口",
         "url": "https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=32901046&o=5"
       }
-    ]
+    ],
+    "304": []
   },
   "taiwanCompanySuggestions": {
-    "281": [
-      {
-        "name": "中華顧問工程司（CECI）",
-        "role": "工程顧問／專案管理",
-        "why": "公共建設、交通、水利與專案管理能力可支援設計審查或工程顧問角色。",
-        "url": "https://www.ceci.org.tw/en/about/our-story.aspx"
-      },
-      {
-        "name": "亞新工程顧問（MAA Group）",
-        "role": "工程與環境顧問",
-        "why": "可評估建築、基礎設施、環境及專案管理工作，並與當地執業團隊合作。",
-        "url": "https://www2.maaconsultants.com/en/about/detail.php?dpid=2"
-      },
-      {
-        "name": "中鼎工程（CTCI）",
-        "role": "EPC／工程整合",
-        "why": "可評估工程整合、機電或環境技術分包；現地施工宜由區域夥伴主導。",
-        "url": "https://www.ctci.com/"
-      }
-    ],
     "284": [],
     "285": [
       {
@@ -782,7 +757,8 @@
         "url": "https://www.iisigroup.com/en/about-en/services/"
       }
     ],
-    "303": []
+    "303": [],
+    "304": []
   },
   "translationCache": {
     "d7c6c88d61deb7c7fa5ea8c96cd982d156f402aab84768a3402841a1eafae561": "【待校訂：分段翻譯】徵聘1名行政助理 CABEI (徵聘一人,在行政股和他的能力範圍內,協助執行股行政主管) 48 月",
@@ -935,6 +911,9 @@
     "cda65a87904b823ec8672a77ab12fa8f572506450e41e60be7a041bf91c12991": "- 透過提供計算機裝置、多媒體、軟體和許可證,加強PCT-II方案協調股的業務和技術能力,以便能夠在BCIE-2237方案的規劃、監測、監測和行政管理方面有效發揮作用。 使工作人員的技術工具現代化和標準化,保證高效能裝置和軟體便於分析技術資訊、編寫報告、監督專案以及管理機構平臺和BCIE。 具備可靠和安全的技術解決辦法,並具有適當的質量標準。",
     "bc605d3d4f510434844a86e738f153194adc34087b6438d5d88399a0de8c5b68": "【待校訂：分段翻譯】- 在網站:www.comprorasal.gob.sv 免費下載。 09:00 小時 26 聯 合 國 2026 直到 23:55 小時 28 一月份的會費 2027. - 公共工程和運輸部從今天起下載www.mop.gob.sv.。 26 聯 合 國 【待校訂：分段翻譯】2026. 要完成透過上述網站的下載程式, 您必須傳送電子郵件到地址 ucp@mop.gob.sv ;透過提供公司名稱、電子郵件和電話號碼進行聯絡,否則程序將無法完成 公共工程和運輸部公共採購股辦公室,Modulo“E”,Plantel La Lechuza Km. 5 1⁄2 Carretera a Santa Tecla對面武裝部隊總參謀部,聖薩爾瓦多,薩爾瓦多,C.A。",
     "166e2e15e482e8f27989f7ea9a0ea1f9e24ac536f2c6be9ce5d64e8d57de6ff2": "社會管理顧問",
-    "8898d7e02b88a84b567febe86826707027fc13d2616d0cf8602307285af750f7": "【待校訂：分段翻譯】公共參與文書,“感興趣的締約方參與計劃”的後續行動 PPPI 段 次 頁 次 UEEP “任何人,只要不反對, BCIE  ( GERGUA-312 / 2024 )."
+    "8898d7e02b88a84b567febe86826707027fc13d2616d0cf8602307285af750f7": "【待校訂：分段翻譯】公共參與文書,“感興趣的締約方參與計劃”的後續行動 PPPI 段 次 頁 次 UEEP “任何人,只要不反對, BCIE  ( GERGUA-312 / 2024 ).",
+    "c4471a5c43edd29810a665a5afbaa35afffa8ec700cba9668d29a2cc33c79b2f": "總協調員 月薪為:IVA的7,000.00, 為期3年。",
+    "edcee6e47f9993be9dde45bb2cac6b7f74ae5527445e78fad43783fadf64e2d2": "僱用“COORDINADOR GENERAL”個人諮詢服務,以確保對Surf市第一階段和Surf 市一級II方案的有效管理、執行和清算,並根據《公約》的規定執行相應的專案。 【待校訂：分段翻譯】貸款 BCIE 沒有 2337, BCIE 沒有 2347, 與 OFID 沒有 16719 P;以及執行股的協調,執行股將由不同專業的個別顧問組成,以確保該方案的遵守和範圍以及《行動綱領》所規定的條件。 為該方案提供資金的貸款。",
+    "5ed9a4c00097f4cc9f01c07683f8408723da3c66b07a1c945ff927991776b9f3": "在 ucp@mop.gob.sv 的電子郵件地址申請TDR,或在www.comprasal.gob.sv ucp@mop.gob.sv上下載這些地址"
   }
 }

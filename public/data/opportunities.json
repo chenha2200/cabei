@@ -1,47 +1,7 @@
 {
-  "generatedAt": "2026-11-27T08:45:47.027Z",
+  "generatedAt": "2026-12-01T16:14:47.723Z",
   "source": "https://www.bcie.org/adquisiciones-institucionales/en-curso",
   "opportunities": [
-    {
-      "id": "160014",
-      "document": "829",
-      "process": "065/2026",
-      "country": "哥斯大黎加",
-      "industry": "設施與一般服務",
-      "category": "服務",
-      "method": "公開詢價",
-      "published": "2026-11-23",
-      "deadlineUtc": "2026-11-30T23:00:00.000Z",
-      "fit": 35,
-      "title": "CABEI建築的專業技術服務監測，維護控制在哥斯大黎加",
-      "ruleTitle": "“Servicios Técnicos Profesionales para el Monitoreo, Control del Mantenimiento del Edificio del BCIE en Costa Rica”",
-      "originalTitle": "065 2026 “Servicios Técnicos Profesionales para el Monitoreo, Control del Mantenimiento del Edificio del BCIE en Costa Rica”",
-      "summary": "CABEI 公開採購「CABEI建築的專業技術服務監測，維護控制在哥斯大黎加」。【待校訂：分段保護翻譯】UNA VEZ APROBADO 機構資訊和 CABEI ( ) CABEI 它是一家多邊發展金融機構，旨在促進中美洲地區的經濟和經濟和社會均衡發展，包括各國。 創始人和非創始人區域國家，照顧並與所有合作夥伴的利益相匹配。 CABEI在1960作為中美洲的融入和發展的財務手臂出現，是Sui Generis組織，因為它在其業務中具有競爭或可能發展的領域的範圍，以及其物件和基礎原則。",
-      "capabilities": [
-        "設施管理"
-      ],
-      "reason": "本案以當地人力及即時履約為主，台灣跨境供應優勢有限。",
-      "caveat": "高度依賴當地人力、許可、勞動法遵與現場管理，不建議台灣廠商單獨投標。",
-      "noCompanyReason": "本案偏重在地人力、語言或現場履約，暫不自動列出台灣直接投標候選；建議先尋找中美洲合格主承包或專業夥伴。",
-      "amount": "未載明",
-      "documentSummary": "【待校訂：分段保護翻譯】UNA VEZ APROBADO 機構資訊和 CABEI ( ) CABEI 它是一家多邊發展金融機構，旨在促進中美洲地區的經濟和經濟和社會均衡發展，包括各國。 創始人和非創始人區域國家，照顧並與所有合作夥伴的利益相匹配。 CABEI在1960作為中美洲的融入和發展的財務手臂出現，是Sui Generis組織，因為它在其業務中具有競爭或可能發展的領域的範圍，以及其物件和基礎原則。 公司必須擁有至少(5)三年在第三方資源管理和供應(outsourcing)的經驗，以滿足所要求的專業資料 1.4.2 具體經驗: 【待校訂：分段保護翻譯】1.6 採購期限 1.6.1 他的 CABEI 承包商將簽訂契約，以 1 1月的 2027 阿爾 31 十二月的 2027, 可每年更新( 12 五年之久(五年之久) 5 (二)年間，與 CABEI 契約主體，由 承包商的表現。 如果交付的貨物和服務不符合契約要求，CABEI將通知契約人，以便在5工作日內進行糾正，並能夠保留支付，直到全部滿足。 描述 評分 RANGOS DE 技術評分 評分 超過 6 年經驗 15 將獲得更大的簽名評",
-      "qualifications": [
-        "支援環境監測器符合環境管理系統(SGA)的ISO 14001:2015認證標準，並支援每年維護認證所需的活動。",
-        "公司必須擁有至少(5)三年在第三方資源管理和供應(outsourcing)的經驗，以滿足所要求的專業資料 1.4.2 具體經驗:",
-        "承包商應當說明、詳細說明和文件提供所需服務的經驗:",
-        "描述 評分 RANGOS DE 技術評分 評分 超過 6 年經驗 15 將獲得更大的簽名評分經驗 超過 5 到 6 年經驗 12 1 15% 15.0% 總體現有 超過 1 到 4 年經驗 5 總體經驗。",
-        "UNA VEZ APROBADO 提議的契約，在那裡 3 經驗或更多 30 經驗證明 2 經驗 25 經驗類似的職業職位與一個(專業 30% 1 年經驗 20 最低 3 經驗在民用工程或類似的專案)。"
-      ],
-      "analysisMode": "offline-translation",
-      "documentUrl": "https://www.bcie.org/api/files/file/UCMFA03891974-Aviso.pdf",
-      "translationFingerprint": "004fbbc3f4b1ae054ec412a32b33d157d7e636637601efbe1a0608312f2058be",
-      "translationModel": "facebook/m2m100_418M (es→zh) + OpenCC s2twp",
-      "translationVersion": "offline-guard-v1",
-      "translationUpdatedAt": "2026-11-24T10:03:41.045627+00:00",
-      "translationWarnings": [
-        "重要資料檢查未通過，保留原文"
-      ]
-    },
     {
       "id": "160016",
       "document": "831",
@@ -308,16 +268,6 @@
         "url": "https://www.bcie.org/api/files/file/UCMFA03882759-068%202026%20T%C3%A9rminos%20de%20Referencia.pdf"
       }
     ],
-    "160014": [
-      {
-        "name": "Aviso.pdf",
-        "url": "https://www.bcie.org/api/files/file/UCMFA03891974-Aviso.pdf"
-      },
-      {
-        "name": "065 2026 Términos de Referencia.pdf",
-        "url": "https://www.bcie.org/api/files/file/UCMFA03891971-065%202026%20T%C3%A9rminos%20de%20Referencia.pdf"
-      }
-    ],
     "160015": [
       {
         "name": "Aviso.pdf",
@@ -376,7 +326,6 @@
         "url": "https://www.ctci.com/"
       }
     ],
-    "160014": [],
     "160015": [],
     "160016": [],
     "161014": [
