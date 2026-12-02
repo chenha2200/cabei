@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T16:14:48.490Z",
+  "generatedAt": "2026-12-02T21:42:25.131Z",
   "source": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion",
   "opportunities": [
     {
@@ -261,6 +261,49 @@
       ]
     },
     {
+      "id": "305",
+      "document": "305",
+      "process": "GTM-2026-2181GOBERNACIÓN-38141-O",
+      "originalTitle": "Construcción y Equipamiento del proyecto denominado \"Construcción Centro de Cumplimiento de Condena para Hombres, ubicado Finca Cuyuta, Lote 218, Masagua, Escuintla\"",
+      "title": "建造和裝置專案,稱為“Construcción Centro de Conplimentación de Convicción para Hombres”,地點為Finca Cuyuta, Rot 218, Masagua,埃斯昆特拉",
+      "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/305-GTM-2026-2181GOBERNACI%C3%93N-38141-O",
+      "officialSummary": "Identificar a los solicitantes que, conforme a los criterios establecidos en el Documento Base de Precalificación, acrediten la capacidad legal, administrativa, técnica y financiera, así como la experiencia requerida para ejecutar la construcción, el equipamiento y la puesta en marcha del Centro de Cumplimiento de Condena para Hombres, ubicado en Finca Cuyuta, Lote 218, Masagua, Escuintla; conforme al Diseño producto de la Fase de Reinversión del citado proyecto y los ajustes derivados de los planos de taller y de la ingeniería de detalle que resulten necesarios para la coordinación y compatibilización entre especialidades.",
+      "executor": "Ministerio de Gobernación (MINGOB)",
+      "sourceLanguage": "es",
+      "country": "瓜地馬拉",
+      "industry": "基礎設施與工程",
+      "category": "工程／服務",
+      "method": "國際公開招標／一階段一信封",
+      "originalMethod": "Licitación Pública Internacional-1E-1S_PRECAL-Una Etapa-Un Sobre con Precalificación",
+      "published": "2026-12-01",
+      "deadlineUtc": "2026-12-16T06:00:00.000Z",
+      "deadlineDate": "2026-12-16",
+      "capabilities": [
+        "水利工程",
+        "土木施工",
+        "測量與施工管理"
+      ],
+      "fit": 65,
+      "reason": "台灣相關技術與工程供應鏈可評估；仍須確認在地履約、實績與聯合投標條款。",
+      "noCompanyReason": "暫無經逐案核對的具名台灣廠商；可先評估供應鏈及當地合作通路。",
+      "amount": "未載明",
+      "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
+      "sourceAmount": "90017114.97",
+      "summary": "CABEI 公開採購「建造和裝置專案,稱為“Construcción Centro de Conplimentación de Convicción para Hombres”,地點為Finca Cuyuta, Rot 218, Masagua,埃斯昆特拉」。確定符合資格預審基本檔案所列標準的申請人,證明具備法律、行政、技術和財務能力,以及具備必要經驗,能夠開展該中心的建設、裝置和啟動工作。 男子定罪,位於埃斯昆特拉州Finca Cuyuta、Lote 218, Masagua;根據上述專案再投資階段的設計產品,以及根據車間計劃和對細節工程進行的調整,這些調整對於協調和 專業之間的相容性。",
+      "qualifications": [
+        "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
+      ],
+      "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：確定符合資格預審基本檔案所列標準的申請人,證明具備法律、行政、技術和財務能力,以及具備必要經驗,能夠開展該中心的建設、裝置和啟動工作。 男子定罪,位於埃斯昆特拉州Finca Cuyuta、Lote 218, Masagua;根據上述專案再投資階段的設計產品,以及根據車間計劃和對細節工程進行的調整,這些調整對於協調和 專業之間的相容性。",
+      "analysisMode": "offline-translation",
+      "documentAccess": "https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=32938640&o=5 www.guatecompras.gt, a través del NOG 32938640",
+      "translationFingerprint": "d87d1dc9804b1b562a9e58e60e3fefac7ec9fd955d33dfdb259e468ca0f70246",
+      "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
+      "translationVersion": "offline-opus-v2",
+      "translationUpdatedAt": "2026-12-02T21:42:43.400920+00:00",
+      "documentAccessZh": "【待校訂：分段翻譯】https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=32938640&o=5 www.guatecompras.gt, 透過 NOG 32938640",
+      "translationWarnings": []
+    },
+    {
       "id": "292",
       "document": "292",
       "process": "GTM-2026-2230-38875-O",
@@ -480,6 +523,94 @@
       ]
     },
     {
+      "id": "306",
+      "document": "306",
+      "process": "SLV-2026-2348-37332-O",
+      "originalTitle": "Construcción de paso a desnivel en intersección del Bulevar Constitución (SAL37N A) y calle La Gloria, distrito de Mejicanos, departamento de San Salvador",
+      "title": "在聖薩爾瓦多省梅吉卡諾斯區《憲法》大道(SAL37N A)和La Gloria街交叉處修建坡道",
+      "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/306-SLV-2026-2348-37332-O",
+      "officialSummary": "Dotar a la intersección del bulevar Constitución y calle La Gloria de una obra de paso para lograr un tránsito continuo, mejorar la conectividad vial, reducir el congestionamiento y los tiempos de traslado de los usuarios.",
+      "executor": "Ministerio de Obras Públicas y de Transporte (MOPT)",
+      "sourceLanguage": "es",
+      "country": "薩爾瓦多",
+      "industry": "基礎設施與工程",
+      "category": "工程／服務",
+      "method": "徵求報價／一階段一信封",
+      "originalMethod": "Solicitud de Ofertas-1E-1S-Una Etapa-Un Sobre",
+      "published": "2026-12-02",
+      "deadlineUtc": "2027-01-18T06:00:00.000Z",
+      "deadlineDate": "2027-01-18",
+      "capabilities": [
+        "水利工程",
+        "土木施工",
+        "測量與施工管理"
+      ],
+      "fit": 65,
+      "reason": "台灣相關技術與工程供應鏈可評估；仍須確認在地履約、實績與聯合投標條款。",
+      "noCompanyReason": "暫無經逐案核對的具名台灣廠商；可先評估供應鏈及當地合作通路。",
+      "amount": "未載明",
+      "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
+      "sourceAmount": "19349882.88",
+      "summary": "CABEI 公開採購「在聖薩爾瓦多省梅吉卡諾斯區《憲法》大道(SAL37N A)和La Gloria街交叉處修建坡道」。向Boulevard Constitucion和Calle La Gloria交匯點提供通行服務,以實現持續過境、改善公路連通性、減少擁擠和使用者轉移時間。",
+      "qualifications": [
+        "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
+      ],
+      "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：向Boulevard Constitucion和Calle La Gloria交匯點提供通行服務,以實現持續過境、改善公路連通性、減少擁擠和使用者轉移時間。",
+      "analysisMode": "offline-translation",
+      "documentAccess": "www.comprasal.gob.sv Oficinas de la UCP del MOPT, ubicadas en Km. 5½ Carretera a Santa Tecla, Plantel La Lechuza, San Salvador",
+      "translationFingerprint": "2f16c969be08faf092a0f3ae2812b4b1c0938afdf1f5993eca983b32ea33d101",
+      "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
+      "translationVersion": "offline-opus-v2",
+      "translationUpdatedAt": "2026-12-02T21:42:50.812634+00:00",
+      "documentAccessZh": "【待校訂：分段翻譯】網址:comprasal.gob.sv UCP 的 MOPT ,位於千米內。 5 1⁄2 聖塔特克拉,聖薩爾瓦多萊丘扎普朗特爾",
+      "translationWarnings": []
+    },
+    {
+      "id": "307",
+      "document": "307",
+      "process": "GTM-ODSJ-2181JUDICIAL-1700-CF",
+      "originalTitle": "Supervisión del Proyecto Construcción Complejo Judicial, municipio de Malacatán, San Marcos.",
+      "title": "監督聖馬科斯馬拉卡坦市司法綜合建設專案。",
+      "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/307-GTM-ODSJ-2181JUDICIAL-1700-CF",
+      "officialSummary": "3.1 Objetivos generales de la consultoría a realizar: contar con una Firma Consultora que pueda prestar los servicios de supervisión, inspección, vigilancia, control y seguimiento de obra desde el punto de vista técnico y administrativo con el objetivo de garantizar la eficiente ejecución de los trabajos para la “Construcción Complejo Judicial, municipio de Malacatán, San Marcos”, a cargo de la Unidad Especial de Ejecución del Contrato de Préstamo -UEEP-, del Organismo Judicial, del Programa de Inversión y Modernización para el Sector Justicia",
+      "executor": "Organismo Judicial Guatemala (OJ)",
+      "sourceLanguage": "es",
+      "country": "瓜地馬拉",
+      "industry": "基礎設施與工程",
+      "category": "顧問服務",
+      "method": "加速公開徵選",
+      "originalMethod": "Concurso Público Acelerado-SBCC-Selección Basada en Calidad y Costo",
+      "published": "2026-12-02",
+      "deadlineUtc": "2027-01-22T06:00:00.000Z",
+      "deadlineDate": "2027-01-22",
+      "capabilities": [
+        "水利工程",
+        "土木施工",
+        "測量與施工管理"
+      ],
+      "fit": 65,
+      "reason": "台灣相關技術與工程供應鏈可評估；仍須確認在地履約、實績與聯合投標條款。",
+      "noCompanyReason": "暫無經逐案核對的具名台灣廠商；可先評估供應鏈及當地合作通路。",
+      "amount": "未載明",
+      "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
+      "sourceAmount": "574535.00",
+      "summary": "CABEI 公開採購「監督聖馬科斯馬拉卡坦市司法綜合建設專案。」。【待校訂：分段翻譯】3.1 擬進行的諮詢的一般目標:設立一個顧問公司,從技術和行政角度監督、檢查、監督、控制和監測工程,以確保高效率地開展這項工作。 【待校訂：分段翻譯】聖馬科斯馬拉卡坦市“Construcción Complejo 司法部門”的工作,負責執行貸款合同特別股 UEEP - 司法部門、司法部門投資和現代化方案",
+      "qualifications": [
+        "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
+      ],
+      "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：【待校訂：分段翻譯】3.1 擬進行的諮詢的一般目標:設立一個顧問公司,從技術和行政角度監督、檢查、監督、控制和監測工程,以確保高效率地開展這項工作。 【待校訂：分段翻譯】聖馬科斯馬拉卡坦市“Construcción Complejo 司法部門”的工作,負責執行貸款合同特別股 UEEP - 司法部門、司法部門投資和現代化方案",
+      "analysisMode": "offline-translation",
+      "documentAccess": "https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=32885598&o=5 https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=32885598&o=5",
+      "translationFingerprint": "e2bd724c05709000de5e0f29f69c72d40c9ef6f4e868aa960ea2aeafb9690743",
+      "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
+      "translationVersion": "offline-opus-v2",
+      "translationUpdatedAt": "2026-12-02T21:43:07.714811+00:00",
+      "documentAccessZh": "https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=32885598&o=5 https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=32885598&o=5",
+      "translationWarnings": [
+        "重要資料檢查未通過，保留原文"
+      ]
+    },
+    {
       "id": "302",
       "document": "302",
       "process": "SLV-2026-2237-34040-B",
@@ -616,7 +747,20 @@
         "url": "https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=32901046&o=5"
       }
     ],
-    "304": []
+    "304": [],
+    "305": [
+      {
+        "name": "官方文件取得入口",
+        "url": "https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=32938640&o=5"
+      }
+    ],
+    "306": [],
+    "307": [
+      {
+        "name": "官方文件取得入口",
+        "url": "https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=32885598&o=5"
+      }
+    ]
   },
   "taiwanCompanySuggestions": {
     "284": [],
@@ -758,7 +902,67 @@
       }
     ],
     "303": [],
-    "304": []
+    "304": [],
+    "305": [
+      {
+        "name": "中華顧問工程司（CECI）",
+        "role": "工程顧問／專案管理",
+        "why": "公共建設、交通、水利與專案管理能力可支援設計審查或工程顧問角色。",
+        "url": "https://www.ceci.org.tw/en/about/our-story.aspx"
+      },
+      {
+        "name": "亞新工程顧問（MAA Group）",
+        "role": "工程與環境顧問",
+        "why": "可評估建築、基礎設施、環境及專案管理工作，並與當地執業團隊合作。",
+        "url": "https://www2.maaconsultants.com/en/about/detail.php?dpid=2"
+      },
+      {
+        "name": "中鼎工程（CTCI）",
+        "role": "EPC／工程整合",
+        "why": "可評估工程整合、機電或環境技術分包；現地施工宜由區域夥伴主導。",
+        "url": "https://www.ctci.com/"
+      }
+    ],
+    "306": [
+      {
+        "name": "中華顧問工程司（CECI）",
+        "role": "工程顧問／專案管理",
+        "why": "公共建設、交通、水利與專案管理能力可支援設計審查或工程顧問角色。",
+        "url": "https://www.ceci.org.tw/en/about/our-story.aspx"
+      },
+      {
+        "name": "亞新工程顧問（MAA Group）",
+        "role": "工程與環境顧問",
+        "why": "可評估建築、基礎設施、環境及專案管理工作，並與當地執業團隊合作。",
+        "url": "https://www2.maaconsultants.com/en/about/detail.php?dpid=2"
+      },
+      {
+        "name": "中鼎工程（CTCI）",
+        "role": "EPC／工程整合",
+        "why": "可評估工程整合、機電或環境技術分包；現地施工宜由區域夥伴主導。",
+        "url": "https://www.ctci.com/"
+      }
+    ],
+    "307": [
+      {
+        "name": "中華顧問工程司（CECI）",
+        "role": "工程顧問／專案管理",
+        "why": "公共建設、交通、水利與專案管理能力可支援設計審查或工程顧問角色。",
+        "url": "https://www.ceci.org.tw/en/about/our-story.aspx"
+      },
+      {
+        "name": "亞新工程顧問（MAA Group）",
+        "role": "工程與環境顧問",
+        "why": "可評估建築、基礎設施、環境及專案管理工作，並與當地執業團隊合作。",
+        "url": "https://www2.maaconsultants.com/en/about/detail.php?dpid=2"
+      },
+      {
+        "name": "中鼎工程（CTCI）",
+        "role": "EPC／工程整合",
+        "why": "可評估工程整合、機電或環境技術分包；現地施工宜由區域夥伴主導。",
+        "url": "https://www.ctci.com/"
+      }
+    ]
   },
   "translationCache": {
     "d7c6c88d61deb7c7fa5ea8c96cd982d156f402aab84768a3402841a1eafae561": "【待校訂：分段翻譯】徵聘1名行政助理 CABEI (徵聘一人,在行政股和他的能力範圍內,協助執行股行政主管) 48 月",
@@ -914,6 +1118,14 @@
     "8898d7e02b88a84b567febe86826707027fc13d2616d0cf8602307285af750f7": "【待校訂：分段翻譯】公共參與文書,“感興趣的締約方參與計劃”的後續行動 PPPI 段 次 頁 次 UEEP “任何人,只要不反對, BCIE  ( GERGUA-312 / 2024 ).",
     "c4471a5c43edd29810a665a5afbaa35afffa8ec700cba9668d29a2cc33c79b2f": "總協調員 月薪為:IVA的7,000.00, 為期3年。",
     "edcee6e47f9993be9dde45bb2cac6b7f74ae5527445e78fad43783fadf64e2d2": "僱用“COORDINADOR GENERAL”個人諮詢服務,以確保對Surf市第一階段和Surf 市一級II方案的有效管理、執行和清算,並根據《公約》的規定執行相應的專案。 【待校訂：分段翻譯】貸款 BCIE 沒有 2337, BCIE 沒有 2347, 與 OFID 沒有 16719 P;以及執行股的協調,執行股將由不同專業的個別顧問組成,以確保該方案的遵守和範圍以及《行動綱領》所規定的條件。 為該方案提供資金的貸款。",
-    "5ed9a4c00097f4cc9f01c07683f8408723da3c66b07a1c945ff927991776b9f3": "在 ucp@mop.gob.sv 的電子郵件地址申請TDR,或在www.comprasal.gob.sv ucp@mop.gob.sv上下載這些地址"
+    "5ed9a4c00097f4cc9f01c07683f8408723da3c66b07a1c945ff927991776b9f3": "在 ucp@mop.gob.sv 的電子郵件地址申請TDR,或在www.comprasal.gob.sv ucp@mop.gob.sv上下載這些地址",
+    "9b0c497ab07e0c59051432854887cc610d9f00ed42b9e8b1657c294a73b564e0": "建造和裝置專案,稱為“Construcción Centro de Conplimentación de Convicción para Hombres”,地點為Finca Cuyuta, Rot 218, Masagua,埃斯昆特拉",
+    "ea97f89da48e1bb27468c6f704ac39c07b1c98a7bc466f1e6928954962bd02c1": "確定符合資格預審基本檔案所列標準的申請人,證明具備法律、行政、技術和財務能力,以及具備必要經驗,能夠開展該中心的建設、裝置和啟動工作。 男子定罪,位於埃斯昆特拉州Finca Cuyuta、Lote 218, Masagua;根據上述專案再投資階段的設計產品,以及根據車間計劃和對細節工程進行的調整,這些調整對於協調和 專業之間的相容性。",
+    "42351cec2598d914cef685cb32bb8ad6651af6467e69e67dcaedc2fec4476b6a": "【待校訂：分段翻譯】https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=32938640&o=5 www.guatecompras.gt, 透過 NOG 32938640",
+    "a29f5da32eb4c82d51c18706a2968d04b4900497451619d4d889726066eb29c4": "在聖薩爾瓦多省梅吉卡諾斯區《憲法》大道(SAL37N A)和La Gloria街交叉處修建坡道",
+    "a74ff41365754f3dc71f3aced7d1463c4a9fcf624bb1aa8dcde169b379aded08": "向Boulevard Constitucion和Calle La Gloria交匯點提供通行服務,以實現持續過境、改善公路連通性、減少擁擠和使用者轉移時間。",
+    "f7623c008786f8b9985a2b3244a2dd68c50e0100f9bc1df7d0f56ea87b01400b": "【待校訂：分段翻譯】網址:comprasal.gob.sv UCP 的 MOPT ,位於千米內。 5 1⁄2 聖塔特克拉,聖薩爾瓦多萊丘扎普朗特爾",
+    "9b1a396ea21abae6eac62ecff2f166c76168c8c7dab73087a36f3229dfe6d8e2": "監督聖馬科斯馬拉卡坦市司法綜合建設專案。",
+    "59013f2f3e7cc6f5cfa765daaa04b3e5094ef61fc61cc83270a8df9e36c1dd68": "【待校訂：分段翻譯】3.1 擬進行的諮詢的一般目標:設立一個顧問公司,從技術和行政角度監督、檢查、監督、控制和監測工程,以確保高效率地開展這項工作。 【待校訂：分段翻譯】聖馬科斯馬拉卡坦市“Construcción Complejo 司法部門”的工作,負責執行貸款合同特別股 UEEP - 司法部門、司法部門投資和現代化方案"
   }
 }

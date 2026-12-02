@@ -1,47 +1,7 @@
 {
-  "generatedAt": "2026-12-01T16:14:47.723Z",
+  "generatedAt": "2026-12-02T21:42:24.629Z",
   "source": "https://www.bcie.org/adquisiciones-institucionales/en-curso",
   "opportunities": [
-    {
-      "id": "160016",
-      "document": "831",
-      "process": "066/2026",
-      "country": "區域／未載明",
-      "industry": "設施與一般服務",
-      "category": "服務",
-      "method": "公開詢價",
-      "published": "2026-11-25",
-      "deadlineUtc": "2026-12-01T23:00:00.000Z",
-      "fit": 35,
-      "title": "機構過程地圖設計與模擬服務",
-      "ruleTitle": "“Servicio de Diseño y Modelamiento del Mapa de Procesos Institucional”",
-      "originalTitle": "066 2026 “Servicio de Diseño y Modelamiento del Mapa de Procesos Institucional”",
-      "summary": "CABEI 公開採購「機構過程地圖設計與模擬服務」。確定過程元件的識別和特徵標準，包括名稱和編碼標準，以及每個過程必須保持的最低屬性，如目標、範圍、輸入、輸出、負責人、客戶和供應商。 提高每個過程的資訊，主要是透過每個過程的當前規範檔案(政策，手冊，程式，指南和格式)，採訪，如果需要，以及他認為相關的其他收集技術，確定其目標，範圍， 活動， 5 V09-2026-2 公共:",
-      "capabilities": [
-        "設施管理"
-      ],
-      "reason": "本案以當地人力及即時履約為主，台灣跨境供應優勢有限。",
-      "caveat": "高度依賴當地人力、許可、勞動法遵與現場管理，不建議台灣廠商單獨投標。",
-      "noCompanyReason": "本案偏重在地人力、語言或現場履約，暫不自動列出台灣直接投標候選；建議先尋找中美洲合格主承包或專業夥伴。",
-      "amount": "未載明",
-      "documentSummary": "確定過程元件的識別和特徵標準，包括名稱和編碼標準，以及每個過程必須保持的最低屬性，如目標、範圍、輸入、輸出、負責人、客戶和供應商。 提高每個過程的資訊，主要是透過每個過程的當前規範檔案(政策，手冊，程式，指南和格式)，採訪，如果需要，以及他認為相關的其他收集技術，確定其目標，範圍， 活動， 5 V09-2026-2 公共: 【待校訂：分段保護翻譯】1.2 契約的目的為 CABEI 需要採購公司服務，以審查和評估當前的過程地圖。 CABEI ，設計機構過程地圖，並進行在該地圖中識別的過程的模型。 承包商應當在其技術報價中詳細說明戰略、估計的努力和分配的團隊，以滿足服務期限內範圍內的所有過程。 在合夥公司的情況下，每個參與企業必須至少有五年(5)的市場存在，並滿足所需的具體經驗。 1.4 契約人所需的總體和具體經驗 1.4.1 總體經驗: 承包商必須至少有以下具體經驗: 在銀行或金融服務專案，多邊銀行或國際機構的經驗。 承包商應提出一個多學科工作團隊，並具有以下經驗:",
-      "qualifications": [
-        "1.4 契約人所需的總體和具體經驗 1.4.1 總體經驗:",
-        "在合夥公司的情況下，每個參與企業必須至少有五年(5)的市場存在，並滿足所需的具體經驗。",
-        "承包商必須至少有以下具體經驗:",
-        "在銀行或金融服務專案，多邊銀行或國際機構的經驗。",
-        "承包商應提出一個多學科工作團隊，並具有以下經驗:"
-      ],
-      "analysisMode": "offline-translation",
-      "documentUrl": "https://www.bcie.org/api/files/file/UCMFA03893947-Aviso.pdf",
-      "translationFingerprint": "26371637974722a18bacf4b58651c4f58c3caa1b0f073381092110b6136bd490",
-      "translationModel": "facebook/m2m100_418M (es→zh) + OpenCC s2twp",
-      "translationVersion": "offline-guard-v1",
-      "translationUpdatedAt": "2026-11-25T08:47:41.808092+00:00",
-      "translationWarnings": [
-        "重要資料檢查未通過，保留原文"
-      ]
-    },
     {
       "id": "161014",
       "document": "832",
@@ -117,6 +77,46 @@
       "translationVersion": "offline-guard-v1",
       "translationUpdatedAt": "2026-10-24T04:47:18.418310+00:00",
       "translationWarnings": []
+    },
+    {
+      "id": "160016",
+      "document": "831",
+      "process": "066/2026",
+      "country": "區域／未載明",
+      "industry": "設施與一般服務",
+      "category": "服務",
+      "method": "公開詢價",
+      "published": "2026-11-25",
+      "deadlineUtc": "2026-12-03T23:00:00.000Z",
+      "fit": 35,
+      "title": "機構過程地圖設計與模擬服務",
+      "ruleTitle": "“Servicio de Diseño y Modelamiento del Mapa de Procesos Institucional”",
+      "originalTitle": "066 2026 “Servicio de Diseño y Modelamiento del Mapa de Procesos Institucional”",
+      "summary": "CABEI 公開採購「機構過程地圖設計與模擬服務」。確定過程元件的識別和特徵標準，包括名稱和編碼標準，以及每個過程必須保持的最低屬性，如目標、範圍、輸入、輸出、負責人、客戶和供應商。 提高每個過程的資訊，主要是透過每個過程的當前規範檔案(政策，手冊，程式，指南和格式)，採訪，如果需要，以及他認為相關的其他收集技術，確定其目標，範圍， 活動， 5 V09-2026-2 公共:",
+      "capabilities": [
+        "設施管理"
+      ],
+      "reason": "本案以當地人力及即時履約為主，台灣跨境供應優勢有限。",
+      "caveat": "高度依賴當地人力、許可、勞動法遵與現場管理，不建議台灣廠商單獨投標。",
+      "noCompanyReason": "本案偏重在地人力、語言或現場履約，暫不自動列出台灣直接投標候選；建議先尋找中美洲合格主承包或專業夥伴。",
+      "amount": "未載明",
+      "documentSummary": "確定過程元件的識別和特徵標準，包括名稱和編碼標準，以及每個過程必須保持的最低屬性，如目標、範圍、輸入、輸出、負責人、客戶和供應商。 提高每個過程的資訊，主要是透過每個過程的當前規範檔案(政策，手冊，程式，指南和格式)，採訪，如果需要，以及他認為相關的其他收集技術，確定其目標，範圍， 活動， 5 V09-2026-2 公共: 【待校訂：分段保護翻譯】1.2 契約的目的為 CABEI 需要採購公司服務，以審查和評估當前的過程地圖。 CABEI ，設計機構過程地圖，並進行在該地圖中識別的過程的模型。 承包商應當在其技術報價中詳細說明戰略、估計的努力和分配的團隊，以滿足服務期限內範圍內的所有過程。 在合夥公司的情況下，每個參與企業必須至少有五年(5)的市場存在，並滿足所需的具體經驗。 1.4 契約人所需的總體和具體經驗 1.4.1 總體經驗: 承包商必須至少有以下具體經驗: 在銀行或金融服務專案，多邊銀行或國際機構的經驗。 承包商應提出一個多學科工作團隊，並具有以下經驗:",
+      "qualifications": [
+        "1.4 契約人所需的總體和具體經驗 1.4.1 總體經驗:",
+        "在合夥公司的情況下，每個參與企業必須至少有五年(5)的市場存在，並滿足所需的具體經驗。",
+        "承包商必須至少有以下具體經驗:",
+        "在銀行或金融服務專案，多邊銀行或國際機構的經驗。",
+        "承包商應提出一個多學科工作團隊，並具有以下經驗:"
+      ],
+      "analysisMode": "offline-translation",
+      "documentUrl": "https://www.bcie.org/api/files/file/UCMFA03893947-Aviso.pdf",
+      "translationFingerprint": "26371637974722a18bacf4b58651c4f58c3caa1b0f073381092110b6136bd490",
+      "translationModel": "facebook/m2m100_418M (es→zh) + OpenCC s2twp",
+      "translationVersion": "offline-guard-v1",
+      "translationUpdatedAt": "2026-11-25T08:47:41.808092+00:00",
+      "translationWarnings": [
+        "重要資料檢查未通過，保留原文"
+      ]
     },
     {
       "id": "159015",
