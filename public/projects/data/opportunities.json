@@ -1,50 +1,7 @@
 {
-  "generatedAt": "2026-12-02T21:42:25.131Z",
+  "generatedAt": "2026-12-04T01:12:00.970Z",
   "source": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion",
   "opportunities": [
-    {
-      "id": "284",
-      "document": "284",
-      "process": "NIC-2025-2263-22822-B",
-      "originalTitle": "Adquisición de camionetas 4x4 (12 camionetas)",
-      "title": "【待校訂：分段翻譯】購買麵包車 4 頁:1 4 ( 12 (貨車)",
-      "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/284-NIC-2025-2263-22822-B",
-      "officialSummary": "Fortalecer las capacidades de acompañamiento territorial y procesos de producción, experimentación y transferencia de tecnologías, mediante la adquisición de medios de transporte para la operatividad y funcionalidad del Ministerio Agropecuario como institución rectora de las políticas públicas del sector agropecuario en Nicaragua, contribuyendo al fortalecimiento del desarrollo sostenible, la seguridad alimentaria, el incremento de la productividad y la mejora de las condiciones de vida de las familias productoras del país",
-      "executor": "Ministerio de Hacienda y Crédito Público (MHCP)",
-      "sourceLanguage": "es",
-      "country": "尼加拉瓜",
-      "industry": "個人／專業顧問",
-      "category": "貨品",
-      "method": "國際公開招標／一階段一信封",
-      "originalMethod": "Licitación Pública Internacional-1E-1S-Una etapa - un sobre",
-      "published": "2026-10-19",
-      "deadlineUtc": "2026-12-03T06:00:00.000Z",
-      "deadlineDate": "2026-12-03",
-      "capabilities": [
-        "專案顧問"
-      ],
-      "fit": 28,
-      "reason": "可評估台灣設備或產品供應；未核實具本案認證及跨境交付能力的公司，不列具名推薦。",
-      "noCompanyReason": "暫無經逐案核對的具名台灣廠商；可先評估供應鏈及當地合作通路。",
-      "amount": "未載明",
-      "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
-      "sourceAmount": "540000.00",
-      "summary": "CABEI 公開採購「【待校訂：分段翻譯】購買麵包車 4 頁:1 4 ( 12 (貨車)」。透過獲得運輸工具,加強領土配合和技術生產、試驗和轉讓過程的能力,使農業部作為國家公共政策的管理機構運作和發揮職能。 尼加拉瓜農業部門,有助於加強可持續發展、糧食安全、提高生產力和改善國家生產家庭的生活條件",
-      "qualifications": [
-        "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
-      ],
-      "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：透過獲得運輸工具,加強領土配合和技術生產、試驗和轉讓過程的能力,使農業部作為國家公共政策的管理機構運作和發揮職能。 尼加拉瓜農業部門,有助於加強可持續發展、糧食安全、提高生產力和改善國家生產家庭的生活條件",
-      "analysisMode": "offline-translation",
-      "documentAccess": "www.nicaraguacompra.gob.ni Oficinas de Coordinación General de Programas y Proyectos, Ubicada en Managua de la Estatua de Montoya 2 cuadras al norte, mano izquierda 2 piso, Managua Nicaragua.",
-      "translationFingerprint": "4f1826f1953f78fb5e5dd9e420f9b0e54de4c73ce6770bc25929174e4f19f504",
-      "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
-      "translationVersion": "offline-opus-v2",
-      "translationUpdatedAt": "2026-10-20T03:21:40.184714+00:00",
-      "documentAccessZh": "www.nicaraguacompra.gob.ni 設在馬那瓜的尼加拉瓜馬那瓜蒙託亞2區角的方案和專案總協調辦公室,左手2樓。",
-      "translationWarnings": [
-        "重要資料檢查未通過，保留原文"
-      ]
-    },
     {
       "id": "285",
       "document": "285",
@@ -701,7 +658,6 @@
     }
   ],
   "officialAttachments": {
-    "284": [],
     "285": [],
     "288": [
       {
@@ -763,7 +719,6 @@
     ]
   },
   "taiwanCompanySuggestions": {
-    "284": [],
     "285": [
       {
         "name": "中華顧問工程司（CECI）",
