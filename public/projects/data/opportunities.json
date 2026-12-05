@@ -1,50 +1,7 @@
 {
-  "generatedAt": "2026-12-04T01:12:00.970Z",
+  "generatedAt": "2026-12-05T07:59:23.180Z",
   "source": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion",
   "opportunities": [
-    {
-      "id": "285",
-      "document": "285",
-      "process": "NIC-2025-2338-16046-O",
-      "originalTitle": "Mejoramiento y ampliación del Sistema de Agua Potable de las ciudades de San Jorge y Buenos Aires",
-      "title": "改進和擴大聖豪爾赫和布宜諾斯艾利斯市的飲用水系統",
-      "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/285-NIC-2025-2338-16046-O",
-      "officialSummary": "“Mejoramiento y Ampliación del Sistema de Agua Potable de las ciudades de San Jorge y Buenos Aires”",
-      "executor": "Empresa Nicaragüense de Acueductos y Alcantarillados Sanitarios (ENACAL)",
-      "sourceLanguage": "es",
-      "country": "尼加拉瓜",
-      "industry": "基礎設施與工程",
-      "category": "工程／服務",
-      "method": "國際公開招標／一階段一信封",
-      "originalMethod": "Licitación Pública Internacional-1E-1S-Una etapa - un sobre",
-      "published": "2026-10-20",
-      "deadlineUtc": "2026-12-04T06:00:00.000Z",
-      "deadlineDate": "2026-12-04",
-      "capabilities": [
-        "水利工程",
-        "土木施工",
-        "測量與施工管理"
-      ],
-      "fit": 65,
-      "reason": "台灣相關技術與工程供應鏈可評估；仍須確認在地履約、實績與聯合投標條款。",
-      "noCompanyReason": "暫無經逐案核對的具名台灣廠商；可先評估供應鏈及當地合作通路。",
-      "amount": "未載明",
-      "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
-      "sourceAmount": "9369616.17",
-      "summary": "CABEI 公開採購「改進和擴大聖豪爾赫和布宜諾斯艾利斯市的飲用水系統」。“改善和擴大聖豪爾赫市和布宜諾斯艾利斯市的飲用水系統”",
-      "qualifications": [
-        "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
-      ],
-      "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：“改善和擴大聖豪爾赫市和布宜諾斯艾利斯市的飲用水系統”",
-      "analysisMode": "offline-translation",
-      "documentAccess": "www.nicaraguacompra.gob.ni Unidad de Adquisiciones de la Gerencia de Proyectos e Inversiones, ubicada en las oficinas centrales de ENACAL, Km 5 Carretera Sur, contiguo a Hospital de Rehabilitación Aldo Chavarría, Managua, Nicaragua",
-      "translationFingerprint": "b88cc74317f220d8735af003908018e82cb3ea7b7d21f4f19e4a31fa78dabcb8",
-      "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
-      "translationVersion": "offline-opus-v2",
-      "translationUpdatedAt": "2026-10-20T03:21:43.388889+00:00",
-      "documentAccessZh": "【待校訂：分段翻譯】www.nicaraguacompra.gob.ni 專案和投資管理採購股,設在中央辦事處 ENACAL ,公里數 5 南高速公路,尼加拉瓜馬那瓜Aldo Chavarria康復醫院附近",
-      "translationWarnings": []
-    },
     {
       "id": "303",
       "document": "303",
@@ -261,6 +218,50 @@
       "translationWarnings": []
     },
     {
+      "id": "308",
+      "document": "308",
+      "process": "SLV-2026-2256-37137-CI",
+      "originalTitle": "CONTRATACIÓN DE ESPECIALISTA DE ADQUISICIONES PARA LA UGP EN APOYO A LA DIRECCIÓN DE COMPRAS PÚBLICAS | CANTIDAD DE CONSULTORES: 1 | PERIODO DE CONTRATACION: 11 MESES | HONORARIO MENSUAL: $3,000.00",
+      "title": "【待校訂：分段翻譯】訂立合同 DE ESPECIALISTA DE ADQUISICIONES PARA LA UGP EN APOYO 至 LA 方向 DE COMPRAS 公眾 CANTIDAD DE CONSULTORES : 1 | PERIODO DE CONTRATA",
+      "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/308-SLV-2026-2256-37137-CI",
+      "officialSummary": "CONTRATACIÓN DE ESPECIALISTA DE ADQUISICIONES PARA LA UGP EN APOYO A LA DIRECCIÓN DE COMPRAS PÚBLICAS",
+      "executor": "Ministerio de Educación, Ciencia y Tecnología (MINEDUCYT)",
+      "sourceLanguage": "es",
+      "country": "薩爾瓦多",
+      "industry": "個人顧問",
+      "category": "個人顧問",
+      "method": "資格比較",
+      "originalMethod": "Comparación de Calificaciones-CC-Comparación de Calificaciones",
+      "published": "2026-12-04",
+      "deadlineUtc": "2026-12-17T06:00:00.000Z",
+      "deadlineDate": "2026-12-17",
+      "capabilities": [
+        "專案顧問"
+      ],
+      "fit": 20,
+      "reason": "本案採購個人顧問，不應以台灣企業名單替代個人資格審查。",
+      "noCompanyReason": "個人顧問或行政職務，需由符合官方條件的個人申請；公司不是直接投標候選。",
+      "amount": "未載明",
+      "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
+      "sourceAmount": "33000.00",
+      "summary": "CABEI 公開採購「【待校訂：分段翻譯】訂立合同 DE ESPECIALISTA DE ADQUISICIONES PARA LA UGP EN APOYO 至 LA 方向 DE COMPRAS 公眾 CANTIDAD DE CONSULTORES : 1 | PERIODO DE CONTRATACION : 11 MESES | HONORARIO MENSUAL : $ 3,000.00」。【待校訂：分段翻譯】訂立合同 DE ESPECIALISTA DE ADQUISICIONES PARA LA UGP EN APOYO 至 LA 方向 DE COMPRAS 公眾",
+      "qualifications": [
+        "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
+      ],
+      "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：【待校訂：分段翻譯】訂立合同 DE ESPECIALISTA DE ADQUISICIONES PARA LA UGP EN APOYO 至 LA 方向 DE COMPRAS 公眾",
+      "analysisMode": "offline-translation",
+      "documentAccess": "https://www.mined.gob.sv/2026/12/04/cc-16-2026-mineducyt-bcie/ https://www.comprasal.gob.sv/ Dirección de Compras Públicas -DCP-, ubicada en Alameda Juan Pablo II y Calle Guadalupe, Plan maestro, Centro de Gobierno, Edificio A-1, Segundo Nivel, San Salvador, El Salvador",
+      "translationFingerprint": "0d4c89450e8eeb0028e125944cf9b46a9788da21ee1840d76dab6eb5311c320e",
+      "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
+      "translationVersion": "offline-opus-v2",
+      "translationUpdatedAt": "2026-12-05T07:59:50.457560+00:00",
+      "documentAccessZh": "https://www.mined.gob.sv/2026/12/04/cc-16-2026-mineducyt-bcie/ https://www.comprasal.gob.sv/ 公共採購局-DCP,位於Alameda Juan Pablo II和Calle Guadalupe,總計劃,政府中心,A-1大樓,二級,薩爾瓦多聖薩爾瓦多",
+      "translationWarnings": [
+        "採購術語未完成翻譯",
+        "重要資料檢查未通過，保留原文"
+      ]
+    },
+    {
       "id": "292",
       "document": "292",
       "process": "GTM-2026-2230-38875-O",
@@ -435,6 +436,47 @@
       "translationWarnings": []
     },
     {
+      "id": "309",
+      "document": "309",
+      "process": "ARG-2026-2280-39930-B",
+      "originalTitle": "Adquisición de kits operativos y bienes para espacios de cuidado infantil de las oficinas descentralizadas de la Subsecretaría de Acceso a la Justicia, Ministerio de Justicia",
+      "title": "從司法部司法救助事務副部長分權辦公室購置兒童護理用具和資產",
+      "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/309-ARG-2026-2280-39930-B",
+      "officialSummary": "La contratación tiene por objeto la adquisición de kits de juegoteca para dispositivos territoriales y móviles, equipamiento general para operativos y material de difusión institucional, destinados a fortalecer las capacidades operativas y de atención territorial de la Subsecretaría de Acceso a la Justicia.",
+      "executor": "Ministerio de Justicia de Argentina",
+      "sourceLanguage": "es",
+      "country": "阿根廷",
+      "industry": "個人／專業顧問",
+      "category": "貨品",
+      "method": "國內公開招標／一階段一信封",
+      "originalMethod": "Licitación Pública Nacional-1E-1S-Una etapa - un sobre",
+      "published": "2026-12-04",
+      "deadlineUtc": "2027-01-11T03:00:00.000Z",
+      "deadlineDate": "2027-01-11",
+      "capabilities": [
+        "專案顧問"
+      ],
+      "fit": 28,
+      "reason": "可評估台灣設備或產品供應；未核實具本案認證及跨境交付能力的公司，不列具名推薦。",
+      "noCompanyReason": "暫無經逐案核對的具名台灣廠商；可先評估供應鏈及當地合作通路。",
+      "amount": "未載明",
+      "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
+      "sourceAmount": "250000.00",
+      "summary": "CABEI 公開採購「從司法部司法救助事務副部長分權辦公室購置兒童護理用具和資產」。徵聘工作旨在為領土和移動裝置遊樂圖書館購置成套用品、操作一般裝置和機構傳播材料,目的是加強副國務秘書的業務和地域護理能力。 正義。",
+      "qualifications": [
+        "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
+      ],
+      "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：徵聘工作旨在為領土和移動裝置遊樂圖書館購置成套用品、操作一般裝置和機構傳播材料,目的是加強副國務秘書的業務和地域護理能力。 正義。",
+      "analysisMode": "offline-translation",
+      "documentAccess": "https://drive.google.com/drive/folders/13D5r_cxRGKlUFGpPNQM9tZpST2WEpYYq AdquisicionesDiprose@jus.gob.ar",
+      "translationFingerprint": "b6f7d35e0300fc71f099d46e009a5af044a0ea18cc606c437df2b9dd903c0670",
+      "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
+      "translationVersion": "offline-opus-v2",
+      "translationUpdatedAt": "2026-12-05T07:59:58.020465+00:00",
+      "documentAccessZh": "https://drive.google.com/drive/folders/13D5r_cxRGKlUFGpPNQM9tZpST2WEpYYq AdquisicionesDiprose@jus.gob.ar 鍵盤",
+      "translationWarnings": []
+    },
+    {
       "id": "299",
       "document": "299",
       "process": "CRI-2026-2241-41093-CF",
@@ -478,6 +520,49 @@
       "translationWarnings": [
         "重要資料檢查未通過，保留原文"
       ]
+    },
+    {
+      "id": "310",
+      "document": "310",
+      "process": "BLZ-2026-2147-41256-CI",
+      "originalTitle": "Supervision Services for the Construction Works for the Corozal Police Station",
+      "title": "科羅薩爾警察局建築工程監督服務",
+      "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/310-BLZ-2026-2147-41256-CI",
+      "officialSummary": "INDIVIDUAL SUPERVISION CONSULTANT- For the Construction and Equipment of Corozal Police Station",
+      "executor": "Ministry of Economic Development (MED)",
+      "sourceLanguage": "en",
+      "country": "貝里斯",
+      "industry": "個人顧問",
+      "category": "個人顧問",
+      "method": "資格比較",
+      "originalMethod": "Comparación de Calificaciones-CC-Comparación de Calificaciones",
+      "published": "2026-12-04",
+      "deadlineUtc": "2027-01-12T06:00:00.000Z",
+      "deadlineDate": "2027-01-12",
+      "capabilities": [
+        "水利工程",
+        "土木施工",
+        "測量與施工管理"
+      ],
+      "fit": 20,
+      "reason": "本案採購個人顧問，不應以台灣企業名單替代個人資格審查。",
+      "noCompanyReason": "個人顧問或行政職務，需由符合官方條件的個人申請；公司不是直接投標候選。",
+      "amount": "未載明",
+      "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
+      "sourceAmount": "123000.00",
+      "summary": "CABEI 公開採購「科羅薩爾警察局建築工程監督服務」。INDIVIDUAL SUPERVISION CONSULTANT-用於建造科羅薩爾警察局和裝置",
+      "qualifications": [
+        "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
+      ],
+      "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：INDIVIDUAL SUPERVISION CONSULTANT-用於建造科羅薩爾警察局和裝置",
+      "analysisMode": "offline-translation",
+      "documentAccess": "procurement.gov.bz/opportunities/ adminassistant.bisp@met.gov.bz projectmanager.rsp@met.gov.bz",
+      "translationFingerprint": "c9961aa8fc665993e5836fb0977b01e197c4b6c2a0c0e999e22e5fb5b6dfb7b3",
+      "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
+      "translationVersion": "offline-opus-v2",
+      "translationUpdatedAt": "2026-12-05T08:00:00.011970+00:00",
+      "documentAccessZh": "procurement.gov.bz/opportunities/ adminassistant.bisp@met.gov.bz projectmanager.rsp@met.gov.bz",
+      "translationWarnings": []
     },
     {
       "id": "306",
@@ -658,7 +743,6 @@
     }
   ],
   "officialAttachments": {
-    "285": [],
     "288": [
       {
         "name": "官方文件取得入口",
@@ -716,29 +800,26 @@
         "name": "官方文件取得入口",
         "url": "https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=32885598&o=5"
       }
-    ]
-  },
-  "taiwanCompanySuggestions": {
-    "285": [
+    ],
+    "308": [
       {
-        "name": "中華顧問工程司（CECI）",
-        "role": "工程顧問／專案管理",
-        "why": "公共建設、交通、水利與專案管理能力可支援設計審查或工程顧問角色。",
-        "url": "https://www.ceci.org.tw/en/about/our-story.aspx"
+        "name": "官方文件取得入口",
+        "url": "https://www.mined.gob.sv/2026/12/04/cc-16-2026-mineducyt-bcie/"
       },
       {
-        "name": "亞新工程顧問（MAA Group）",
-        "role": "工程與環境顧問",
-        "why": "可評估建築、基礎設施、環境及專案管理工作，並與當地執業團隊合作。",
-        "url": "https://www2.maaconsultants.com/en/about/detail.php?dpid=2"
-      },
-      {
-        "name": "中鼎工程（CTCI）",
-        "role": "EPC／工程整合",
-        "why": "可評估工程整合、機電或環境技術分包；現地施工宜由區域夥伴主導。",
-        "url": "https://www.ctci.com/"
+        "name": "官方文件取得入口",
+        "url": "https://www.comprasal.gob.sv/"
       }
     ],
+    "309": [
+      {
+        "name": "官方文件取得入口",
+        "url": "https://drive.google.com/drive/folders/13D5r_cxRGKlUFGpPNQM9tZpST2WEpYYq"
+      }
+    ],
+    "310": []
+  },
+  "taiwanCompanySuggestions": {
     "288": [
       {
         "name": "中華顧問工程司（CECI）",
@@ -917,7 +998,10 @@
         "why": "可評估工程整合、機電或環境技術分包；現地施工宜由區域夥伴主導。",
         "url": "https://www.ctci.com/"
       }
-    ]
+    ],
+    "308": [],
+    "309": [],
+    "310": []
   },
   "translationCache": {
     "d7c6c88d61deb7c7fa5ea8c96cd982d156f402aab84768a3402841a1eafae561": "【待校訂：分段翻譯】徵聘1名行政助理 CABEI (徵聘一人,在行政股和他的能力範圍內,協助執行股行政主管) 48 月",
@@ -1081,6 +1165,14 @@
     "a74ff41365754f3dc71f3aced7d1463c4a9fcf624bb1aa8dcde169b379aded08": "向Boulevard Constitucion和Calle La Gloria交匯點提供通行服務,以實現持續過境、改善公路連通性、減少擁擠和使用者轉移時間。",
     "f7623c008786f8b9985a2b3244a2dd68c50e0100f9bc1df7d0f56ea87b01400b": "【待校訂：分段翻譯】網址:comprasal.gob.sv UCP 的 MOPT ,位於千米內。 5 1⁄2 聖塔特克拉,聖薩爾瓦多萊丘扎普朗特爾",
     "9b1a396ea21abae6eac62ecff2f166c76168c8c7dab73087a36f3229dfe6d8e2": "監督聖馬科斯馬拉卡坦市司法綜合建設專案。",
-    "59013f2f3e7cc6f5cfa765daaa04b3e5094ef61fc61cc83270a8df9e36c1dd68": "【待校訂：分段翻譯】3.1 擬進行的諮詢的一般目標:設立一個顧問公司,從技術和行政角度監督、檢查、監督、控制和監測工程,以確保高效率地開展這項工作。 【待校訂：分段翻譯】聖馬科斯馬拉卡坦市“Construcción Complejo 司法部門”的工作,負責執行貸款合同特別股 UEEP - 司法部門、司法部門投資和現代化方案"
+    "59013f2f3e7cc6f5cfa765daaa04b3e5094ef61fc61cc83270a8df9e36c1dd68": "【待校訂：分段翻譯】3.1 擬進行的諮詢的一般目標:設立一個顧問公司,從技術和行政角度監督、檢查、監督、控制和監測工程,以確保高效率地開展這項工作。 【待校訂：分段翻譯】聖馬科斯馬拉卡坦市“Construcción Complejo 司法部門”的工作,負責執行貸款合同特別股 UEEP - 司法部門、司法部門投資和現代化方案",
+    "b52f532a657c38f4796b16e16f74fc214c00d9dd91b68591eb96a8dc89264050": "【待校訂：分段翻譯】訂立合同 DE ESPECIALISTA DE ADQUISICIONES PARA LA UGP EN APOYO 至 LA 方向 DE COMPRAS 公眾 CANTIDAD DE CONSULTORES :  1  |  PERIODO DE CONTRATACION :  11 MESES  |  HONORARIO MENSUAL : $ 3,000.00",
+    "afe0bde4d3d1814edd158ebb3d04100993d714373e5c9f81c47eefc9d91d4544": "【待校訂：分段翻譯】訂立合同 DE ESPECIALISTA DE ADQUISICIONES PARA LA UGP EN APOYO 至 LA 方向 DE COMPRAS 公眾",
+    "066b92bb3074339579c37f5468e39b9da992116bd62e542c7b563e376ecfdffc": "https://www.mined.gob.sv/2026/12/04/cc-16-2026-mineducyt-bcie/ https://www.comprasal.gob.sv/ 公共採購局-DCP,位於Alameda Juan Pablo II和Calle Guadalupe,總計劃,政府中心,A-1大樓,二級,薩爾瓦多聖薩爾瓦多",
+    "0ef6c3394fada62bcd98af8c9f982f6492bb79ee6d4ed4f0f341df5eee4bb516": "從司法部司法救助事務副部長分權辦公室購置兒童護理用具和資產",
+    "f626e9b8414d3c32fd27a66d26f8e89b346ecb9a3415f8a32e1485848bcc2dc7": "徵聘工作旨在為領土和移動裝置遊樂圖書館購置成套用品、操作一般裝置和機構傳播材料,目的是加強副國務秘書的業務和地域護理能力。 正義。",
+    "be06793fa81855bb39d09d01b8ae4b32fa09213dc50c83d6054376bc7227097d": "https://drive.google.com/drive/folders/13D5r_cxRGKlUFGpPNQM9tZpST2WEpYYq AdquisicionesDiprose@jus.gob.ar 鍵盤",
+    "1d5a99d7698921ce9a8552260ddc64a4486e0a5988f8dc3dd1a8a1857c9df976": "科羅薩爾警察局建築工程監督服務",
+    "9c487563b4c459740c12701f77e32ce79ef879bae69729f07070753c295ace95": "INDIVIDUAL SUPERVISION CONSULTANT-用於建造科羅薩爾警察局和裝置"
   }
 }
