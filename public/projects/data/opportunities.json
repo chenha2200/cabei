@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T07:59:23.180Z",
+  "generatedAt": "2026-12-09T11:38:04.432Z",
   "source": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion",
   "opportunities": [
     {
@@ -173,6 +173,47 @@
       "translationWarnings": [
         "重要資料檢查未通過，保留原文"
       ]
+    },
+    {
+      "id": "311",
+      "document": "311",
+      "process": "GTM-2026-2181GOBERNACIÓN-37830-S",
+      "originalTitle": "Licencias de programa Autocad para dos computadoras de Infraestructura",
+      "title": "兩臺基礎設施計算機的自動存取程式許可證",
+      "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/311-GTM-2026-2181GOBERNACI%C3%93N-37830-S",
+      "officialSummary": "Fortalecer la capacidad operativa del personal de la UEEP mediante la adquisición de licencias de AutoCAD para dos computadoras del Área de Infraestructura y de una solución DRM (Digital Rights Management) de protección y control de documentos e información, que garantice el adecuado desempeño de las funciones administrativas, técnicas y operativas, asegurando la continuidad y eficiencia de los procesos institucionales.",
+      "executor": "Ministerio de Gobernación (MINGOB)",
+      "sourceLanguage": "es",
+      "country": "瓜地馬拉",
+      "industry": "個人／專業顧問",
+      "category": "工程／服務",
+      "method": "價格比較",
+      "originalMethod": "Comparación de Precios-CP-Comparación de Precios",
+      "published": "2026-12-04",
+      "deadlineUtc": "2026-12-16T06:00:00.000Z",
+      "deadlineDate": "2026-12-16",
+      "capabilities": [
+        "專案顧問"
+      ],
+      "fit": 28,
+      "reason": "可評估台灣設備或產品供應；未核實具本案認證及跨境交付能力的公司，不列具名推薦。",
+      "noCompanyReason": "暫無經逐案核對的具名台灣廠商；可先評估供應鏈及當地合作通路。",
+      "amount": "未載明",
+      "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
+      "sourceAmount": "14847.24",
+      "summary": "CABEI 公開採購「兩臺基礎設施計算機的自動存取程式許可證」。加強UEEP人員的業務能力,為基礎設施區兩臺計算機和一臺DRM(數字權利管理)檔案和資訊保護與控制解決方案購置AutoCAD許可證,確保 行政、技術和業務職能,確保業務流程的連續性和效率。",
+      "qualifications": [
+        "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
+      ],
+      "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：加強UEEP人員的業務能力,為基礎設施區兩臺計算機和一臺DRM(數字權利管理)檔案和資訊保護與控制解決方案購置AutoCAD許可證,確保 行政、技術和業務職能,確保業務流程的連續性和效率。",
+      "analysisMode": "offline-translation",
+      "documentAccess": "WWW.GUATECOMPRAS.GT, NOG: 32996837 https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=32996837&o=5",
+      "translationFingerprint": "c8fff953dda968eb3cdcae8dfeb49126f58db91f04fe3eb8774fd27606f59a58",
+      "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
+      "translationVersion": "offline-opus-v2",
+      "translationUpdatedAt": "2026-12-09T11:38:14.839678+00:00",
+      "documentAccessZh": "WWW.GUATECOMPRAS.GT, NOG: 32996837 https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=32996837&o=5",
+      "translationWarnings": []
     },
     {
       "id": "305",
@@ -351,6 +392,47 @@
       ]
     },
     {
+      "id": "313",
+      "document": "313",
+      "process": "HND-2026-2336-39672-CI",
+      "originalTitle": "Especialista financiero",
+      "title": "財務專家",
+      "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/313-HND-2026-2336-39672-CI",
+      "officialSummary": "Planificar y ejecutar la gestión financiera del Programa, con altos estándares de efectividad, transparencia y rigor técnico garantizando el cumplimiento de los presupuestos, la correcta asignación de los recursos y la adherencia a las políticas y procedimientos establecidos por el BCIE, como organismo financiador, así como a las regulaciones nacionales aplicables en la legislación hondureña en materia de administración financiera pública.",
+      "executor": "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF)",
+      "sourceLanguage": "es",
+      "country": "宏都拉斯",
+      "industry": "個人顧問",
+      "category": "個人顧問",
+      "method": "資格比較",
+      "originalMethod": "Comparación de Calificaciones-N/A-No Aplica",
+      "published": "2026-12-08",
+      "deadlineUtc": "2026-12-21T06:00:00.000Z",
+      "deadlineDate": "2026-12-21",
+      "capabilities": [
+        "專案顧問"
+      ],
+      "fit": 20,
+      "reason": "本案採購個人顧問，不應以台灣企業名單替代個人資格審查。",
+      "noCompanyReason": "個人顧問或行政職務，需由符合官方條件的個人申請；公司不是直接投標候選。",
+      "amount": "未載明",
+      "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
+      "sourceAmount": "210000.00",
+      "summary": "CABEI 公開採購「財務專家」。以高標準的效力、透明度和技術嚴謹性,規劃和實施方案的財務管理,確保遵守預算、正確分配資源和遵守BCIE制定的政策和程式,例如: 金融機構,以及宏都拉斯公共財政管理立法中適用的國家條例。",
+      "qualifications": [
+        "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
+      ],
+      "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：以高標準的效力、透明度和技術嚴謹性,規劃和實施方案的財務管理,確保遵守預算、正確分配資源和遵守BCIE制定的政策和程式,例如: 金融機構,以及宏都拉斯公共財政管理立法中適用的國家條例。",
+      "analysisMode": "offline-translation",
+      "documentAccess": "http://sicc.honducompras.gob.hn/HC/procesos/ProcesoHistorico.aspx?Id0=NQAAADgAAAAwAAAA-lNy67j0DF9E%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=MgAAADAAAAAyAAAANgAAAC0AAAAyAAAAMwAAADMAAAA2AAAALQAAADMAAAA5AAAANgAAADcAAAAyAAAALQAAAEMAAABJAAAA-BDwIGOmrlbY%3d Instituto de Conservación Forestal, Oficina Coordinadora de Proyectos, ubicada en la Colonia Brisas de Olancho, Comayagüela, M.D.C.",
+      "translationFingerprint": "5b738fc0d479bf40dfe0b85f15658d1cf4039578fc37470950e72558143c08b4",
+      "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
+      "translationVersion": "offline-opus-v2",
+      "translationUpdatedAt": "2026-12-09T11:38:17.510889+00:00",
+      "documentAccessZh": "http://sicc.honducompras.gob.hn/HC/procesos/ProcesoHistorico.aspx?Id0=NQAAADgAAAAwAAAA-lNy67j0DF9E%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=MgAAADAAAAAyAAAANgAAAC0AAAAyAAAAMwAAADMAAAA2AAAALQAAADMAAAA5AAAANgAAADcAAAAyAAAALQAAAEMAAABJAAAA-BDwIGOmrlbY%3d森林保護研究所,辦事處 專案協調員,設在科洛尼亞·布里薩斯·德奧蘭喬,科馬亞圭拉,M.D.C.",
+      "translationWarnings": []
+    },
+    {
       "id": "294",
       "document": "294",
       "process": "ARG-2025-2301- B",
@@ -391,6 +473,47 @@
       "translationVersion": "offline-opus-v2",
       "translationUpdatedAt": "2026-11-06T06:59:23.682341+00:00",
       "documentAccessZh": "採購.chaco.gob.ar/ 生物採購.chako.gob!ar/組織",
+      "translationWarnings": []
+    },
+    {
+      "id": "312",
+      "document": "312",
+      "process": "HND-2026-2336-39671-CI",
+      "originalTitle": "Coordinador de UE",
+      "title": "UE 協調員",
+      "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/312-HND-2026-2336-39671-CI",
+      "officialSummary": "Contratar los servicios de consultoría individual de un(a) Coordinador(a) General del Programa, quien deberá laborar a tiempo completo y con dedicación exclusiva a las actividades requeridas para el logro de los objetivos establecidos en el Contrato de Préstamo No. 2336. Será el responsable de la implementación, planificación, dirección y control ejecutivo del Programa, velando por la ejecución oportuna de todas las actividades vinculadas a la operación y sus componentes, dentro de lo establecido en el contrato de préstamo, las normas del BCIE y la legislación nacional.",
+      "executor": "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF)",
+      "sourceLanguage": "es",
+      "country": "宏都拉斯",
+      "industry": "個人顧問",
+      "category": "個人顧問",
+      "method": "資格比較",
+      "originalMethod": "Comparación de Calificaciones-N/A-No Aplica",
+      "published": "2026-12-08",
+      "deadlineUtc": "2026-12-22T06:00:00.000Z",
+      "deadlineDate": "2026-12-22",
+      "capabilities": [
+        "專案顧問"
+      ],
+      "fit": 20,
+      "reason": "本案採購個人顧問，不應以台灣企業名單替代個人資格審查。",
+      "noCompanyReason": "個人顧問或行政職務，需由符合官方條件的個人申請；公司不是直接投標候選。",
+      "amount": "未載明",
+      "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
+      "sourceAmount": "270000.00",
+      "summary": "CABEI 公開採購「UE 協調員」。僱用一名總方案協調員的個人諮詢服務,該協調員必須全時從事為實現第2336.號貸款合同規定的目標所需的活動 在貸款合同、BCIE規則和國家立法的範圍內,執行、規劃、指導和行政控制方案,確保及時開展與業務及其組成部分有關的所有活動。",
+      "qualifications": [
+        "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
+      ],
+      "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：僱用一名總方案協調員的個人諮詢服務,該協調員必須全時從事為實現第2336.號貸款合同規定的目標所需的活動 在貸款合同、BCIE規則和國家立法的範圍內,執行、規劃、指導和行政控制方案,確保及時開展與業務及其組成部分有關的所有活動。",
+      "analysisMode": "offline-translation",
+      "documentAccess": "http://sicc.honducompras.gob.hn/HC/procesos/ProcesoHistorico.aspx?Id0=NQAAADgAAAAwAAAA-lNy67j0DF9E%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=MgAAADAAAAAyAAAANgAAAC0AAAAyAAAAMwAAADMAAAA2AAAALQAAADMAAAA5AAAANgAAADcAAAAxAAAALQAAAEMAAABJAAAA-4PgC6aoG5V0%3d Instituto de Conservación Forestal, Oficina Coordinadora de Proyectos, ubicada en la colonia Brisas de Olancho, Comayagüela, M.D.C.",
+      "translationFingerprint": "438b1d88129be844746eb25075a7c8f02e8b9db9c9968b83b5fd0da271b435ca",
+      "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
+      "translationVersion": "offline-opus-v2",
+      "translationUpdatedAt": "2026-12-09T11:38:22.805244+00:00",
+      "documentAccessZh": "http://sicc.honducompras.gob.hn/HC/procesos/ProcesoHistorico.aspx?Id0=NQAAADgAAAAwAAAA-lNy67j0DF9E%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=MgAAADAAAAAyAAAANgAAAC0AAAAyAAAAMwAAADMAAAA2AAAALQAAADMAAAA5AAAANgAAADcAAAAxAAAALQAAAEMAAABJAAAA-4PgC6aoG5V0%3d森林保護研究所,辦事處 專案協調員,設在M.D.C.Comayagüela的Brisas de Olancho殖民地。",
       "translationWarnings": []
     },
     {
@@ -817,7 +940,25 @@
         "url": "https://drive.google.com/drive/folders/13D5r_cxRGKlUFGpPNQM9tZpST2WEpYYq"
       }
     ],
-    "310": []
+    "310": [],
+    "311": [
+      {
+        "name": "官方文件取得入口",
+        "url": "https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=32996837&o=5"
+      }
+    ],
+    "312": [
+      {
+        "name": "官方文件取得入口",
+        "url": "http://sicc.honducompras.gob.hn/HC/procesos/ProcesoHistorico.aspx?Id0=NQAAADgAAAAwAAAA-lNy67j0DF9E%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=MgAAADAAAAAyAAAANgAAAC0AAAAyAAAAMwAAADMAAAA2AAAALQAAADMAAAA5AAAANgAAADcAAAAxAAAALQAAAEMAAABJAAAA-4PgC6aoG5V0%3d"
+      }
+    ],
+    "313": [
+      {
+        "name": "官方文件取得入口",
+        "url": "http://sicc.honducompras.gob.hn/HC/procesos/ProcesoHistorico.aspx?Id0=NQAAADgAAAAwAAAA-lNy67j0DF9E%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=MgAAADAAAAAyAAAANgAAAC0AAAAyAAAAMwAAADMAAAA2AAAALQAAADMAAAA5AAAANgAAADcAAAAyAAAALQAAAEMAAABJAAAA-BDwIGOmrlbY%3d"
+      }
+    ]
   },
   "taiwanCompanySuggestions": {
     "288": [
@@ -1001,7 +1142,10 @@
     ],
     "308": [],
     "309": [],
-    "310": []
+    "310": [],
+    "311": [],
+    "312": [],
+    "313": []
   },
   "translationCache": {
     "d7c6c88d61deb7c7fa5ea8c96cd982d156f402aab84768a3402841a1eafae561": "【待校訂：分段翻譯】徵聘1名行政助理 CABEI (徵聘一人,在行政股和他的能力範圍內,協助執行股行政主管) 48 月",
@@ -1173,6 +1317,14 @@
     "f626e9b8414d3c32fd27a66d26f8e89b346ecb9a3415f8a32e1485848bcc2dc7": "徵聘工作旨在為領土和移動裝置遊樂圖書館購置成套用品、操作一般裝置和機構傳播材料,目的是加強副國務秘書的業務和地域護理能力。 正義。",
     "be06793fa81855bb39d09d01b8ae4b32fa09213dc50c83d6054376bc7227097d": "https://drive.google.com/drive/folders/13D5r_cxRGKlUFGpPNQM9tZpST2WEpYYq AdquisicionesDiprose@jus.gob.ar 鍵盤",
     "1d5a99d7698921ce9a8552260ddc64a4486e0a5988f8dc3dd1a8a1857c9df976": "科羅薩爾警察局建築工程監督服務",
-    "9c487563b4c459740c12701f77e32ce79ef879bae69729f07070753c295ace95": "INDIVIDUAL SUPERVISION CONSULTANT-用於建造科羅薩爾警察局和裝置"
+    "9c487563b4c459740c12701f77e32ce79ef879bae69729f07070753c295ace95": "INDIVIDUAL SUPERVISION CONSULTANT-用於建造科羅薩爾警察局和裝置",
+    "1731330f4186f27c39f2447471c0775f9d492365630399483247f1fd798043fd": "兩臺基礎設施計算機的自動存取程式許可證",
+    "4f1ea6d2d6829739446ab67660626c91c054237bfe82e719e6f4c92bc4ced68d": "加強UEEP人員的業務能力,為基礎設施區兩臺計算機和一臺DRM(數字權利管理)檔案和資訊保護與控制解決方案購置AutoCAD許可證,確保 行政、技術和業務職能,確保業務流程的連續性和效率。",
+    "035fbf23b9e63fffa56855953c273da4855888d51fd3070f9adc33044a4e6484": "財務專家",
+    "d704a52db174f9813d8bfc5ed690e52553d8ea2aa33d59cc41ce148e8ffdcda9": "以高標準的效力、透明度和技術嚴謹性,規劃和實施方案的財務管理,確保遵守預算、正確分配資源和遵守BCIE制定的政策和程式,例如: 金融機構,以及宏都拉斯公共財政管理立法中適用的國家條例。",
+    "6151a973c735230887040f3ce20e547462a12f8f81f327c6a2003d8eec53bd5d": "http://sicc.honducompras.gob.hn/HC/procesos/ProcesoHistorico.aspx?Id0=NQAAADgAAAAwAAAA-lNy67j0DF9E%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=MgAAADAAAAAyAAAANgAAAC0AAAAyAAAAMwAAADMAAAA2AAAALQAAADMAAAA5AAAANgAAADcAAAAyAAAALQAAAEMAAABJAAAA-BDwIGOmrlbY%3d森林保護研究所,辦事處 專案協調員,設在科洛尼亞·布里薩斯·德奧蘭喬,科馬亞圭拉,M.D.C.",
+    "4a54d322f1ee01d03233af155d160d027b16fdaf367c6abdaf63aff2c3c2a01f": "UE 協調員",
+    "e96283e9fdc6b71db722af862e9b2661880232c0e027eec1679b6d23654f898c": "僱用一名總方案協調員的個人諮詢服務,該協調員必須全時從事為實現第2336.號貸款合同規定的目標所需的活動 在貸款合同、BCIE規則和國家立法的範圍內,執行、規劃、指導和行政控制方案,確保及時開展與業務及其組成部分有關的所有活動。",
+    "52158a87bab7053863114f2cb17d5a180d8dd72a8b1aebc6a66ea870059e1200": "http://sicc.honducompras.gob.hn/HC/procesos/ProcesoHistorico.aspx?Id0=NQAAADgAAAAwAAAA-lNy67j0DF9E%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=MgAAADAAAAAyAAAANgAAAC0AAAAyAAAAMwAAADMAAAA2AAAALQAAADMAAAA5AAAANgAAADcAAAAxAAAALQAAAEMAAABJAAAA-4PgC6aoG5V0%3d森林保護研究所,辦事處 專案協調員,設在M.D.C.Comayagüela的Brisas de Olancho殖民地。"
   }
 }
