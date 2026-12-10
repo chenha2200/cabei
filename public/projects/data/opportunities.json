@@ -1,50 +1,7 @@
 {
-  "generatedAt": "2026-12-09T11:38:04.432Z",
+  "generatedAt": "2026-12-10T14:34:43.891Z",
   "source": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion",
   "opportunities": [
-    {
-      "id": "303",
-      "document": "303",
-      "process": "GTM-2026-2181GOBERNACIÓN-33895-CI",
-      "originalTitle": "Consultor en Getión Social",
-      "title": "社會管理顧問",
-      "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/303-GTM-2026-2181GOBERNACI%C3%93N-33895-CI",
-      "officialSummary": "Dar seguimiento al instrumento de participación pública realizado, “Plan de Participación de las Partes Interesadas (PPPI) de la UEEP”, el cual, cuenta con No Objeción del BCIE (GERGUA-312/2024).",
-      "executor": "Ministerio de Gobernación (MINGOB)",
-      "sourceLanguage": "es",
-      "country": "瓜地馬拉",
-      "industry": "個人顧問",
-      "category": "個人顧問",
-      "method": "資格比較",
-      "originalMethod": "Comparación de Calificaciones-CC-Comparación de Calificaciones",
-      "published": "2026-11-26",
-      "deadlineUtc": "2026-12-10T06:00:00.000Z",
-      "deadlineDate": "2026-12-10",
-      "capabilities": [
-        "專案顧問"
-      ],
-      "fit": 20,
-      "reason": "本案採購個人顧問，不應以台灣企業名單替代個人資格審查。",
-      "noCompanyReason": "個人顧問或行政職務，需由符合官方條件的個人申請；公司不是直接投標候選。",
-      "amount": "未載明",
-      "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
-      "sourceAmount": "28863.06",
-      "summary": "CABEI 公開採購「社會管理顧問」。【待校訂：分段翻譯】公共參與文書,“感興趣的締約方參與計劃”的後續行動 PPPI 段 次 頁 次 UEEP “任何人,只要不反對, BCIE ( GERGUA-312 / 2024 ).",
-      "qualifications": [
-        "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
-      ],
-      "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：【待校訂：分段翻譯】公共參與文書,“感興趣的締約方參與計劃”的後續行動 PPPI 段 次 頁 次 UEEP “任何人,只要不反對, BCIE ( GERGUA-312 / 2024 ).",
-      "analysisMode": "offline-translation",
-      "documentAccess": "https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=32901046&o=5 WWW.GUATECOMPRAS.GT",
-      "translationFingerprint": "ddf26d3b85202692b5cc1c7fdbddabd613d953f5c2db20232cbb50f744fc87cf",
-      "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
-      "translationVersion": "offline-opus-v2",
-      "translationUpdatedAt": "2026-11-27T08:46:27.227235+00:00",
-      "documentAccessZh": "https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=32901046&o=5 WWW.GUATECOMPRAS.GT",
-      "translationWarnings": [
-        "重要資料檢查未通過，保留原文"
-      ]
-    },
     {
       "id": "290",
       "document": "290",
@@ -170,6 +127,135 @@
       "translationVersion": "offline-opus-v2",
       "translationUpdatedAt": "2026-11-07T06:09:56.111575+00:00",
       "documentAccessZh": "可在以下網址下載:www.honducompras.gob.hn,可在以下網址上下載:http://www.handucompras.gov.hn。",
+      "translationWarnings": [
+        "重要資料檢查未通過，保留原文"
+      ]
+    },
+    {
+      "id": "316",
+      "document": "316",
+      "process": "SLV-2026-2256-41346-CI",
+      "originalTitle": "Contratación de 2 especialistas de control para la Unidad Gestora de Proyectos (UGP) | Cantidad de consultores: 2 | Honorarios mensuales: $2,500.00 | Plazo contractual: 9 meses",
+      "title": "【待校訂：分段翻譯】徵聘人員 2 專案管理股控制專家 UGP 顧問人數: 2 月費:美元 2,500.00 合同期限: 9 月數",
+      "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/316-SLV-2026-2256-41346-CI",
+      "officialSummary": "CONTRATACIÓN DE 2 ESPECIALISTAS DE CONTROL PARA LA UNIDAD GESTORA DE PROYECTOS (UGP)",
+      "executor": "Ministerio de Educación, Ciencia y Tecnología (MINEDUCYT)",
+      "sourceLanguage": "es",
+      "country": "薩爾瓦多",
+      "industry": "個人顧問",
+      "category": "個人顧問",
+      "method": "資格比較",
+      "originalMethod": "Comparación de Calificaciones-CC-Comparación de Calificaciones",
+      "published": "2026-12-09",
+      "deadlineUtc": "2026-12-16T06:00:00.000Z",
+      "deadlineDate": "2026-12-16",
+      "capabilities": [
+        "專案顧問"
+      ],
+      "fit": 20,
+      "reason": "本案採購個人顧問，不應以台灣企業名單替代個人資格審查。",
+      "noCompanyReason": "個人顧問或行政職務，需由符合官方條件的個人申請；公司不是直接投標候選。",
+      "amount": "未載明",
+      "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
+      "sourceAmount": "45000.00",
+      "summary": "CABEI 公開採購「【待校訂：分段翻譯】徵聘人員 2 專案管理股控制專家 UGP 顧問人數: 2 月費:美元 2,500.00 合同期限: 9 月數」。【待校訂：分段翻譯】訂立合同 DE 2 ESPECIALISTAS DE CONTROL PARA LA UNIDAD GESTORA DE PROYECTOS ( UGP )",
+      "qualifications": [
+        "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
+      ],
+      "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：【待校訂：分段翻譯】訂立合同 DE 2 ESPECIALISTAS DE CONTROL PARA LA UNIDAD GESTORA DE PROYECTOS ( UGP )",
+      "analysisMode": "offline-translation",
+      "documentAccess": "https://www.mined.gob.sv/2026/12/09/cc-21-2026-mineducyt-bcie/ https://www.comprasal.gob.sv/ Dirección de Compras Públicas -DCP-, ubicada en Alameda Juan Pablo II y Calle Guadalupe, Plan maestro, Centro de Gobierno, Edificio A-1, Segundo Nivel, San Salvador, El Salvador",
+      "translationFingerprint": "9a0995758a8f49a034a2209c934c526a2054fb0087ef79f07f3f8fc9204032a6",
+      "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
+      "translationVersion": "offline-opus-v2",
+      "translationUpdatedAt": "2026-12-10T14:35:01.725361+00:00",
+      "documentAccessZh": "https://www.mined.gob.sv/2026/12/09/cc-21-2026-mineducyt-bcie/ https://www.comprasal.gob.sv/ 公共採購局-DCP,位於Alameda Juan Pablo II和Calle Guadalupe,總計劃,政府中心,A-1大樓,二級,薩爾瓦多聖薩爾瓦多",
+      "translationWarnings": [
+        "重要資料檢查未通過，保留原文"
+      ]
+    },
+    {
+      "id": "315",
+      "document": "315",
+      "process": "SLV-2025-2256-13944-CI",
+      "originalTitle": "CONTRATACIÓN DE TRES ESPECIALISTAS EN HIDRÁULICA PARA LA UNIDAD GESTORA DE PROYECTOS (UGP). CANTIDAD DE CONSULTORES: 3 | HONORARIO MENSUAL: $3,000.00 | PERIODO DE CONTRATACIÓN: 10 MESES",
+      "title": "【待校訂：分段翻譯】訂立合同 DE TRES ESPECIALISTAS EN 九頭蛇 PARA LA UNIDAD GESTORA DE PROYECTOS ( UGP ). CANTIDAD DE CONSULTORES : 3 | HONORARIO MENSUAL : $",
+      "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/315-SLV-2025-2256-13944-CI",
+      "officialSummary": "CONTRATACIÓN DE TRES ESPECIALISTAS EN HIDRÁULICA PARA LA UNIDAD GESTORA DE PROYECTOS (UGP)",
+      "executor": "Ministerio de Educación, Ciencia y Tecnología (MINEDUCYT)",
+      "sourceLanguage": "es",
+      "country": "薩爾瓦多",
+      "industry": "個人顧問",
+      "category": "個人顧問",
+      "method": "資格比較",
+      "originalMethod": "Comparación de Calificaciones-CC-Comparación de Calificaciones",
+      "published": "2026-12-09",
+      "deadlineUtc": "2026-12-16T06:00:00.000Z",
+      "deadlineDate": "2026-12-16",
+      "capabilities": [
+        "專案顧問"
+      ],
+      "fit": 20,
+      "reason": "本案採購個人顧問，不應以台灣企業名單替代個人資格審查。",
+      "noCompanyReason": "個人顧問或行政職務，需由符合官方條件的個人申請；公司不是直接投標候選。",
+      "amount": "未載明",
+      "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
+      "sourceAmount": "90000.00",
+      "summary": "CABEI 公開採購「【待校訂：分段翻譯】訂立合同 DE TRES ESPECIALISTAS EN 九頭蛇 PARA LA UNIDAD GESTORA DE PROYECTOS ( UGP ). CANTIDAD DE CONSULTORES : 3 | HONORARIO MENSUAL : $ 3,000.00 | PERIODO DE 訂 約: 10 MESES」。【待校訂：分段翻譯】訂立合同 DE TRES ESPECIALISTAS EN 九頭蛇 PARA LA UNIDAD GESTORA DE PROYECTOS ( UGP )",
+      "qualifications": [
+        "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
+      ],
+      "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：【待校訂：分段翻譯】訂立合同 DE TRES ESPECIALISTAS EN 九頭蛇 PARA LA UNIDAD GESTORA DE PROYECTOS ( UGP )",
+      "analysisMode": "offline-translation",
+      "documentAccess": "https://www.mined.gob.sv/2026/12/09/cc-18-2026-mineducyt-bcie/ https://www.comprasal.gob.sv/ Dirección de Compras Públicas -DCP-, ubicada en Alameda Juan Pablo II y Calle Guadalupe, Plan maestro, Centro de Gobierno, Edificio A-1, Segundo Nivel, San Salvador, El Salvador",
+      "translationFingerprint": "5b268cdb48f52f3c4338221e420488bd86c9e5182fd5ba43377d328670e70a67",
+      "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
+      "translationVersion": "offline-opus-v2",
+      "translationUpdatedAt": "2026-12-10T14:35:21.624685+00:00",
+      "documentAccessZh": "https://www.mined.gob.sv/2026/12/09/cc-18-2026-mineducyt-bcie/ https://www.comprasal.gob.sv/ 公共採購局-DCP,位於Alameda Juan Pablo II和Calle Guadalupe,總計劃,政府中心,A-1大樓,二級,薩爾瓦多聖薩爾瓦多",
+      "translationWarnings": [
+        "重要資料檢查未通過，保留原文"
+      ]
+    },
+    {
+      "id": "314",
+      "document": "314",
+      "process": "SLV-2025-2256-13943-CI",
+      "originalTitle": "CONTRATACIÓN DE TRES ESPECIALISTAS EN ESTRUCTURAS PARA LA UNIDAD GESTORA DE PROYECTOS (UGP). CANTIDAD DE CONSULTORES: 3 | HONORARIO MENSUAL: $3,000.00 | PERIODO DE CONTRATACIÓN: 10 MESES",
+      "title": "【待校訂：分段翻譯】訂立合同 DE TRES ESPECIALISTAS EN ESTRUCTURAS PARA LA UNIDAD GESTORA DE PROYECTOS ( UGP ). CANTIDAD DE CONSULTORES : 3 | HONORARIO MEN",
+      "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/314-SLV-2025-2256-13943-CI",
+      "officialSummary": "CONTRATACIÓN DE TRES ESPECIALISTAS EN ESTRUCTURAS PARA LA UNIDAD GESTORA DE PROYECTOS (UGP)",
+      "executor": "Ministerio de Educación, Ciencia y Tecnología (MINEDUCYT)",
+      "sourceLanguage": "es",
+      "country": "薩爾瓦多",
+      "industry": "個人顧問",
+      "category": "個人顧問",
+      "method": "資格比較",
+      "originalMethod": "Comparación de Calificaciones-CC-Comparación de Calificaciones",
+      "published": "2026-12-09",
+      "deadlineUtc": "2026-12-16T06:00:00.000Z",
+      "deadlineDate": "2026-12-16",
+      "capabilities": [
+        "專案顧問"
+      ],
+      "fit": 20,
+      "reason": "本案採購個人顧問，不應以台灣企業名單替代個人資格審查。",
+      "noCompanyReason": "個人顧問或行政職務，需由符合官方條件的個人申請；公司不是直接投標候選。",
+      "amount": "未載明",
+      "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
+      "sourceAmount": "90000.00",
+      "summary": "CABEI 公開採購「【待校訂：分段翻譯】訂立合同 DE TRES ESPECIALISTAS EN ESTRUCTURAS PARA LA UNIDAD GESTORA DE PROYECTOS ( UGP ). CANTIDAD DE CONSULTORES : 3 | HONORARIO MENSUAL : $ 3,000.00 | PERIODO DE 訂 約: 10 MESES」。【待校訂：分段翻譯】訂立合同 DE TRES ESPECIALISTAS EN ESTRUCTURAS PARA LA UNIDAD GESTORA DE PROYECTOS ( UGP )",
+      "qualifications": [
+        "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
+      ],
+      "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：【待校訂：分段翻譯】訂立合同 DE TRES ESPECIALISTAS EN ESTRUCTURAS PARA LA UNIDAD GESTORA DE PROYECTOS ( UGP )",
+      "analysisMode": "offline-translation",
+      "documentAccess": "https://www.mined.gob.sv/2026/12/09/cc-17-2026-mineducyt-bcie/ https://www.comprasal.gob.sv/ Dirección de Compras Públicas -DCP-, ubicada en Alameda Juan Pablo II y Calle Guadalupe, Plan maestro, Centro de Gobierno, Edificio A-1, Segundo Nivel, San Salvador, El Salvador",
+      "translationFingerprint": "740d66d4e7664b5436acacfe79bfb60371784892601c9f527f026d2445dbf9c0",
+      "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
+      "translationVersion": "offline-opus-v2",
+      "translationUpdatedAt": "2026-12-10T14:35:51.540485+00:00",
+      "documentAccessZh": "https://www.mined.gob.sv/2026/12/09/cc-17-2026-mineducyt-bcie/ https://www.comprasal.gob.sv/ 公共採購局-DCP,位於Alameda Juan Pablo II和Calle Guadalupe,總計劃,政府中心,A-1大樓,二級,薩爾瓦多聖薩爾瓦多",
       "translationWarnings": [
         "重要資料檢查未通過，保留原文"
       ]
@@ -600,51 +686,6 @@
       "translationWarnings": []
     },
     {
-      "id": "299",
-      "document": "299",
-      "process": "CRI-2026-2241-41093-CF",
-      "originalTitle": "Servicios de Oficina de Gestión de Proyecto (OGP/PMO) del Proyecto de diseño, construcción y equipamiento y puesta en marcha de las líneas 1 y 2 del sistema de Tren Rápido de Pasajeros en la Gran Área Metropolitana de Costa Rica por el INCOFER",
-      "title": "【待校訂：分段翻譯】專案管理辦公室事務 OGP / PMO 設計、建造和裝置專案以及線路的啟動 1 與 2 哥斯大黎加大都市地區快速客運列車系統 INCOFER",
-      "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/299-CRI-2026-2241-41093-CF",
-      "officialSummary": "Brindar servicios de Oficina de Gestión de Proyectos para la ejecución de las líneas 1 y 2 del Tren Rápido de Pasajeros (TRP) en la Gran Área Metropolitana (GAM) de Costa Rica.",
-      "executor": "Instituto Costarricense de Ferrocarriles – TRP (INCOFER – TRP)",
-      "sourceLanguage": "es",
-      "country": "哥斯大黎加",
-      "industry": "基礎設施與工程",
-      "category": "顧問服務",
-      "method": "品質與價格評選",
-      "originalMethod": "Selección Basada en Calidad y Costo-LC_Sin-SEI-Lista Corta (Sin SEI)",
-      "published": "2026-11-11",
-      "deadlineUtc": "2027-01-11T06:00:00.000Z",
-      "deadlineDate": "2027-01-11",
-      "capabilities": [
-        "水利工程",
-        "土木施工",
-        "測量與施工管理"
-      ],
-      "fit": 65,
-      "reason": "台灣相關技術與工程供應鏈可評估；仍須確認在地履約、實績與聯合投標條款。",
-      "noCompanyReason": "暫無經逐案核對的具名台灣廠商；可先評估供應鏈及當地合作通路。",
-      "amount": "未載明",
-      "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
-      "sourceAmount": "14771643.27",
-      "summary": "CABEI 公開採購「【待校訂：分段翻譯】專案管理辦公室事務 OGP / PMO 設計、建造和裝置專案以及線路的啟動 1 與 2 哥斯大黎加大都市地區快速客運列車系統 INCOFER」。【待校訂：分段翻譯】為專案執行提供專案管理辦公室服務 1 與 2 快速客運列車 TRP 在大都市地區( GAM 哥斯大黎加。",
-      "qualifications": [
-        "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
-      ],
-      "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：【待校訂：分段翻譯】為專案執行提供專案管理辦公室服務 1 與 2 快速客運列車 TRP 在大都市地區( GAM 哥斯大黎加。",
-      "analysisMode": "offline-translation",
-      "documentAccess": "https://www.incofer.go.cr/incofer/proyectos-estrategicos/fase-de-inversion-tibi/ Oficinas Centrales de INCOFER, avenida 20, calle 2, Estación del Pacífico, San José, Costa Rica",
-      "translationFingerprint": "f3b857b1734a1cf9c9377b42126ae40c9e01bf0f16fd444efc961e19fa9f4a89",
-      "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
-      "translationVersion": "offline-opus-v2",
-      "translationUpdatedAt": "2026-11-11T06:39:22.129383+00:00",
-      "documentAccessZh": "https://www.incofer.go.cr/incofer/proyectos-estrategicos/fase-de-inversion-tibi/ INCOFER 中央辦事處,20,大道2,太平洋站,哥斯大黎加聖何塞",
-      "translationWarnings": [
-        "重要資料檢查未通過，保留原文"
-      ]
-    },
-    {
       "id": "310",
       "document": "310",
       "process": "BLZ-2026-2147-41256-CI",
@@ -820,6 +861,51 @@
       ]
     },
     {
+      "id": "299",
+      "document": "299",
+      "process": "CRI-2026-2241-41093-CF",
+      "originalTitle": "Servicios de Oficina de Gestión de Proyecto (OGP/PMO) del Proyecto de diseño, construcción y equipamiento y puesta en marcha de las líneas 1 y 2 del sistema de Tren Rápido de Pasajeros en la Gran Área Metropolitana de Costa Rica por el INCOFER",
+      "title": "【待校訂：分段翻譯】專案管理辦公室事務 OGP / PMO 設計、建造和裝置專案以及線路的啟動 1 與 2 哥斯大黎加大都市地區快速客運列車系統 INCOFER",
+      "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/299-CRI-2026-2241-41093-CF",
+      "officialSummary": "Brindar servicios de Oficina de Gestión de Proyectos para la ejecución de las líneas 1 y 2 del Tren Rápido de Pasajeros (TRP) en la Gran Área Metropolitana (GAM) de Costa Rica.",
+      "executor": "Instituto Costarricense de Ferrocarriles – TRP (INCOFER – TRP)",
+      "sourceLanguage": "es",
+      "country": "哥斯大黎加",
+      "industry": "基礎設施與工程",
+      "category": "顧問服務",
+      "method": "品質與價格評選",
+      "originalMethod": "Selección Basada en Calidad y Costo-LC_Sin-SEI-Lista Corta (Sin SEI)",
+      "published": "2026-11-11",
+      "deadlineUtc": "2027-02-08T06:00:00.000Z",
+      "deadlineDate": "2027-02-08",
+      "capabilities": [
+        "水利工程",
+        "土木施工",
+        "測量與施工管理"
+      ],
+      "fit": 65,
+      "reason": "台灣相關技術與工程供應鏈可評估；仍須確認在地履約、實績與聯合投標條款。",
+      "noCompanyReason": "暫無經逐案核對的具名台灣廠商；可先評估供應鏈及當地合作通路。",
+      "amount": "未載明",
+      "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
+      "sourceAmount": "14771643.27",
+      "summary": "CABEI 公開採購「【待校訂：分段翻譯】專案管理辦公室事務 OGP / PMO 設計、建造和裝置專案以及線路的啟動 1 與 2 哥斯大黎加大都市地區快速客運列車系統 INCOFER」。【待校訂：分段翻譯】為專案執行提供專案管理辦公室服務 1 與 2 快速客運列車 TRP 在大都市地區( GAM 哥斯大黎加。",
+      "qualifications": [
+        "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
+      ],
+      "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：【待校訂：分段翻譯】為專案執行提供專案管理辦公室服務 1 與 2 快速客運列車 TRP 在大都市地區( GAM 哥斯大黎加。",
+      "analysisMode": "offline-translation",
+      "documentAccess": "https://www.incofer.go.cr/incofer/proyectos-estrategicos/fase-de-inversion-tibi/ Oficinas Centrales de INCOFER, avenida 20, calle 2, Estación del Pacífico, San José, Costa Rica",
+      "translationFingerprint": "f3b857b1734a1cf9c9377b42126ae40c9e01bf0f16fd444efc961e19fa9f4a89",
+      "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
+      "translationVersion": "offline-opus-v2",
+      "translationUpdatedAt": "2026-11-11T06:39:22.129383+00:00",
+      "documentAccessZh": "https://www.incofer.go.cr/incofer/proyectos-estrategicos/fase-de-inversion-tibi/ INCOFER 中央辦事處,20,大道2,太平洋站,哥斯大黎加聖何塞",
+      "translationWarnings": [
+        "重要資料檢查未通過，保留原文"
+      ]
+    },
+    {
       "id": "288",
       "document": "288",
       "process": "CRI-2026-2341-34907-O",
@@ -904,12 +990,6 @@
       }
     ],
     "302": [],
-    "303": [
-      {
-        "name": "官方文件取得入口",
-        "url": "https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=32901046&o=5"
-      }
-    ],
     "304": [],
     "305": [
       {
@@ -957,6 +1037,36 @@
       {
         "name": "官方文件取得入口",
         "url": "http://sicc.honducompras.gob.hn/HC/procesos/ProcesoHistorico.aspx?Id0=NQAAADgAAAAwAAAA-lNy67j0DF9E%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=MgAAADAAAAAyAAAANgAAAC0AAAAyAAAAMwAAADMAAAA2AAAALQAAADMAAAA5AAAANgAAADcAAAAyAAAALQAAAEMAAABJAAAA-BDwIGOmrlbY%3d"
+      }
+    ],
+    "314": [
+      {
+        "name": "官方文件取得入口",
+        "url": "https://www.mined.gob.sv/2026/12/09/cc-17-2026-mineducyt-bcie/"
+      },
+      {
+        "name": "官方文件取得入口",
+        "url": "https://www.comprasal.gob.sv/"
+      }
+    ],
+    "315": [
+      {
+        "name": "官方文件取得入口",
+        "url": "https://www.mined.gob.sv/2026/12/09/cc-18-2026-mineducyt-bcie/"
+      },
+      {
+        "name": "官方文件取得入口",
+        "url": "https://www.comprasal.gob.sv/"
+      }
+    ],
+    "316": [
+      {
+        "name": "官方文件取得入口",
+        "url": "https://www.mined.gob.sv/2026/12/09/cc-21-2026-mineducyt-bcie/"
+      },
+      {
+        "name": "官方文件取得入口",
+        "url": "https://www.comprasal.gob.sv/"
       }
     ]
   },
@@ -1078,7 +1188,6 @@
         "url": "https://www.iisigroup.com/en/about-en/services/"
       }
     ],
-    "303": [],
     "304": [],
     "305": [
       {
@@ -1145,7 +1254,10 @@
     "310": [],
     "311": [],
     "312": [],
-    "313": []
+    "313": [],
+    "314": [],
+    "315": [],
+    "316": []
   },
   "translationCache": {
     "d7c6c88d61deb7c7fa5ea8c96cd982d156f402aab84768a3402841a1eafae561": "【待校訂：分段翻譯】徵聘1名行政助理 CABEI (徵聘一人,在行政股和他的能力範圍內,協助執行股行政主管) 48 月",
@@ -1325,6 +1437,15 @@
     "6151a973c735230887040f3ce20e547462a12f8f81f327c6a2003d8eec53bd5d": "http://sicc.honducompras.gob.hn/HC/procesos/ProcesoHistorico.aspx?Id0=NQAAADgAAAAwAAAA-lNy67j0DF9E%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=MgAAADAAAAAyAAAANgAAAC0AAAAyAAAAMwAAADMAAAA2AAAALQAAADMAAAA5AAAANgAAADcAAAAyAAAALQAAAEMAAABJAAAA-BDwIGOmrlbY%3d森林保護研究所,辦事處 專案協調員,設在科洛尼亞·布里薩斯·德奧蘭喬,科馬亞圭拉,M.D.C.",
     "4a54d322f1ee01d03233af155d160d027b16fdaf367c6abdaf63aff2c3c2a01f": "UE 協調員",
     "e96283e9fdc6b71db722af862e9b2661880232c0e027eec1679b6d23654f898c": "僱用一名總方案協調員的個人諮詢服務,該協調員必須全時從事為實現第2336.號貸款合同規定的目標所需的活動 在貸款合同、BCIE規則和國家立法的範圍內,執行、規劃、指導和行政控制方案,確保及時開展與業務及其組成部分有關的所有活動。",
-    "52158a87bab7053863114f2cb17d5a180d8dd72a8b1aebc6a66ea870059e1200": "http://sicc.honducompras.gob.hn/HC/procesos/ProcesoHistorico.aspx?Id0=NQAAADgAAAAwAAAA-lNy67j0DF9E%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=MgAAADAAAAAyAAAANgAAAC0AAAAyAAAAMwAAADMAAAA2AAAALQAAADMAAAA5AAAANgAAADcAAAAxAAAALQAAAEMAAABJAAAA-4PgC6aoG5V0%3d森林保護研究所,辦事處 專案協調員,設在M.D.C.Comayagüela的Brisas de Olancho殖民地。"
+    "52158a87bab7053863114f2cb17d5a180d8dd72a8b1aebc6a66ea870059e1200": "http://sicc.honducompras.gob.hn/HC/procesos/ProcesoHistorico.aspx?Id0=NQAAADgAAAAwAAAA-lNy67j0DF9E%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=MgAAADAAAAAyAAAANgAAAC0AAAAyAAAAMwAAADMAAAA2AAAALQAAADMAAAA5AAAANgAAADcAAAAxAAAALQAAAEMAAABJAAAA-4PgC6aoG5V0%3d森林保護研究所,辦事處 專案協調員,設在M.D.C.Comayagüela的Brisas de Olancho殖民地。",
+    "c3fd13b8d94d17287e72729ab8e756fd6e9c3bdc6df512c1883e300c0184dac0": "【待校訂：分段翻譯】徵聘人員 2 專案管理股控制專家 UGP 顧問人數: 2 月費:美元 2,500.00 合同期限: 9 月數",
+    "a4eebf09a3534e247cc17a4e7858f6d829c5c501bb6ee11c51baa80e0de64a63": "【待校訂：分段翻譯】訂立合同 DE 2 ESPECIALISTAS DE CONTROL PARA LA UNIDAD GESTORA DE PROYECTOS  ( UGP )",
+    "2f3681f2baa98065aa93e4f4db7290b5c98b44ddbfd6a447ea103122ad2be3a0": "https://www.mined.gob.sv/2026/12/09/cc-21-2026-mineducyt-bcie/ https://www.comprasal.gob.sv/ 公共採購局-DCP,位於Alameda Juan Pablo II和Calle Guadalupe,總計劃,政府中心,A-1大樓,二級,薩爾瓦多聖薩爾瓦多",
+    "42f999af614fc53ef626947c1de0f166ae67b4d63afe019f4418f6cc72b6c0fe": "【待校訂：分段翻譯】訂立合同 DE TRES ESPECIALISTAS EN 九頭蛇 PARA LA UNIDAD GESTORA DE PROYECTOS  ( UGP ).  CANTIDAD DE CONSULTORES :  3  |  HONORARIO MENSUAL : $ 3,000.00  |  PERIODO DE 訂 約: 10 MESES",
+    "e62ffcd4a7105198ff9972fd212b81b8d129e89b1c6e7a3aceb7c2ccb1cbef3c": "【待校訂：分段翻譯】訂立合同 DE TRES ESPECIALISTAS EN 九頭蛇 PARA LA UNIDAD GESTORA DE PROYECTOS  ( UGP )",
+    "8190f67fe070a50aad0b1439d829967a6c85fb31cee0a17055c5045499d29755": "https://www.mined.gob.sv/2026/12/09/cc-18-2026-mineducyt-bcie/ https://www.comprasal.gob.sv/ 公共採購局-DCP,位於Alameda Juan Pablo II和Calle Guadalupe,總計劃,政府中心,A-1大樓,二級,薩爾瓦多聖薩爾瓦多",
+    "174ebae6bcdb7b2d173c0f7e9247e7379c24b417abf451ab1691dd980b9524bf": "【待校訂：分段翻譯】訂立合同 DE TRES ESPECIALISTAS EN ESTRUCTURAS PARA LA UNIDAD GESTORA DE PROYECTOS  ( UGP ).  CANTIDAD DE CONSULTORES :  3  |  HONORARIO MENSUAL : $ 3,000.00  |  PERIODO DE 訂 約: 10 MESES",
+    "f9312b7571a02b510365c3876bd03e0e5a5aebcbc48d68e74ab65e39ef4c1e45": "【待校訂：分段翻譯】訂立合同 DE TRES ESPECIALISTAS EN ESTRUCTURAS PARA LA UNIDAD GESTORA DE PROYECTOS  ( UGP )",
+    "273e1bc9d8f53df9ee63202a6e8a127e1cdf0bee637331ec35d02410c4ac7028": "https://www.mined.gob.sv/2026/12/09/cc-17-2026-mineducyt-bcie/ https://www.comprasal.gob.sv/ 公共採購局-DCP,位於Alameda Juan Pablo II和Calle Guadalupe,總計劃,政府中心,A-1大樓,二級,薩爾瓦多聖薩爾瓦多"
   }
 }
