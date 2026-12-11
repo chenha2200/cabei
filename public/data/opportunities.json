@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T14:34:42.895Z",
+  "generatedAt": "2026-12-11T15:19:53.435Z",
   "source": "https://www.bcie.org/adquisiciones-institucionales/en-curso",
   "opportunities": [
     {
@@ -81,6 +81,42 @@
       "translationWarnings": []
     },
     {
+      "id": "162014",
+      "document": "833",
+      "process": "068/2026",
+      "country": "區域／未載明",
+      "industry": "專業顧問",
+      "category": "顧問服務",
+      "method": "公開詢價",
+      "published": "2026-12-10",
+      "deadlineUtc": "2027-01-12T23:00:00.000Z",
+      "fit": 62,
+      "title": "Project Officer for CABEI Projects in 貝利茲",
+      "ruleTitle": "Project Officer for CABEI Projects in Belize",
+      "originalTitle": "068/2026 Project Officer for CABEI Projects in Belize",
+      "summary": "CABEI 公開採購「Project Officer for CABEI Projects in 貝利茲」。12 PUBLIC ONCE APPROVED Institutional Information The Central American Bank for Economic Integration (CABEI) is a multilateral financial development institution whose purpose is to promote economic integration and the balanced economic and social development of the ",
+      "capabilities": [
+        "專案顧問"
+      ],
+      "reason": "可由具相關實績的台灣團隊評估合作，但須先核對西語、在地履約及完整資格門檻。",
+      "caveat": "須依 TOR 核對原廠授權、相似實績、人員資格、語言、稅務與跨境交付條件。",
+      "noCompanyReason": "本案偏重在地人力、語言或現場履約，暫不自動列出台灣直接投標候選；建議先尋找中美洲合格主承包或專業夥伴。",
+      "amount": "US$3,200.00",
+      "documentSummary": "12 PUBLIC ONCE APPROVED Institutional Information The Central American Bank for Economic Integration (CABEI) is a multilateral financial development institution whose purpose is to promote economic integration and the balanced economic and social development of the Central American region, which includes the founding 各國和非成立區域國家，參與並與所有成員的利益相匹配。 CABEI 出現在 1960 作為中美一體化和發展的財務手臂，是 Sui Generis 組織，無論是在其業務中有能力或可能發展的領域的廣度，以及其目的和基礎原則。 【待校訂：分段保護翻譯】1.7 首頁 〉外文書 〉文學 〉西洋文學 〉The Monthly Progress Report - First ",
+      "qualifications": [
+        "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
+      ],
+      "analysisMode": "offline-translation",
+      "documentUrl": "https://www.bcie.org/api/files/file/UCMFA03922616-Notice.pdf",
+      "translationFingerprint": "99c66a40499a150e7fb79ea8c19a017020c780dac6e1b5bed9d7e2a882471c3e",
+      "translationModel": "facebook/m2m100_418M (es→zh) + OpenCC s2twp",
+      "translationVersion": "offline-guard-v1",
+      "translationUpdatedAt": "2026-12-11T15:21:34.730042+00:00",
+      "translationWarnings": [
+        "重要資料檢查未通過，保留原文"
+      ]
+    },
+    {
       "id": "159014",
       "document": "827",
       "process": "065/2026",
@@ -142,6 +178,16 @@
         "url": "https://www.bcie.org/api/files/file/UCMFA03893616-069%202026%20T%C3%A9rminos%20de%20Referencia.pdf"
       }
     ],
+    "162014": [
+      {
+        "name": "Notice.pdf",
+        "url": "https://www.bcie.org/api/files/file/UCMFA03922616-Notice.pdf"
+      },
+      {
+        "name": "068 2026 Terms of Reference.pdf",
+        "url": "https://www.bcie.org/api/files/file/UCMFA03922613-068%202026%20Terms%20of%20Reference.pdf"
+      }
+    ],
     "300000030518216": [
       {
         "name": "Enmienda I.pdf",
@@ -156,6 +202,7 @@
   "taiwanCompanySuggestions": {
     "159014": [],
     "160015": [],
+    "162014": [],
     "300000030518216": [
       {
         "name": "中華顧問工程司（CECI）",
@@ -450,6 +497,14 @@
     "17bccaa17d316aa92974ea51ec1d3b224a46bcdcf9acadfe45984040cb914227": "十五年(15)的總體經驗；",
     "0cc04901929981546856baff9cb9fb4df4f5190756af1426c5d8e92d7c450ff3": "10年(10)經驗和經驗證明的參與，促進戰略對話，建立共識和管理與多個部門和機構的高層參與過程。",
     "2c84a1b0d4fdc8b6f469ba04e14e0a7ad58fdd7cda154db1850eb74df66986bd": "10年(10)在區域發展、經濟融入、戰略規劃或可持續發展議程設計方面的經驗；",
-    "bf91c8e7d9c47a7bf07939c8ecfe1e46f14fe07e1987463841b6a55080857577": "【待校訂：分段保護翻譯】35 V09-2026-2 機構資訊和 CABEI ( ) CABEI 它是一家多邊發展金融機構，旨在促進中美洲地區的經濟和經濟和社會均衡發展，包括各國。 創始人和非創始人區域國家，照顧並與所有合作夥伴的利益相匹配。"
+    "bf91c8e7d9c47a7bf07939c8ecfe1e46f14fe07e1987463841b6a55080857577": "【待校訂：分段保護翻譯】35 V09-2026-2 機構資訊和 CABEI ( ) CABEI 它是一家多邊發展金融機構，旨在促進中美洲地區的經濟和經濟和社會均衡發展，包括各國。 創始人和非創始人區域國家，照顧並與所有合作夥伴的利益相匹配。",
+    "adf760f26d6b5f8fd0d862a3b95bdd69e8b6b0ffbdd23dc33e0b2442da3d6202": "Project Officer for CABEI Projects in 貝利茲",
+    "8a8083bf09664b69c8a66e10cea1a2658cc11e0065ddbdda0d4714502d5f3ad5": "12 PUBLIC ONCE APPROVED Institutional Information The Central American Bank for Economic Integration (CABEI) is a multilateral financial development institution whose purpose is to promote economic integration and the balanced economic and social development of the Central American region, which includes the founding 各國和非成立區域國家，參與並與所有成員的利益相匹配。",
+    "c77be41ee8c18f8538ec4b6bd1b7ea10d72e361d197292fd45ccf014fc2e905b": "CABEI 出現在 1960 作為中美一體化和發展的財務手臂，是 Sui Generis 組織，無論是在其業務中有能力或可能發展的領域的廣度，以及其目的和基礎原則。",
+    "b00998d8366ba64e60f8486093bdbf43fda0053a067c47155455c71e02803e29": "【待校訂：分段保護翻譯】1.7 首頁 〉外文書 〉文學 〉西洋文學 〉The Monthly Progress Report - First Year Twelve ( 12 ( ) 月薪支付 US 美元 3,200.00 在滿意的提交和接受。",
+    "2cba743979689e8e72e79a9fec8f0b44a7478c523095768475868f72a8f8177a": "Monthly Progress Reports - Second Year, subject to Up to twelve (12) additional monthly payments of renewal US$3,200.00 upon satisfactory submission and acceptance。",
+    "6fa9174bcd76ceba3581634bbb17e786932208837907f950272e7e8319a290e0": "【待校訂：分段保護翻譯】估計的總額是 US 美元 76,800.00 至四十四( 24 月。",
+    "6e4d545b24cf89d4dfa20fef5394931ffa77a1d73c144f50f703397f80939e0b": "【待校訂：分段保護翻譯】初期12個月契約 US 美元 38,400.00 and may be renewed for up to twelve additional months, subject to satisfactory evaluation, availability of resources, and CABEI 需要。",
+    "25a2345f6ddcdfff5c576d82fc52ff42aac4c1807e9ddef597f0cb60bb12ac3c": "【待校訂：分段保護翻譯】3.3.2 法定實體，其中任何在前一款所指的個人，考慮到個人或共同，擁有超過二十五%的( 25 股票或持有任何管理或代表性職位，為超過10萬美元的購買( US 美元 10,000 貨幣聯盟 美國國家，或其同等在任何其他貨幣。"
   }
 }
