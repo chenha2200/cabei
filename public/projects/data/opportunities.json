@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T15:19:54.403Z",
+  "generatedAt": "2026-12-12T04:20:40.232Z",
   "source": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion",
   "opportunities": [
     {
@@ -29,17 +29,17 @@
       "amount": "未載明",
       "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
       "sourceAmount": "727211.70",
-      "summary": "CABEI 公開採購「薩爾瓦多共和國檢察總長辦公室中央辦公大樓電腦設備供應」。薩爾瓦多共和國檢察總長辦公室中央辦公大樓電腦設備供應",
+      "summary": "CABEI 公開採購「薩爾瓦多共和國檢察總長辦公室中央辦公大樓電腦設備供應」。為薩爾瓦多共和國總檢察長辦公室中央辦公室大樓提供計算機",
       "qualifications": [
         "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
       ],
       "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：為薩爾瓦多共和國總檢察長辦公室中央辦公室大樓提供計算機",
       "analysisMode": "offline-translation",
       "documentAccess": "Para descarga en el sitio web del portal de compras de El Salvador www.comprasal.gob.sv, además se publicará en el sitio web del portal de la Fiscalía General de la República de El Salvador, habilitado para ello en el sitio web www.fgr.gob.sv Avenida El Boquerón y Calle Izalco, Urbanización Santa Elena, Lote S/N, distrito de Antiguo Cuscatlán, municipio de La Libertad Este, departamento de La Libertad.",
-      "translationFingerprint": "4f39258d5804fde857ed4421ba9c8db487459e146a1622a096c7588ecf2ca5db",
+      "translationFingerprint": "709030b7d92a8d2f0a681ee180def513202d02b99601a1ddb44ce565d25ebe38",
       "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
       "translationVersion": "offline-opus-v2",
-      "translationUpdatedAt": "2026-10-27T05:15:33.855923+00:00",
+      "translationUpdatedAt": "2026-12-12T04:21:19.254355+00:00",
       "documentAccessZh": "薩爾瓦多購物入口網站www.comprorasal.gob.sv網站下載時,還將在薩爾瓦多共和國總檢察長辦公室入口網站上公佈,並可在www.fgr.gov.sv Avenida El Boquerón和Calle Izalco網站上公佈,Urbanización Santa。 Elena, Lote S/N,Antiguo Cuscatlán區,埃斯特拉自由市,拉利伯塔德省。",
       "translationWarnings": [],
       "revisionSourceTitle": "“Suministro de Computadoras para el Complejo de las Oficinas Centrales de la Fiscalía General de la República de El Salvador”"
@@ -78,10 +78,10 @@
       "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：僱用“COORDINADOR GENERAL”個人諮詢服務,以確保對Surf市第一階段和Surf 市一級II方案的有效管理、執行和清算,並根據《公約》的規定執行相應的專案。 【待校訂：分段翻譯】貸款 BCIE 沒有 2337, BCIE 沒有 2347, 與 OFID 沒有 16719 P;以及執行股的協調,執行股將由不同專業的個別顧問組成,以確保該方案的遵守和範圍以及《行動綱領》所規定的條件。 為該方案提供資金的貸款。",
       "analysisMode": "offline-translation",
       "documentAccess": "Solicitar los TDR en la dirección electrónica ucp@mop.gob.sv o descargarlos en el sitio www.comprasal.gob.sv ucp@mop.gob.sv",
-      "translationFingerprint": "673de976a22ad8d9c43ff00fc2af152ed6a1c8e009a9720ba9537bb8a7cfb535",
+      "translationFingerprint": "8d4b55b69885b41f519ad0e71a7706b98d2175df9b55fae2554f4c07b104ac0c",
       "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
       "translationVersion": "offline-opus-v2",
-      "translationUpdatedAt": "2026-12-01T16:15:07.800945+00:00",
+      "translationUpdatedAt": "2026-12-12T04:21:19.255210+00:00",
       "documentAccessZh": "在 ucp@mop.gob.sv 的電子郵件地址申請TDR,或在www.comprasal.gob.sv ucp@mop.gob.sv上下載這些地址",
       "translationWarnings": [
         "重要資料檢查未通過，保留原文"
@@ -122,10 +122,10 @@
       "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：【待校訂：分段翻譯】訂立合同 DE 2 ESPECIALISTAS DE CONTROL PARA LA UNIDAD GESTORA DE PROYECTOS ( UGP )",
       "analysisMode": "offline-translation",
       "documentAccess": "https://www.mined.gob.sv/2026/12/09/cc-21-2026-mineducyt-bcie/ https://www.comprasal.gob.sv/ Dirección de Compras Públicas -DCP-, ubicada en Alameda Juan Pablo II y Calle Guadalupe, Plan maestro, Centro de Gobierno, Edificio A-1, Segundo Nivel, San Salvador, El Salvador",
-      "translationFingerprint": "9a0995758a8f49a034a2209c934c526a2054fb0087ef79f07f3f8fc9204032a6",
+      "translationFingerprint": "cb82c606370176f9fb88f41eebd615c1e7c65dadef372af61d459484c07d4b7d",
       "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
       "translationVersion": "offline-opus-v2",
-      "translationUpdatedAt": "2026-12-10T14:35:01.725361+00:00",
+      "translationUpdatedAt": "2026-12-12T04:21:19.255548+00:00",
       "documentAccessZh": "https://www.mined.gob.sv/2026/12/09/cc-21-2026-mineducyt-bcie/ https://www.comprasal.gob.sv/ 公共採購局-DCP,位於Alameda Juan Pablo II和Calle Guadalupe,總計劃,政府中心,A-1大樓,二級,薩爾瓦多聖薩爾瓦多",
       "translationWarnings": [
         "重要資料檢查未通過，保留原文"
@@ -166,10 +166,10 @@
       "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：【待校訂：分段翻譯】訂立合同 DE TRES ESPECIALISTAS EN 九頭蛇 PARA LA UNIDAD GESTORA DE PROYECTOS ( UGP )",
       "analysisMode": "offline-translation",
       "documentAccess": "https://www.mined.gob.sv/2026/12/09/cc-18-2026-mineducyt-bcie/ https://www.comprasal.gob.sv/ Dirección de Compras Públicas -DCP-, ubicada en Alameda Juan Pablo II y Calle Guadalupe, Plan maestro, Centro de Gobierno, Edificio A-1, Segundo Nivel, San Salvador, El Salvador",
-      "translationFingerprint": "5b268cdb48f52f3c4338221e420488bd86c9e5182fd5ba43377d328670e70a67",
+      "translationFingerprint": "5d2dc330dcdae2e2070f97973096e31fdf1b48e9fba3fe56037546df11f66d4a",
       "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
       "translationVersion": "offline-opus-v2",
-      "translationUpdatedAt": "2026-12-10T14:35:21.624685+00:00",
+      "translationUpdatedAt": "2026-12-12T04:21:19.255821+00:00",
       "documentAccessZh": "https://www.mined.gob.sv/2026/12/09/cc-18-2026-mineducyt-bcie/ https://www.comprasal.gob.sv/ 公共採購局-DCP,位於Alameda Juan Pablo II和Calle Guadalupe,總計劃,政府中心,A-1大樓,二級,薩爾瓦多聖薩爾瓦多",
       "translationWarnings": [
         "重要資料檢查未通過，保留原文"
@@ -210,10 +210,10 @@
       "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：【待校訂：分段翻譯】訂立合同 DE TRES ESPECIALISTAS EN ESTRUCTURAS PARA LA UNIDAD GESTORA DE PROYECTOS ( UGP )",
       "analysisMode": "offline-translation",
       "documentAccess": "https://www.mined.gob.sv/2026/12/09/cc-17-2026-mineducyt-bcie/ https://www.comprasal.gob.sv/ Dirección de Compras Públicas -DCP-, ubicada en Alameda Juan Pablo II y Calle Guadalupe, Plan maestro, Centro de Gobierno, Edificio A-1, Segundo Nivel, San Salvador, El Salvador",
-      "translationFingerprint": "740d66d4e7664b5436acacfe79bfb60371784892601c9f527f026d2445dbf9c0",
+      "translationFingerprint": "b9b71d378c8c5d4877ad0a9a8cf519f736e2db876547622b0a55e8e9de670214",
       "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
       "translationVersion": "offline-opus-v2",
-      "translationUpdatedAt": "2026-12-10T14:35:51.540485+00:00",
+      "translationUpdatedAt": "2026-12-12T04:21:19.256057+00:00",
       "documentAccessZh": "https://www.mined.gob.sv/2026/12/09/cc-17-2026-mineducyt-bcie/ https://www.comprasal.gob.sv/ 公共採購局-DCP,位於Alameda Juan Pablo II和Calle Guadalupe,總計劃,政府中心,A-1大樓,二級,薩爾瓦多聖薩爾瓦多",
       "translationWarnings": [
         "重要資料檢查未通過，保留原文"
@@ -254,10 +254,10 @@
       "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：加強UEEP人員的業務能力,為基礎設施區兩臺計算機和一臺DRM(數字權利管理)檔案和資訊保護與控制解決方案購置AutoCAD許可證,確保 行政、技術和業務職能,確保業務流程的連續性和效率。",
       "analysisMode": "offline-translation",
       "documentAccess": "WWW.GUATECOMPRAS.GT, NOG: 32996837 https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=32996837&o=5",
-      "translationFingerprint": "c8fff953dda968eb3cdcae8dfeb49126f58db91f04fe3eb8774fd27606f59a58",
+      "translationFingerprint": "a0364a3b6aa41682597b9a805c4963f6faba9a9bd2b693a3f7c3f9bf39996c1f",
       "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
       "translationVersion": "offline-opus-v2",
-      "translationUpdatedAt": "2026-12-09T11:38:14.839678+00:00",
+      "translationUpdatedAt": "2026-12-12T04:21:19.256315+00:00",
       "documentAccessZh": "WWW.GUATECOMPRAS.GT, NOG: 32996837 https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=32996837&o=5",
       "translationWarnings": [],
       "revisionSourceTitle": "Licencias de programa Autocad para dos computadoras de Infraestructura"
@@ -298,10 +298,10 @@
       "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：確定符合資格預審基本檔案所列標準的申請人,證明具備法律、行政、技術和財務能力,以及具備必要經驗,能夠開展該中心的建設、裝置和啟動工作。 男子定罪,位於埃斯昆特拉州Finca Cuyuta、Lote 218, Masagua;根據上述專案再投資階段的設計產品,以及根據車間計劃和對細節工程進行的調整,這些調整對於協調和 專業之間的相容性。",
       "analysisMode": "offline-translation",
       "documentAccess": "https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=32938640&o=5 www.guatecompras.gt, a través del NOG 32938640",
-      "translationFingerprint": "d87d1dc9804b1b562a9e58e60e3fefac7ec9fd955d33dfdb259e468ca0f70246",
+      "translationFingerprint": "bf8d65fa12255ba37aef6cca66042fc62048554169854168a285d7fe1dcfa7af",
       "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
       "translationVersion": "offline-opus-v2",
-      "translationUpdatedAt": "2026-12-02T21:42:43.400920+00:00",
+      "translationUpdatedAt": "2026-12-12T04:21:19.256607+00:00",
       "documentAccessZh": "【待校訂：分段翻譯】https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=32938640&o=5 www.guatecompras.gt, 透過 NOG 32938640",
       "translationWarnings": [],
       "revisionSourceTitle": "Construcción y Equipamiento del proyecto denominado \"Construcción Centro de Cumplimiento de Condena para Hombres, ubicado Finca Cuyuta, Lote 218, Masagua, Escuintla\""
@@ -340,13 +340,12 @@
       "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：【待校訂：分段翻譯】訂立合同 DE ESPECIALISTA DE ADQUISICIONES PARA LA UGP EN APOYO 至 LA 方向 DE COMPRAS 公眾",
       "analysisMode": "offline-translation",
       "documentAccess": "https://www.mined.gob.sv/2026/12/04/cc-16-2026-mineducyt-bcie/ https://www.comprasal.gob.sv/ Dirección de Compras Públicas -DCP-, ubicada en Alameda Juan Pablo II y Calle Guadalupe, Plan maestro, Centro de Gobierno, Edificio A-1, Segundo Nivel, San Salvador, El Salvador",
-      "translationFingerprint": "0d4c89450e8eeb0028e125944cf9b46a9788da21ee1840d76dab6eb5311c320e",
+      "translationFingerprint": "ee8142ca8b3a2f4d42de37fdf41ed1119e76cad01931b87a2a217d2444283553",
       "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
       "translationVersion": "offline-opus-v2",
-      "translationUpdatedAt": "2026-12-05T07:59:50.457560+00:00",
+      "translationUpdatedAt": "2026-12-12T04:21:19.256878+00:00",
       "documentAccessZh": "https://www.mined.gob.sv/2026/12/04/cc-16-2026-mineducyt-bcie/ https://www.comprasal.gob.sv/ 公共採購局-DCP,位於Alameda Juan Pablo II和Calle Guadalupe,總計劃,政府中心,A-1大樓,二級,薩爾瓦多聖薩爾瓦多",
       "translationWarnings": [
-        "採購術語未完成翻譯",
         "重要資料檢查未通過，保留原文"
       ],
       "revisionSourceTitle": "CONTRATACIÓN DE ESPECIALISTA DE ADQUISICIONES PARA LA UGP EN APOYO A LA DIRECCIÓN DE COMPRAS PÚBLICAS | CANTIDAD DE CONSULTORES: 1 | PERIODO DE CONTRATACION: 11 MESES | HONORARIO MENSUAL: $3,000.00"
@@ -387,10 +386,10 @@
       "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：【待校訂：分段翻譯】國際公共標書 -- -- 上維拉帕斯科萬新醫院設計、建造、裝置和開辦的手持鑰匙合同 SNIP 336761 ) - LPI BCIE 2230 01-2026",
       "analysisMode": "offline-translation",
       "documentAccess": "https://www.guatecompras.gt/ NOG: 32285825 https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=32285825&o=5 En la pestaña: Documentos del Proceso de Contratación En el apartado: Bases, especificaciones generales o términos de referencia",
-      "translationFingerprint": "6dda1b52fb4fac2e73bbac84f200ce4c13cb2ac94012bc1fe4b07e2f10231e2b",
+      "translationFingerprint": "51eede379779411ec8d33964a7c5d39264ba5cd014de706bc5839ce3f3908fd2",
       "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
       "translationVersion": "offline-opus-v2",
-      "translationUpdatedAt": "2026-10-31T05:55:29.791375+00:00",
+      "translationUpdatedAt": "2026-12-12T04:21:19.257113+00:00",
       "documentAccessZh": "【待校訂：分段翻譯】https://www.guatecompras.gt/ NOG : 32285825 https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=32285825&o=5 欄目:採購過程檔案,欄目:基礎、一般規格或職權範圍",
       "translationWarnings": [
         "重要資料檢查未通過，保留原文"
@@ -432,10 +431,10 @@
       "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：【待校訂：分段翻譯】購置用於消防和大氣救援作業的開路自主呼吸保護裝置 IDLH 由高熱抗力的人類工程學原理構成, 180 °, 碳纖維氣瓶 4500 PSI ( 45 (分鐘)和 * 在查科省2301公民安全方案框架內,採用綜合數字監測技術,遵守現行國際NFPA和IRAM標準。",
       "analysisMode": "offline-translation",
       "documentAccess": "https://compras.chaco.gob.ar/organismos https://compras.chaco.gob.ar/organismos Organismo: Ministerio de Seguridad",
-      "translationFingerprint": "3aede0245fb94328be7e394d2350789f332997a06af917d7696989275c9fe045",
+      "translationFingerprint": "9e45928596fcecd3cd84906ffa4987c57a56075aec90f8438d69b40c372a7756",
       "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
       "translationVersion": "offline-opus-v2",
-      "translationUpdatedAt": "2026-11-17T08:03:51.490036+00:00",
+      "translationUpdatedAt": "2026-12-12T04:21:19.257383+00:00",
       "documentAccessZh": "https://compras.chaco.gob.ar/organismos https://compras.chaco.gob.ar/organismos機構:安全部",
       "translationWarnings": [
         "重要資料檢查未通過，保留原文"
@@ -476,10 +475,10 @@
       "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：以高標準的效力、透明度和技術嚴謹性,規劃和實施方案的財務管理,確保遵守預算、正確分配資源和遵守BCIE制定的政策和程式,例如: 金融機構,以及宏都拉斯公共財政管理立法中適用的國家條例。",
       "analysisMode": "offline-translation",
       "documentAccess": "http://sicc.honducompras.gob.hn/HC/procesos/ProcesoHistorico.aspx?Id0=NQAAADgAAAAwAAAA-lNy67j0DF9E%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=MgAAADAAAAAyAAAANgAAAC0AAAAyAAAAMwAAADMAAAA2AAAALQAAADMAAAA5AAAANgAAADcAAAAyAAAALQAAAEMAAABJAAAA-BDwIGOmrlbY%3d Instituto de Conservación Forestal, Oficina Coordinadora de Proyectos, ubicada en la Colonia Brisas de Olancho, Comayagüela, M.D.C.",
-      "translationFingerprint": "5b738fc0d479bf40dfe0b85f15658d1cf4039578fc37470950e72558143c08b4",
+      "translationFingerprint": "3049115880fd4eb4bf27c9b0f7814199067e80e8807664ed4d5d7c41d70338fd",
       "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
       "translationVersion": "offline-opus-v2",
-      "translationUpdatedAt": "2026-12-09T11:38:17.510889+00:00",
+      "translationUpdatedAt": "2026-12-12T04:21:19.257636+00:00",
       "documentAccessZh": "http://sicc.honducompras.gob.hn/HC/procesos/ProcesoHistorico.aspx?Id0=NQAAADgAAAAwAAAA-lNy67j0DF9E%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=MgAAADAAAAAyAAAANgAAAC0AAAAyAAAAMwAAADMAAAA2AAAALQAAADMAAAA5AAAANgAAADcAAAAyAAAALQAAAEMAAABJAAAA-BDwIGOmrlbY%3d森林保護研究所,辦事處 專案協調員,設在科洛尼亞·布里薩斯·德奧蘭喬,科馬亞圭拉,M.D.C.",
       "translationWarnings": [],
       "revisionSourceTitle": "Especialista financiero"
@@ -520,10 +519,10 @@
       "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：【待校訂：分段翻譯】Tela-La Ceiba公路修復和擴建設計和後續監督諮詢服務。 1: 泰拉 - 永遠活著 - 不 2: 永遠是萬歲 舊金山 3: 舊金山—拉塞巴",
       "analysisMode": "offline-translation",
       "documentAccess": "Para descarga en el sitio web: www.honducompras.gob.hn Para descarga en el sitio web: www.honducompras.gob.hn",
-      "translationFingerprint": "8aae9eb198bf48e0ff9b9ec91a28bbf644dcf570e425e86621e23cefac65e10a",
+      "translationFingerprint": "4f96c2f9cda78f8161e784e6ad2c92b72bf33e2c1ea28f065f1b8964625e7143",
       "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
       "translationVersion": "offline-opus-v2",
-      "translationUpdatedAt": "2026-11-07T06:09:56.111575+00:00",
+      "translationUpdatedAt": "2026-12-12T04:21:19.257911+00:00",
       "documentAccessZh": "可在以下網址下載:www.honducompras.gob.hn,可在以下網址上下載:http://www.handucompras.gov.hn。",
       "translationWarnings": [
         "重要資料檢查未通過，保留原文"
@@ -566,10 +565,10 @@
       "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：諮詢的總體目標:確保適當開展 \" 擴大監獄中心(N° 1 Resistencia) \" 和 \" 警務和國家安全高階研究所 \" 的工作,對範圍進行技術監督; 物質進步、材料質量和遵守技術規格的時間表。",
       "analysisMode": "offline-translation",
       "documentAccess": "compras.chaco.gob.ar/organismos compras.chaco.gob.ar/organismos",
-      "translationFingerprint": "a58168977864ca1733bc4c464ec62df02dbc522aaa0e5632037f72eb4b4e34e0",
+      "translationFingerprint": "8233f1f47b1ed016d45cbbda93b4ce29b128fb43ac2928272b221e2d01b17ddc",
       "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
       "translationVersion": "offline-opus-v2",
-      "translationUpdatedAt": "2026-11-06T06:59:23.682341+00:00",
+      "translationUpdatedAt": "2026-12-12T04:21:19.258119+00:00",
       "documentAccessZh": "採購.chaco.gob.ar/ 生物採購.chako.gob!ar/組織",
       "translationWarnings": [],
       "revisionSourceTitle": "Supervisión de las Obras: Servicio Penitenciario Pcia. De Resistencia - Nuevo Predio Instituto de Formación Superior Resistencia"
@@ -608,10 +607,10 @@
       "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：僱用一名總方案協調員的個人諮詢服務,該協調員必須全時從事為實現第2336.號貸款合同規定的目標所需的活動 在貸款合同、BCIE規則和國家立法的範圍內,執行、規劃、指導和行政控制方案,確保及時開展與業務及其組成部分有關的所有活動。",
       "analysisMode": "offline-translation",
       "documentAccess": "http://sicc.honducompras.gob.hn/HC/procesos/ProcesoHistorico.aspx?Id0=NQAAADgAAAAwAAAA-lNy67j0DF9E%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=MgAAADAAAAAyAAAANgAAAC0AAAAyAAAAMwAAADMAAAA2AAAALQAAADMAAAA5AAAANgAAADcAAAAxAAAALQAAAEMAAABJAAAA-4PgC6aoG5V0%3d Instituto de Conservación Forestal, Oficina Coordinadora de Proyectos, ubicada en la colonia Brisas de Olancho, Comayagüela, M.D.C.",
-      "translationFingerprint": "438b1d88129be844746eb25075a7c8f02e8b9db9c9968b83b5fd0da271b435ca",
+      "translationFingerprint": "4106755b96368b2dcfe26df49e94c149b66a884cd3ed75e890d27763e3958a05",
       "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
       "translationVersion": "offline-opus-v2",
-      "translationUpdatedAt": "2026-12-09T11:38:22.805244+00:00",
+      "translationUpdatedAt": "2026-12-12T04:21:19.258353+00:00",
       "documentAccessZh": "http://sicc.honducompras.gob.hn/HC/procesos/ProcesoHistorico.aspx?Id0=NQAAADgAAAAwAAAA-lNy67j0DF9E%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=MgAAADAAAAAyAAAANgAAAC0AAAAyAAAAMwAAADMAAAA2AAAALQAAADMAAAA5AAAANgAAADcAAAAxAAAALQAAAEMAAABJAAAA-4PgC6aoG5V0%3d森林保護研究所,辦事處 專案協調員,設在M.D.C.Comayagüela的Brisas de Olancho殖民地。",
       "translationWarnings": [],
       "revisionSourceTitle": "Coordinador de UE"
@@ -644,17 +643,17 @@
       "amount": "未載明",
       "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
       "sourceAmount": "659662.25",
-      "summary": "CABEI 公開採購「911 設施與警察分局興建及設備配置工程」。911 設施與警察分局興建及設備配置工程",
+      "summary": "CABEI 公開採購「911 設施與警察分局興建及設備配置工程」。911設施和警察分隊的建造和裝置",
       "qualifications": [
         "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
       ],
       "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：911設施和警察分隊的建造和裝置",
       "analysisMode": "offline-translation",
       "documentAccess": "https://procurement.gov.bz/met-bisp-construction-and-equipment-of-a-911-facility-and-police-sub-station-n-o-cabei-wks-002-2147-2026-firm-met-bisp/ adminassistant.bisp@met.gov.bz ProjectManager.rsp@met.gov.bz",
-      "translationFingerprint": "4b56e66913c11a9f7f47069a43ac698e1e661ba5a8dab04732c054d8d04845fd",
+      "translationFingerprint": "dac890ed85f40286c8f15fbefe358b91d37cbc43402d7be4c8c3f1f6a3451976",
       "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
       "translationVersion": "offline-opus-v2",
-      "translationUpdatedAt": "2026-11-17T08:03:52.267068+00:00",
+      "translationUpdatedAt": "2026-12-12T04:21:19.258578+00:00",
       "documentAccessZh": "https://procurement.gov.bz/met-bisp-construction-and-equipment-of-a-911-facility-and-police-sub-station-n-o-cabei-wks-002-2147-2026-firm-met-bisp/ adminassistant.bisp@met.gov.bz ProjectManager.rsp@met.gov.bz",
       "translationWarnings": [],
       "revisionSourceTitle": "Construction and Equipment of a 911 Facility and Police Sub-Station"
@@ -693,10 +692,10 @@
       "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：徵聘工作旨在為領土和移動裝置遊樂圖書館購置成套用品、操作一般裝置和機構傳播材料,目的是加強副國務秘書的業務和地域護理能力。 正義。",
       "analysisMode": "offline-translation",
       "documentAccess": "https://drive.google.com/drive/folders/13D5r_cxRGKlUFGpPNQM9tZpST2WEpYYq AdquisicionesDiprose@jus.gob.ar",
-      "translationFingerprint": "b6f7d35e0300fc71f099d46e009a5af044a0ea18cc606c437df2b9dd903c0670",
+      "translationFingerprint": "41c4c2b0ced76a184ced2439a843b426cb2ff944a609d7dad7db489c4326e5ca",
       "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
       "translationVersion": "offline-opus-v2",
-      "translationUpdatedAt": "2026-12-05T07:59:58.020465+00:00",
+      "translationUpdatedAt": "2026-12-12T04:21:19.258748+00:00",
       "documentAccessZh": "https://drive.google.com/drive/folders/13D5r_cxRGKlUFGpPNQM9tZpST2WEpYYq AdquisicionesDiprose@jus.gob.ar 鍵盤",
       "translationWarnings": [],
       "revisionSourceTitle": "Adquisición de kits operativos y bienes para espacios de cuidado infantil de las oficinas descentralizadas de la Subsecretaría de Acceso a la Justicia, Ministerio de Justicia"
@@ -737,10 +736,10 @@
       "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：INDIVIDUAL SUPERVISION CONSULTANT-用於建造科羅薩爾警察局和裝置",
       "analysisMode": "offline-translation",
       "documentAccess": "procurement.gov.bz/opportunities/ adminassistant.bisp@met.gov.bz projectmanager.rsp@met.gov.bz",
-      "translationFingerprint": "c9961aa8fc665993e5836fb0977b01e197c4b6c2a0c0e999e22e5fb5b6dfb7b3",
+      "translationFingerprint": "1f3063c3985394fcac7b447c9b6713ee1341755d54ac45e27568b084a9805986",
       "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
       "translationVersion": "offline-opus-v2",
-      "translationUpdatedAt": "2026-12-05T08:00:00.011970+00:00",
+      "translationUpdatedAt": "2026-12-12T04:21:19.258891+00:00",
       "documentAccessZh": "procurement.gov.bz/opportunities/ adminassistant.bisp@met.gov.bz projectmanager.rsp@met.gov.bz",
       "translationWarnings": [],
       "revisionSourceTitle": "Supervision Services for the Construction Works for the Corozal Police Station"
@@ -781,13 +780,55 @@
       "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：向Boulevard Constitucion和Calle La Gloria交匯點提供通行服務,以實現持續過境、改善公路連通性、減少擁擠和使用者轉移時間。",
       "analysisMode": "offline-translation",
       "documentAccess": "www.comprasal.gob.sv Oficinas de la UCP del MOPT, ubicadas en Km. 5½ Carretera a Santa Tecla, Plantel La Lechuza, San Salvador",
-      "translationFingerprint": "2f16c969be08faf092a0f3ae2812b4b1c0938afdf1f5993eca983b32ea33d101",
+      "translationFingerprint": "835eb049b609dbdebc89903ad9c414a320fdd114a4098214d29a5f8d6d530d3d",
       "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
       "translationVersion": "offline-opus-v2",
-      "translationUpdatedAt": "2026-12-02T21:42:50.812634+00:00",
+      "translationUpdatedAt": "2026-12-12T04:21:19.259048+00:00",
       "documentAccessZh": "【待校訂：分段翻譯】網址:comprasal.gob.sv UCP 的 MOPT ,位於千米內。 5 1⁄2 聖塔特克拉,聖薩爾瓦多萊丘扎普朗特爾",
       "translationWarnings": [],
       "revisionSourceTitle": "Construcción de paso a desnivel en intersección del Bulevar Constitución (SAL37N A) y calle La Gloria, distrito de Mejicanos, departamento de San Salvador"
+    },
+    {
+      "id": "319",
+      "document": "319",
+      "process": "CABEI-WKS-004-2147/2026",
+      "originalTitle": "Construction and Equipment of Fairweather Camp Medic Centre",
+      "title": "Fairweather難民營醫療中心的建造和裝置",
+      "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/319-CABEI-WKS-004-2147%2F2026",
+      "officialSummary": "Construction and Equipment of Fairweather Camp Medic Centre",
+      "executor": "Ministry of Economic Development (MED)",
+      "sourceLanguage": "en",
+      "country": "貝里斯",
+      "industry": "設備與安全用品",
+      "category": "工程／服務",
+      "method": "國內公開招標／一階段一信封",
+      "originalMethod": "Licitación Pública Nacional-1E-1S-Una etapa - un sobre",
+      "published": "2026-12-11",
+      "deadlineUtc": "2027-01-19T06:00:00.000Z",
+      "deadlineDate": "2027-01-19",
+      "capabilities": [
+        "整批供應",
+        "現場安裝"
+      ],
+      "fit": 63,
+      "reason": "可評估台灣設備或產品供應；未核實具本案認證及跨境交付能力的公司，不列具名推薦。",
+      "noCompanyReason": "暫無經逐案核對的具名台灣廠商；可先評估供應鏈及當地合作通路。",
+      "amount": "未載明",
+      "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
+      "sourceAmount": "411380.25",
+      "summary": "CABEI 公開採購「Fairweather難民營醫療中心的建造和裝置」。Fairweather難民營醫療中心的建造和裝置",
+      "qualifications": [
+        "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
+      ],
+      "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：Fairweather難民營醫療中心的建造和裝置",
+      "analysisMode": "offline-translation",
+      "documentAccess": "https://procurement.gov.bz/opportunities/ adminassistant.bisp@met.gov.bz ProjectManager.rsp@met.gov.bz",
+      "translationFingerprint": "34427b7c1ef31bd21f2a732c00c9e056d51a7056fb537622bf99e2ebe85c89e2",
+      "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
+      "translationVersion": "offline-opus-v2",
+      "translationUpdatedAt": "2026-12-12T04:21:19.433107+00:00",
+      "documentAccessZh": "https://procurement.gov.bz/opportunities/ adminassistant.bisp@met.gov.bz ProjectManager.rsp@met.gov.bz",
+      "translationWarnings": []
     },
     {
       "id": "307",
@@ -825,10 +866,10 @@
       "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：【待校訂：分段翻譯】3.1 擬進行的諮詢的一般目標:設立一個顧問公司,從技術和行政角度監督、檢查、監督、控制和監測工程,以確保高效率地開展這項工作。 【待校訂：分段翻譯】聖馬科斯馬拉卡坦市“Construcción Complejo 司法部門”的工作,負責執行貸款合同特別股 UEEP - 司法部門、司法部門投資和現代化方案",
       "analysisMode": "offline-translation",
       "documentAccess": "https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=32885598&o=5 https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=32885598&o=5",
-      "translationFingerprint": "e2bd724c05709000de5e0f29f69c72d40c9ef6f4e868aa960ea2aeafb9690743",
+      "translationFingerprint": "9b7e7d6798321865f2a5d2a35af34a5815778252c38979e29d93f91de1b4aac1",
       "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
       "translationVersion": "offline-opus-v2",
-      "translationUpdatedAt": "2026-12-02T21:43:07.714811+00:00",
+      "translationUpdatedAt": "2026-12-12T04:21:19.433435+00:00",
       "documentAccessZh": "https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=32885598&o=5 https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=32885598&o=5",
       "translationWarnings": [
         "重要資料檢查未通過，保留原文"
@@ -870,14 +911,12 @@
       "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：- 透過提供計算機裝置、多媒體、軟體和許可證,加強PCT-II方案協調股的業務和技術能力,以便能夠在BCIE-2237方案的規劃、監測、監測和行政管理方面有效發揮作用。 使工作人員的技術工具現代化和標準化,保證高效能裝置和軟體便於分析技術資訊、編寫報告、監督專案以及管理機構平臺和BCIE。 具備可靠和安全的技術解決辦法,並具有適當的質量標準。",
       "analysisMode": "offline-translation",
       "documentAccess": "-Descargarlas en el sitio web: www.comprasal.gob.sv sin costo alguno, desde las 09:00 horas del 26 de noviembre de 2026 hasta las 23:55 horas del 28 de enero de 2027. -Descargarlas desde la página del Ministerio de Obras Públicas y de Transporte www.mop.gob.sv. a partir del día 26 de noviembre de 2026. Para completar el proceso de descarga por medio de la Página web antes mencionada deberán enviar un correo a la dirección ucp@mop.gob.sv; debiendo proporcionar nombre de la sociedad, correos electrónicos y números de teléfono para contacto, de lo contrario no se dará por completado el proceso de descarga de las Bases. Las Oficinas de la Unidad de Compras Públicas, Ministerio de Obras Públicas y de Transporte, Modulo “E”, Plantel La Lechuza Km. 5 ½ Carretera a Santa Tecla Frente al Estado Mayor de la Fuerza Armada, San Salvador, El Salvador, C.A.",
-      "translationFingerprint": "651bdaf194fee800a5ded915a867500df0310d04ee423bcd52131cdf157f61ed",
+      "translationFingerprint": "5df1a2592c0aba18af22aedc612c2b12b5610612037dc3913e46f58e6ff86452",
       "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
       "translationVersion": "offline-opus-v2",
-      "translationUpdatedAt": "2026-11-26T08:32:29.428346+00:00",
+      "translationUpdatedAt": "2026-12-12T04:21:19.433861+00:00",
       "documentAccessZh": "【待校訂：分段翻譯】- 在網站:www.comprorasal.gob.sv 免費下載。 09:00 小時 26 聯 合 國 2026 直到 23:55 小時 28 一月份的會費 2027. - 公共工程和運輸部從今天起下載www.mop.gob.sv.。 26 聯 合 國 【待校訂：分段翻譯】2026. 要完成透過上述網站的下載程式, 您必須傳送電子郵件到地址 ucp@mop.gob.sv ;透過提供公司名稱、電子郵件和電話號碼進行聯絡,否則程序將無法完成 公共工程和運輸部公共採購股辦公室,Modulo“E”,Plantel La Lechuza Km. 5 1⁄2 Carretera a Santa Tecla對面武裝部隊總參謀部,聖薩爾瓦多,薩爾瓦多,C.A。",
-      "translationWarnings": [
-        "重要資料檢查未通過，保留原文"
-      ],
+      "translationWarnings": [],
       "revisionSourceTitle": "SUMINISTRO DE EQUIPO INFORMÁTICO, SOFTWARE, LICENCIAS Y PROGRAMA DE FORTALECIMIENTO TÉCNICO EN ENTORNOS COLABORATIVOS DE INTEROPERABILIDAD DIGITAL Y SERVICIOS CONEXOS PARA LA UNIDAD EJECUTORA DEL PROGRAMA"
     },
     {
@@ -916,10 +955,10 @@
       "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：【待校訂：分段翻譯】為專案執行提供專案管理辦公室服務 1 與 2 快速客運列車 TRP 在大都市地區( GAM 哥斯大黎加。",
       "analysisMode": "offline-translation",
       "documentAccess": "https://www.incofer.go.cr/incofer/proyectos-estrategicos/fase-de-inversion-tibi/ Oficinas Centrales de INCOFER, avenida 20, calle 2, Estación del Pacífico, San José, Costa Rica",
-      "translationFingerprint": "f3b857b1734a1cf9c9377b42126ae40c9e01bf0f16fd444efc961e19fa9f4a89",
+      "translationFingerprint": "38a22d43c20143211a03828daae53b33f15dfff287008323d0b3948f2a816981",
       "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
       "translationVersion": "offline-opus-v2",
-      "translationUpdatedAt": "2026-11-11T06:39:22.129383+00:00",
+      "translationUpdatedAt": "2026-12-12T04:21:19.434219+00:00",
       "documentAccessZh": "https://www.incofer.go.cr/incofer/proyectos-estrategicos/fase-de-inversion-tibi/ INCOFER 中央辦事處,20,大道2,太平洋站,哥斯大黎加聖何塞",
       "translationWarnings": [
         "重要資料檢查未通過，保留原文"
@@ -962,10 +1001,10 @@
       "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：該專案包括詳細設計(調整、鋪路結構和補充工程)和評價整體可行性——技術、財政、環境、社會和氣候——以改善Santa Rosa de Copán-Cucuyagua公路的27.06公里。 干預包括處理8個地質故障點。",
       "analysisMode": "offline-translation",
       "documentAccess": "http://sicc.honducompras.gob.hn/hc/procesos/ProcesoHistorico.aspx?Id0=MQAAADIAAAAxAAAAMQAAAA%3d%3d-%2b0e3mO0qvNI%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=QwAAAFAAAABJAAAALQAAAFMAAABJAAAAVAAAAC0AAABCAAAAQwAAAEkAAABFAAAALQAAADAAAAAwAAAANAAAAC0AAAAyAAAAMAAAADIAAAA2AAAA-hWug%2fJTgaq4%3d http://sicc.honducompras.gob.hn/hc/procesos/ProcesoHistorico.aspx?Id0=MQAAADIAAAAxAAAAMQAAAA%3d%3d-%2b0e3mO0qvNI%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=QwAAAFAAAABJAAAALQAAAFMAAABJAAAAVAAAAC0AAABCAAAAQwAAAEkAAABFAAAALQAAADAAAAAwAAAANAAAAC0AAAAyAAAAMAAAADIAAAA2AAAA-hWug%2fJTgaq4%3d",
-      "translationFingerprint": "b882e56849e9843b104d77d11c286fe3d883cfa811c8b34e0e5c3ba50a8f23b6",
+      "translationFingerprint": "32dec67177d97ea4e2d414710af771d8c3486609545d4e932a8fa01ead7ee956",
       "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
       "translationVersion": "offline-opus-v2",
-      "translationUpdatedAt": "2026-12-11T15:21:44.297026+00:00",
+      "translationUpdatedAt": "2026-12-12T04:21:19.434511+00:00",
       "documentAccessZh": "http://sicc.honducompras.gob.hn/hc/procesos/ProcesoHistorico.aspx?Id0=MQAAADIAAAAxAAAAMQAAAA%3d%3d-%2b0e3mO0qvNI%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=QwAAAFAAAABJAAAALQAAAFMAAABJAAAAVAAAAC0AAABCAAAAQwAAAEkAAABFAAAALQAAADAAAAAwAAAANAAAAC0AAAAyAAAAMAAAADIAAAA2AAAA-hWug%2fJTgaq4%3d http://sicc.honducompras.gob.hn/hc/procesos/ProcesoHistorico.aspx?Id0=MQAAADIAAAAxAAAAMQAAAA%3d%3d-%2b0e3mO0qvNI%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=QwAAAFAAAABJAAAALQAAAFMAAABJAAAAVAAAAC0AAABCAAAAQwAAAEkAAABFAAAALQAAADAAAAAwAAAANAAAAC0AAAAyAAAAMAAAADIAAAA2AAAA-hWug%2fJTgaq4%3d",
       "translationWarnings": [],
       "revisionSourceTitle": "Diseño Final del Mejoramiento de la Carretera Santa Rosa de Copán-Cucuyagua"
@@ -1006,10 +1045,10 @@
       "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：【待校訂：分段翻譯】哥斯大黎加共和國和全國道路交通委員會,即貸款執行機構,收到了相當於以下數額的資金: US $ 770,000,000.00 中美洲經濟一體化銀行支付桑公路走廊擴大和改善專案的費用 【待校訂：分段翻譯】何塞-聖拉蒙,並打算將部分收入用於在專案框架內簽訂合同的貨物、工程、相關服務和諮詢服務。 OPEP 發展會議 國際。",
       "analysisMode": "offline-translation",
       "documentAccess": "https://portal.conavi.go.cr/licitaciones/ 100 metros oeste de la Facultad de Derecho de la Universidad de Costa Rica. Edificio Dúo, San Pedro de Montes de Oca. Lunes a viernes, 7:00 a. m. a 3:00 p. m.",
-      "translationFingerprint": "04faae61bc137cffb828c9708f5fccbad7565fe5c429fd16ee3e88de3b4d1d32",
+      "translationFingerprint": "b4aa84b71253c48d93fd5438481849dd12115b44e64c478bd5b710397964d74b",
       "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
       "translationVersion": "offline-opus-v2",
-      "translationUpdatedAt": "2026-10-24T04:47:43.124904+00:00",
+      "translationUpdatedAt": "2026-12-12T04:21:19.434950+00:00",
       "documentAccessZh": "哥斯大黎加大學法學院以西https://portal.conavi.go.cr/licitaciones/ 100米,Duo大樓,San Pedro de Montes de Oca.星期一至星期五,7:00 上午至3:00p.m。",
       "translationWarnings": [
         "重要資料檢查未通過，保留原文"
@@ -1139,6 +1178,12 @@
       {
         "name": "官方文件取得入口",
         "url": "http://sicc.honducompras.gob.hn/hc/procesos/ProcesoHistorico.aspx?Id0=MQAAADIAAAAxAAAAMQAAAA%3d%3d-%2b0e3mO0qvNI%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=QwAAAFAAAABJAAAALQAAAFMAAABJAAAAVAAAAC0AAABCAAAAQwAAAEkAAABFAAAALQAAADAAAAAwAAAANAAAAC0AAAAyAAAAMAAAADIAAAA2AAAA-hWug%2fJTgaq4%3d"
+      }
+    ],
+    "319": [
+      {
+        "name": "官方文件取得入口",
+        "url": "https://procurement.gov.bz/opportunities/"
       }
     ]
   },
@@ -1349,7 +1394,8 @@
         "why": "可評估工程整合、機電或環境技術分包；現地施工宜由區域夥伴主導。",
         "url": "https://www.ctci.com/"
       }
-    ]
+    ],
+    "319": []
   },
   "translationCache": {
     "d7c6c88d61deb7c7fa5ea8c96cd982d156f402aab84768a3402841a1eafae561": "【待校訂：分段翻譯】徵聘1名行政助理 CABEI (徵聘一人,在行政股和他的能力範圍內,協助執行股行政主管) 48 月",
@@ -1540,6 +1586,7 @@
     "f9312b7571a02b510365c3876bd03e0e5a5aebcbc48d68e74ab65e39ef4c1e45": "【待校訂：分段翻譯】訂立合同 DE TRES ESPECIALISTAS EN ESTRUCTURAS PARA LA UNIDAD GESTORA DE PROYECTOS  ( UGP )",
     "273e1bc9d8f53df9ee63202a6e8a127e1cdf0bee637331ec35d02410c4ac7028": "https://www.mined.gob.sv/2026/12/09/cc-17-2026-mineducyt-bcie/ https://www.comprasal.gob.sv/ 公共採購局-DCP,位於Alameda Juan Pablo II和Calle Guadalupe,總計劃,政府中心,A-1大樓,二級,薩爾瓦多聖薩爾瓦多",
     "36adfcad7785d24e873966411238573804c3a2a5c08849193f8701486c73d174": "Santa Rosa de Copán-Cucuyagua公路改善的最後設計",
-    "779e42e31c630a3ec8f6a3fd30b941ad67f4893e7ff01d88d9791b30fdfd18d9": "該專案包括詳細設計(調整、鋪路結構和補充工程)和評價整體可行性——技術、財政、環境、社會和氣候——以改善Santa Rosa de Copán-Cucuyagua公路的27.06公里。 干預包括處理8個地質故障點。"
+    "779e42e31c630a3ec8f6a3fd30b941ad67f4893e7ff01d88d9791b30fdfd18d9": "該專案包括詳細設計(調整、鋪路結構和補充工程)和評價整體可行性——技術、財政、環境、社會和氣候——以改善Santa Rosa de Copán-Cucuyagua公路的27.06公里。 干預包括處理8個地質故障點。",
+    "372f14a36a0a1376fdf2f3074c8c022dee5893d524be83c23d843109dc981273": "Fairweather難民營醫療中心的建造和裝置"
   }
 }

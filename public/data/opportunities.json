@@ -34,10 +34,10 @@
       ],
       "analysisMode": "offline-translation",
       "documentUrl": "https://www.bcie.org/api/files/file/UCMFA03917317-Enmienda%20I.pdf",
-      "translationFingerprint": "b86b68ae21f5b4551cf7b9951601f698e07b8f8be45f2c85fe61f5166900bd0a",
+      "translationFingerprint": "f50a0f9d4b5c0b0cef85485a34f539927fd46ffef9986f3dff5f97d3c4646c87",
       "translationModel": "facebook/m2m100_418M (es→zh) + OpenCC s2twp",
       "translationVersion": "offline-guard-v1",
-      "translationUpdatedAt": "2026-12-08T11:01:09.538504+00:00",
+      "translationUpdatedAt": "2026-12-12T04:21:03.863193+00:00",
       "translationWarnings": [
         "重要資料檢查未通過，保留原文"
       ],
@@ -75,10 +75,10 @@
       ],
       "analysisMode": "offline-translation",
       "documentUrl": "https://www.bcie.org/api/files/file/UCMFA03893617-Aviso.pdf",
-      "translationFingerprint": "115a6bae0f953814b3e3d90da36d24a97e6703582971b45e88eb59db96a6b0dc",
+      "translationFingerprint": "865cbb8303d33fc55d4b31a006abf3099316bdf3f409d951f37207f51b785e9c",
       "translationModel": "facebook/m2m100_418M (es→zh) + OpenCC s2twp",
       "translationVersion": "offline-guard-v1",
-      "translationUpdatedAt": "2026-11-25T08:48:13.289323+00:00",
+      "translationUpdatedAt": "2026-12-12T04:21:04.932444+00:00",
       "translationWarnings": [],
       "revisionSourceTitle": "069/2026 Consultoría para diseñar y conducir el proceso de formulación de una visión al año 2040 para los países del SICA"
     },
@@ -110,10 +110,10 @@
       ],
       "analysisMode": "offline-translation",
       "documentUrl": "https://www.bcie.org/api/files/file/UCMFA03922616-Notice.pdf",
-      "translationFingerprint": "99c66a40499a150e7fb79ea8c19a017020c780dac6e1b5bed9d7e2a882471c3e",
+      "translationFingerprint": "542fe1ed5753e87d92ffa5d959debaab9f216673cd3f91be21f1ca810a10cf14",
       "translationModel": "facebook/m2m100_418M (es→zh) + OpenCC s2twp",
       "translationVersion": "offline-guard-v1",
-      "translationUpdatedAt": "2026-12-11T15:21:34.730042+00:00",
+      "translationUpdatedAt": "2026-12-12T04:21:05.918326+00:00",
       "translationWarnings": [
         "重要資料檢查未通過，保留原文"
       ],
@@ -151,10 +151,10 @@
       ],
       "analysisMode": "offline-translation",
       "documentUrl": "https://www.bcie.org/api/files/file/UCMFA03882774-065%202026%20T%C3%A9rminos%20de%20Referencia.pdf",
-      "translationFingerprint": "6d93bccd44a482bf4c08ebb53a4b3214238e6d63ebe2dbbee23303cbf7be619d",
+      "translationFingerprint": "d1d85b7030d44336f1e85260a21542ecd35228cc37107c71b229cc2f02d7e956",
       "translationModel": "facebook/m2m100_418M (es→zh) + OpenCC s2twp",
       "translationVersion": "offline-guard-v1",
-      "translationUpdatedAt": "2026-11-19T07:36:52.436556+00:00",
+      "translationUpdatedAt": "2026-12-12T04:21:06.807080+00:00",
       "translationWarnings": [
         "重要資料檢查未通過，保留原文"
       ],
