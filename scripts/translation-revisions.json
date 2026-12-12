@@ -72,5 +72,115 @@
     "documentSummary": "尚未擷取附件文字；以下為官方公告範疇摘要：本案徵聘顧問公司，負責中美洲電力互聯系統（SIEPAC）在宏都拉斯、尼加拉瓜及哥斯大黎加第二迴路工程的外部監督。 站名採中文音譯：阿瓜卡連特（Agua Caliente）、桑地諾（Sandino）、拉維爾根（La Virgen）、福圖納（Fortuna）；非已確認之官方中文名稱。",
     "originalDocumentAccess": "proveeduriasupervision@eprsiepac.com La EPR pone a disposición de los interesados toda la documentación relacionada con esta consultoría únicamente mediante Sistema de Compras FILEON de la EPR. Las empresas interesadas deberán solicitar su inscripción al correo electrónico proveeduriasupervision@eprsiepac.com con ello se le creará un usuario para el acceso al Sistema de Compras FILEON de la EPR.",
     "documentAccessZh": "本案顧問採購文件僅透過 EPR 的 FILEON 採購系統提供。有意參與的公司須寄信至 proveeduriasupervision@eprsiepac.com 申請註冊，以取得系統帳號。"
+  },
+  "065/2026": {
+    "originalTitle": "065/2026 Servicios de Seguridad para la Gerencia de País del BCIE en la República de Guatemala",
+    "title": "CABEI 瓜地馬拉國家管理處安全保全服務"
+  },
+  "068/2026": [
+    {
+      "originalTitle": "068/2026 Apoyo a la Gestión Integral de Residuos Sólidos Urbanos de la provincia de Mendoza",
+      "title": "Mendoza 省都市固體廢棄物整合管理支援服務"
+    },
+    {
+      "originalTitle": "068/2026 Project Officer for CABEI Projects in Belize",
+      "title": "CABEI 貝里斯專案專員"
+    }
+  ],
+  "069/2026": {
+    "originalTitle": "069/2026 Consultoría para diseñar y conducir el proceso de formulación de una visión al año 2040 para los países del SICA",
+    "title": "SICA 成員國 2040 年願景規劃顧問服務"
+  },
+  "ARG-2025-2301- B": {
+    "originalTitle": "Supervisión de las Obras: Servicio Penitenciario Pcia. De Resistencia - Nuevo Predio Instituto de Formación Superior Resistencia",
+    "title": "Resistencia 監獄管理局高等培訓學院新校區工程監造服務"
+  },
+  "ARG-2025-2301-20422-B": {
+    "originalTitle": "Detectores de gases, Equipos de respiración ERA, Equipos Nivel A, Equipos Nivel B y Cámaras térmicas",
+    "title": "氣體偵測器、ERA 呼吸防護裝備、A／B 級防護裝備與熱影像攝影機"
+  },
+  "ARG-2026-2280-39930-B": {
+    "originalTitle": "Adquisición de kits operativos y bienes para espacios de cuidado infantil de las oficinas descentralizadas de la Subsecretaría de Acceso a la Justicia, Ministerio de Justicia",
+    "title": "司法部司法近用副部長轄下地方辦公室兒童照護空間營運套件與物資採購"
+  },
+  "BLZ-2026-2147-28370-O": {
+    "originalTitle": "Construction and Equipment of a 911 Facility and Police Sub-Station",
+    "title": "911 設施與警察分局興建及設備配置工程"
+  },
+  "BLZ-2026-2147-41256-CI": {
+    "originalTitle": "Supervision Services for the Construction Works for the Corozal Police Station",
+    "title": "Corozal 警察局建築工程施工監造服務"
+  },
+  "CPI-SIT-BCIE-003-2026": {
+    "originalTitle": "Diseño y Supervisión de la rehabilitación de la Carretera Tela-La Ceiba",
+    "title": "Tela–La Ceiba 公路修復工程設計與監造服務"
+  },
+  "CPI-SIT-BCIE-004-2026": {
+    "originalTitle": "Diseño Final del Mejoramiento de la Carretera Santa Rosa de Copán-Cucuyagua",
+    "title": "Santa Rosa de Copán–Cucuyagua 公路改善工程細部設計"
+  },
+  "CRI-2026-2241-41093-CF": {
+    "originalTitle": "Servicios de Oficina de Gestión de Proyecto (OGP/PMO) del Proyecto de diseño, construcción y equipamiento y puesta en marcha de las líneas 1 y 2 del sistema de Tren Rápido de Pasajeros en la Gran Área Metropolitana de Costa Rica por el INCOFER",
+    "title": "INCOFER 哥斯大黎加大都會區快速客運鐵路系統 1、2 號線設計、興建、設備配置與啟用專案管理辦公室（OGP／PMO）服務"
+  },
+  "CRI-2026-2341-34907-O": {
+    "originalTitle": "Diseño y construcción proyecto integral ruta No. 1: corredor San José-San Ramón.",
+    "title": "1 號公路整合工程設計與施工：San José–San Ramón 走廊"
+  },
+  "GTM-2026-2181GOBERNACIÓN-37830-S": {
+    "originalTitle": "Licencias de programa Autocad para dos computadoras de Infraestructura",
+    "title": "基礎設施部門 2 台電腦 AutoCAD 軟體授權採購"
+  },
+  "GTM-2026-2181GOBERNACIÓN-38141-O": {
+    "originalTitle": "Construcción y Equipamiento del proyecto denominado \"Construcción Centro de Cumplimiento de Condena para Hombres, ubicado Finca Cuyuta, Lote 218, Masagua, Escuintla\"",
+    "title": "男子矯正中心興建與設備配置工程（Finca Cuyuta, Lote 218, Masagua, Escuintla）"
+  },
+  "GTM-2026-2230-38875-O": {
+    "originalTitle": "Contrato Llave en Mano para el Diseño, Construcción, Equipamiento y Puesta en Marcha del Nuevo Hospital de Cobán, Alta Verapaz (SNIP 336761)",
+    "title": "Alta Verapaz 省 Cobán 新醫院設計、興建、設備配置與啟用統包工程（SNIP 336761）"
+  },
+  "GTM-ODSJ-2181JUDICIAL-1700-CF": {
+    "originalTitle": "Supervisión del Proyecto Construcción Complejo Judicial, municipio de Malacatán, San Marcos.",
+    "title": "San Marcos 省 Malacatán 市司法大樓興建專案監造服務"
+  },
+  "HND-2026-2336-39671-CI": {
+    "originalTitle": "Coordinador de UE",
+    "title": "執行單位（UE）協調員"
+  },
+  "HND-2026-2336-39672-CI": {
+    "originalTitle": "Especialista financiero",
+    "title": "財務專家"
+  },
+  "LPI02/2026-FGR-BCIE": {
+    "originalTitle": "“Suministro de Computadoras para el Complejo de las Oficinas Centrales de la Fiscalía General de la República de El Salvador”",
+    "title": "薩爾瓦多共和國檢察總長辦公室中央辦公大樓電腦設備供應"
+  },
+  "SLV-2025-2256-13943-CI": {
+    "originalTitle": "CONTRATACIÓN DE TRES ESPECIALISTAS EN ESTRUCTURAS PARA LA UNIDAD GESTORA DE PROYECTOS (UGP). CANTIDAD DE CONSULTORES: 3 | HONORARIO MENSUAL: $3,000.00 | PERIODO DE CONTRATACIÓN: 10 MESES",
+    "title": "專案管理單位（UGP）結構專家 3 名聘任（月費 $3,000，聘期 10 個月）"
+  },
+  "SLV-2025-2256-13944-CI": {
+    "originalTitle": "CONTRATACIÓN DE TRES ESPECIALISTAS EN HIDRÁULICA PARA LA UNIDAD GESTORA DE PROYECTOS (UGP). CANTIDAD DE CONSULTORES: 3 | HONORARIO MENSUAL: $3,000.00 | PERIODO DE CONTRATACIÓN: 10 MESES",
+    "title": "專案管理單位（UGP）水利專家 3 名聘任（月費 $3,000，聘期 10 個月）"
+  },
+  "SLV-2025-2337-12836-CI": {
+    "originalTitle": "Coordinador General. Salario mensual es de: $7,000.00 con IVA, por un período de 3 años.",
+    "title": "總協調員（月薪 $7,000，含增值稅，聘期 3 年）"
+  },
+  "SLV-2026-2237-34040-B": {
+    "originalTitle": "SUMINISTRO DE EQUIPO INFORMÁTICO, SOFTWARE, LICENCIAS Y PROGRAMA DE FORTALECIMIENTO TÉCNICO EN ENTORNOS COLABORATIVOS DE INTEROPERABILIDAD DIGITAL Y SERVICIOS CONEXOS PARA LA UNIDAD EJECUTORA DEL PROGRAMA",
+    "title": "計畫執行單位資訊設備、軟體、授權及數位互通協作環境技術強化計畫與相關服務供應"
+  },
+  "SLV-2026-2256-37137-CI": {
+    "originalTitle": "CONTRATACIÓN DE ESPECIALISTA DE ADQUISICIONES PARA LA UGP EN APOYO A LA DIRECCIÓN DE COMPRAS PÚBLICAS | CANTIDAD DE CONSULTORES: 1 | PERIODO DE CONTRATACION: 11 MESES | HONORARIO MENSUAL: $3,000.00",
+    "title": "專案管理單位（UGP）採購專家聘任，支援公共採購局（聘期 11 個月，月費 $3,000）"
+  },
+  "SLV-2026-2256-41346-CI": {
+    "originalTitle": "Contratación de 2 especialistas de control para la Unidad Gestora de Proyectos (UGP) | Cantidad de consultores: 2 | Honorarios mensuales: $2,500.00 | Plazo contractual: 9 meses",
+    "title": "專案管理單位（UGP）控制專家 2 名聘任（月費 $2,500，聘期 9 個月）"
+  },
+  "SLV-2026-2348-37332-O": {
+    "originalTitle": "Construcción de paso a desnivel en intersección del Bulevar Constitución (SAL37N A) y calle La Gloria, distrito de Mejicanos, departamento de San Salvador",
+    "title": "聖薩爾瓦多省 Mejicanos 區憲法大道（SAL37N A）與 La Gloria 街路口立體交叉工程"
   }
 }

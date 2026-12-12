@@ -103,6 +103,8 @@ a { color: inherit; }
 .watch { display: grid; place-items: center; width: 36px; height: 36px; color: #607572; background: white; border: 1px solid var(--line); border-radius: 10px; font-size: 18px; }
 .watch.active { color: white; background: var(--teal); border-color: var(--teal); }
 .card h3 { margin: 16px 0 9px; font-size: 20px; line-height: 1.42; letter-spacing: -.012em; }
+.original-title { margin: 0 0 9px; color: var(--muted); font-size: 12.5px; line-height: 1.55; overflow-wrap: anywhere; }
+.original-title span { display: inline-block; margin-right: 7px; padding: 1px 6px; color: var(--teal-dark); background: #eef5f2; border: 1px solid #d9e6e1; border-radius: 6px; font-size: 10px; font-weight: 800; letter-spacing: .08em; vertical-align: 1px; }
 .card-id { color: var(--muted); font-size: 12px; font-weight: 700; }
 .card-id a { color: var(--teal); font-weight: 800; text-decoration: underline; text-decoration-color: #9bc8bd; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .card-id a:hover { color: var(--teal-dark); text-decoration-color: currentColor; }
@@ -123,6 +125,7 @@ a { color: inherit; }
 .card.open .details { display: block; }
 .notice-sheet { overflow: hidden; background: #fbfdfc; border: 1px solid #d9e6e1; border-radius: 15px; }
 .notice-title { padding: 18px 20px; color: white; background: linear-gradient(120deg, #0a4d49, #08766d); font-size: 15px; font-weight: 800; line-height: 1.65; }
+.notice-original-title { margin-top: 6px; font-size: 12.5px; font-weight: 600; line-height: 1.55; opacity: .88; overflow-wrap: anywhere; }
 .notice-body { padding: 20px; }
 .notice-facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 22px; margin-bottom: 22px; padding: 14px 16px; background: white; border: 1px solid #e1ebe7; border-radius: 12px; }
 .notice-fact { display: grid; grid-template-columns: 118px 1fr; gap: 10px; padding: 8px 0; border-bottom: 1px solid #edf3f0; font-size: 12px; line-height: 1.55; }

@@ -133,6 +133,7 @@ function cardTemplate(item) {
       <button class="watch ${isWatched ? "active" : ""}" type="button" data-watch="${escapeHTML(item.id)}" aria-pressed="${isWatched}" aria-label="${isWatched ? "取消追蹤" : "加入追蹤"}">${isWatched ? "★" : "☆"}</button>
     </div>
     <h3>${escapeHTML(item.title)}</h3>
+    ${item.originalTitle && item.originalTitle !== item.title ? `<p class="original-title"><span>原文</span>${escapeHTML(item.originalTitle)}</p>` : ""}
     <div class="card-id"><a href="${detailUrl(item)}" target="_blank" rel="noopener">案號 ${escapeHTML(item.process)} ↗</a><span> · CABEI 系統文件 ${escapeHTML(item.document)}</span></div>
     <p class="summary">${escapeHTML(item.summary)}</p>${item.translationWarnings?.length ? `<p class="qualification-note">翻譯待校訂：${escapeHTML(item.translationWarnings.join("、"))}；請核對官方原文。</p>` : ""}
     <div class="card-grid">
@@ -143,7 +144,7 @@ function cardTemplate(item) {
     </div>
     <div class="card-actions"><div class="fit-reason"><strong>適配理由：</strong>${escapeHTML(item.reason)}</div><button class="details-button" type="button" aria-expanded="false">查看商機公告</button></div>
     <div class="details"><div class="notice-sheet">
-      <div class="notice-title">【商機公告】中美洲經濟整合銀行（CABEI）${escapeHTML(item.method)}：${escapeHTML(item.title)}（案號：${escapeHTML(item.process)}）</div>
+      <div class="notice-title">【商機公告】中美洲經濟整合銀行（CABEI）${escapeHTML(item.method)}：${escapeHTML(item.title)}（案號：${escapeHTML(item.process)}）${item.originalTitle && item.originalTitle !== item.title ? `<div class="notice-original-title">原文：${escapeHTML(item.originalTitle)}</div>` : ""}</div>
       <div class="notice-body">
         <div class="notice-facts">
           <div class="notice-fact"><span>發布日期</span><strong>${dateLabel(item.published)}</strong></div>

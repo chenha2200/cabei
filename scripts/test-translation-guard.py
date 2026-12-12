@@ -26,6 +26,32 @@ class GuardTests(unittest.TestCase):
         self.assertTrue(apply_revision(item, revisions))
         self.assertEqual(item["title"], "人工修訂")
 
+    def test_revisions_list_for_repeated_process(self):
+        revisions = {"068/2026":[
+            {"originalTitle":"title A","title":"甲案"},
+            {"originalTitle":"title B","title":"乙案"}]}
+        item = {"process":"068/2026","originalTitle":"title B","title":"機器譯"}
+        self.assertTrue(apply_revision(item, revisions))
+        self.assertEqual(item["title"], "乙案")
+        item = {"process":"068/2026","originalTitle":"title C","title":"機器譯"}
+        self.assertFalse(apply_revision(item, revisions))
+        self.assertEqual(item["title"], "機器譯")
+
+    def test_revision_replaces_truncated_summary_title(self):
+        revisions = {"1":{"originalTitle":"original","title":"商用標題"}}
+        item = {"process":"1","originalTitle":"original","title":"機器譯截斷",
+                "summary":"CABEI 公開採購「機器譯截斷殘留尾巴」。內文"}
+        self.assertTrue(apply_revision(item, revisions))
+        self.assertEqual(item["summary"], "CABEI 公開採購「商用標題」。內文")
+
+    def test_commercial_glossary(self):
+        masked, mapping = protect(
+            "Contrato Llave en Mano y Suministro de Computadoras en Belize")
+        result = restore(masked, mapping)
+        self.assertIn("統包工程契約", result)
+        self.assertIn("電腦設備供應", result)
+        self.assertIn("貝里斯", result)
+
     def test_quality_and_cache(self):
         self.assertTrue(issues("fungicides"))
         self.assertTrue(issues("ZXQ1QXZ"))

@@ -18,6 +18,37 @@ GLOSSARY = {
  "El Salvador":"薩爾瓦多", "Guatemala":"瓜地馬拉",
  "Agua Caliente":"Agua Caliente", "Sandino":"Sandino",
  "La Virgen":"La Virgen", "Fortuna":"Fortuna",
+ # Commercial procurement / engineering terminology (商用譯法固定用語)
+ "suministro de computadoras":"電腦設備供應",
+ "equipo informático":"資訊設備", "licencias de programa":"軟體授權",
+ "construcción y equipamiento":"興建與設備配置",
+ "construction and equipment":"興建與設備配置",
+ "contrato llave en mano":"統包工程契約", "puesta en marcha":"啟用",
+ "diseño final":"細部設計", "paso a desnivel":"立體交叉工程",
+ "unidad gestora de proyectos":"專案管理單位",
+ "unidad ejecutora":"執行單位", "especialista financiero":"財務專家",
+ "servicios de seguridad":"安全保全服務", "gerencia de país":"國家管理處",
+ "residuos sólidos urbanos":"都市固體廢棄物", "gestión integral":"整合管理",
+ "fiscalía general de la república":"共和國檢察總長辦公室",
+ "complejo judicial":"司法大樓",
+ "centro de cumplimiento de condena":"矯正中心",
+ "cámaras térmicas":"熱影像攝影機", "detectores de gases":"氣體偵測器",
+ "equipos de respiración":"呼吸防護裝備",
+ "honorarios mensuales":"月費", "honorario mensual":"月費",
+ "plazo contractual":"聘期", "período de contratación":"聘期",
+ "periodo de contratación":"聘期", "cantidad de consultores":"顧問人數",
+ "dirección de compras públicas":"公共採購局",
+ "oficina de gestión de proyecto":"專案管理辦公室",
+ "tren rápido de pasajeros":"快速客運鐵路",
+ "gran área metropolitana":"大都會區",
+ "acceso a la justicia":"司法近用",
+ "espacios de cuidado infantil":"兒童照護空間",
+ "supervisión de las obras":"工程監造",
+ "supervision services":"監造服務",
+ "police sub-station":"警察分局", "police station":"警察局",
+ "project officer":"專案專員", "Belize":"貝里斯",
+ "consultoría":"顧問服務", "adquisición de":"採購",
+ "suministro de":"供應", "contratación de":"聘任",
 }
 PATTERN = re.compile(
  "|".join(re.escape(x) for x in sorted(GLOSSARY,key=len,reverse=True))
@@ -57,6 +88,11 @@ def cache_key(text,language,model):
     return hashlib.sha256(json.dumps([VERSION,text,language,model],ensure_ascii=False).encode()).hexdigest()
 def apply_revision(item,revisions):
     revision=revisions.get(item.get("process"),{})
+    # A process number can repeat with different titles; allow a list of
+    # revisions and pick the one bound to this exact original title.
+    if isinstance(revision,list):
+        revision=next((entry for entry in revision
+            if entry.get("originalTitle")==item.get("originalTitle")),{})
     if revision.get("originalTitle")!=item.get("originalTitle"): return False
     old=item.get("title","")
     for field in ("title","summary","documentSummary","qualifications"):
@@ -64,7 +100,12 @@ def apply_revision(item,revisions):
             if field in ("summary","documentSummary") and revision.get("originalSummary") and revision["originalSummary"] != item.get("officialSummary"): continue
             item[field]=revision[field]
     if old and revision.get("title"):
-        item["summary"]=item.get("summary","").replace(old,revision["title"])
+        summary=item.get("summary","")
+        # The machine title inside the summary may be longer than the
+        # truncated card title, so replace the whole quoted heading first.
+        summary,count=re.subn(r"^CABEI 公開採購「.*?」。",
+            f"CABEI 公開採購「{revision['title']}」。",summary,count=1,flags=re.S)
+        item["summary"]=summary if count else summary.replace(old,revision["title"])
     if revision.get("originalDocumentAccess") == item.get("documentAccess") and "documentAccessZh" in revision:
         item["documentAccessZh"] = revision["documentAccessZh"]
     item["revisionSourceTitle"]=revision["originalTitle"]
