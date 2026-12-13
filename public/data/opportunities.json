@@ -209,22 +209,22 @@
     "162014": [],
     "300000030518216": [
       {
-        "name": "中華顧問工程司（CECI）",
-        "role": "工程顧問／專案管理",
-        "why": "公共建設、交通、水利與專案管理能力可支援設計審查或工程顧問角色。",
-        "url": "https://www.ceci.org.tw/en/about/our-story.aspx"
-      },
-      {
-        "name": "亞新工程顧問（MAA Group）",
-        "role": "工程與環境顧問",
-        "why": "可評估建築、基礎設施、環境及專案管理工作，並與當地執業團隊合作。",
-        "url": "https://www2.maaconsultants.com/en/about/detail.php?dpid=2"
+        "name": "崑鼎（ECOVE）",
+        "role": "廢棄物與資源循環營運",
+        "why": "中鼎集團子公司，廢棄物清運、焚化能資源轉換與再生水營運為核心業務，可評估廢棄物整合管理支援。",
+        "url": "https://www.ecove.com/CSR/page.aspx?C=0101&L=CH"
       },
       {
         "name": "中鼎工程（CTCI）",
-        "role": "EPC／工程整合",
-        "why": "可評估工程整合、機電或環境技術分包；現地施工宜由區域夥伴主導。",
+        "role": "環境工程統包",
+        "why": "可評估環境技術、機電與工程整合分包；現地施工宜由區域夥伴主導。",
         "url": "https://www.ctci.com/"
+      },
+      {
+        "name": "中興工程顧問（SINOTECH）",
+        "role": "環境與水利工程顧問",
+        "why": "環工與水利事業單位可支援環境影響評估、水資源與污染整治規劃。",
+        "url": "https://www.sinotech.com.tw/tc/Services.aspx?mid=28"
       }
     ]
   },

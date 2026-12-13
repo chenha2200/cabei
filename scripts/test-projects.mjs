@@ -26,7 +26,7 @@ el("#deadline").value="7";
 assert.equal(run("filteredData().length"),data.opportunities.filter(x=>Math.ceil((new Date(x.deadlineUtc)-Date.now())/86400000)<=7).length);
 el("#deadline").value="all";
 run('activeCapabilities.add("數位科技")');
-assert.ok(run("filteredData().every(x=>x.capabilities.includes('資料中心'))"));
+assert.ok(run("filteredData().length>0 && filteredData().every(x=>x.capabilities.some(c=>['軟體授權','資料中心','電腦設備供應'].includes(c)))"));
 run("activeCapabilities.clear()");
 for(const item of data.opportunities){
  assert.ok(item.sourceUrl.startsWith(data.source+"/"));

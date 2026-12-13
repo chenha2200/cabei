@@ -13,7 +13,7 @@
       "executor": "Fiscalía General de la República (FGR)",
       "sourceLanguage": "es",
       "country": "薩爾瓦多",
-      "industry": "個人／專業顧問",
+      "industry": "電腦設備供應",
       "category": "工程／服務",
       "method": "國際公開招標／一階段一信封",
       "originalMethod": "Licitación Pública Internacional-1E-1S-Una etapa - un sobre",
@@ -21,9 +21,11 @@
       "deadlineUtc": "2026-12-14T06:00:00.000Z",
       "deadlineDate": "2026-12-14",
       "capabilities": [
-        "專案顧問"
+        "電腦設備供應",
+        "系統整合",
+        "維運支援"
       ],
-      "fit": 28,
+      "fit": 68,
       "reason": "可評估台灣設備或產品供應；未核實具本案認證及跨境交付能力的公司，不列具名推薦。",
       "noCompanyReason": "暫無經逐案核對的具名台灣廠商；可先評估供應鏈及當地合作通路。",
       "amount": "未載明",
@@ -231,7 +233,7 @@
       "executor": "Ministerio de Gobernación (MINGOB)",
       "sourceLanguage": "es",
       "country": "瓜地馬拉",
-      "industry": "個人／專業顧問",
+      "industry": "軟體授權採購",
       "category": "工程／服務",
       "method": "價格比較",
       "originalMethod": "Comparación de Precios-CP-Comparación de Precios",
@@ -239,9 +241,10 @@
       "deadlineUtc": "2026-12-16T06:00:00.000Z",
       "deadlineDate": "2026-12-16",
       "capabilities": [
-        "專案顧問"
+        "軟體授權",
+        "原廠授權確認"
       ],
-      "fit": 28,
+      "fit": 72,
       "reason": "可評估台灣設備或產品供應；未核實具本案認證及跨境交付能力的公司，不列具名推薦。",
       "noCompanyReason": "暫無經逐案核對的具名台灣廠商；可先評估供應鏈及當地合作通路。",
       "amount": "未載明",
@@ -273,7 +276,7 @@
       "executor": "Ministerio de Gobernación (MINGOB)",
       "sourceLanguage": "es",
       "country": "瓜地馬拉",
-      "industry": "基礎設施與工程",
+      "industry": "建築工程與監造",
       "category": "工程／服務",
       "method": "國際公開招標／一階段一信封",
       "originalMethod": "Licitación Pública Internacional-1E-1S_PRECAL-Una Etapa-Un Sobre con Precalificación",
@@ -281,9 +284,9 @@
       "deadlineUtc": "2026-12-16T06:00:00.000Z",
       "deadlineDate": "2026-12-16",
       "capabilities": [
-        "水利工程",
-        "土木施工",
-        "測量與施工管理"
+        "建築興建",
+        "工程監造",
+        "設備配置"
       ],
       "fit": 65,
       "reason": "台灣相關技術與工程供應鏈可評估；仍須確認在地履約、實績與聯合投標條款。",
@@ -361,7 +364,7 @@
       "executor": "Ministerio de Salud Pública y Asistencia Social (MSPAS)",
       "sourceLanguage": "es",
       "country": "瓜地馬拉",
-      "industry": "基礎設施與工程",
+      "industry": "醫療建築與設備",
       "category": "工程／服務",
       "method": "國際公開招標／一階段兩信封",
       "originalMethod": "Licitación Pública Internacional-1E-2S-Una etapa - dos sobres",
@@ -369,9 +372,9 @@
       "deadlineUtc": "2026-12-18T06:00:00.000Z",
       "deadlineDate": "2026-12-18",
       "capabilities": [
-        "水利工程",
-        "土木施工",
-        "測量與施工管理"
+        "醫院興建",
+        "醫療設備配置",
+        "機電整合"
       ],
       "fit": 65,
       "reason": "台灣相關技術與工程供應鏈可評估；仍須確認在地履約、實績與聯合投標條款。",
@@ -407,7 +410,7 @@
       "executor": "Entidad de Enlace del Ministerio de Hacienda y Finanzas de la Provincia de Chaco",
       "sourceLanguage": "es",
       "country": "阿根廷",
-      "industry": "設備與安全用品",
+      "industry": "安全防護裝備",
       "category": "貨品",
       "method": "國內公開招標／一階段一信封",
       "originalMethod": "Licitación Pública Nacional-1E-1S-Una etapa - un sobre",
@@ -415,8 +418,9 @@
       "deadlineUtc": "2026-12-21T03:00:00.000Z",
       "deadlineDate": "2026-12-21",
       "capabilities": [
-        "整批供應",
-        "現場安裝"
+        "氣體偵測",
+        "呼吸防護",
+        "熱影像"
       ],
       "fit": 63,
       "reason": "可評估台灣設備或產品供應；未核實具本案認證及跨境交付能力的公司，不列具名推薦。",
@@ -494,7 +498,7 @@
       "executor": "Secretaría de Infraestructura y Transporte (SIT)",
       "sourceLanguage": "es",
       "country": "宏都拉斯",
-      "industry": "基礎設施與工程",
+      "industry": "交通與軌道工程",
       "category": "顧問服務",
       "method": "加速公開徵選",
       "originalMethod": "Concurso Público Acelerado-SBCC-Selección Basada en Calidad y Costo",
@@ -502,9 +506,9 @@
       "deadlineUtc": "2026-12-21T06:00:00.000Z",
       "deadlineDate": "2026-12-21",
       "capabilities": [
-        "水利工程",
-        "土木施工",
-        "測量與施工管理"
+        "公路工程",
+        "軌道工程",
+        "設計與監造"
       ],
       "fit": 65,
       "reason": "台灣相關技術與工程供應鏈可評估；仍須確認在地履約、實績與聯合投標條款。",
@@ -540,7 +544,7 @@
       "executor": "Entidad de Enlace del Ministerio de Hacienda y Finanzas de la Provincia de Chaco",
       "sourceLanguage": "es",
       "country": "阿根廷",
-      "industry": "基礎設施與工程",
+      "industry": "建築工程與監造",
       "category": "顧問服務",
       "method": "Concurso Público Internacional-SBCC-Selección Basada en Calidad y Costo",
       "originalMethod": "Concurso Público Internacional-SBCC-Selección Basada en Calidad y Costo",
@@ -548,9 +552,9 @@
       "deadlineUtc": "2026-12-22T03:00:00.000Z",
       "deadlineDate": "2026-12-22",
       "capabilities": [
-        "水利工程",
-        "土木施工",
-        "測量與施工管理"
+        "建築興建",
+        "工程監造",
+        "設備配置"
       ],
       "fit": 65,
       "reason": "台灣相關技術與工程供應鏈可評估；仍須確認在地履約、實績與聯合投標條款。",
@@ -626,7 +630,7 @@
       "executor": "Ministry of Economic Development (MED)",
       "sourceLanguage": "en",
       "country": "貝里斯",
-      "industry": "設備與安全用品",
+      "industry": "建築工程與監造",
       "category": "工程／服務",
       "method": "國內公開招標／一階段一信封",
       "originalMethod": "Licitación Pública Nacional-1E-1S-Una etapa - un sobre",
@@ -634,10 +638,11 @@
       "deadlineUtc": "2027-01-05T06:00:00.000Z",
       "deadlineDate": "2027-01-05",
       "capabilities": [
-        "整批供應",
-        "現場安裝"
+        "建築興建",
+        "工程監造",
+        "設備配置"
       ],
-      "fit": 63,
+      "fit": 65,
       "reason": "可評估台灣設備或產品供應；未核實具本案認證及跨境交付能力的公司，不列具名推薦。",
       "noCompanyReason": "暫無經逐案核對的具名台灣廠商；可先評估供應鏈及當地合作通路。",
       "amount": "未載明",
@@ -755,7 +760,7 @@
       "executor": "Ministerio de Obras Públicas y de Transporte (MOPT)",
       "sourceLanguage": "es",
       "country": "薩爾瓦多",
-      "industry": "基礎設施與工程",
+      "industry": "交通與軌道工程",
       "category": "工程／服務",
       "method": "徵求報價／一階段一信封",
       "originalMethod": "Solicitud de Ofertas-1E-1S-Una Etapa-Un Sobre",
@@ -763,9 +768,9 @@
       "deadlineUtc": "2027-01-18T06:00:00.000Z",
       "deadlineDate": "2027-01-18",
       "capabilities": [
-        "水利工程",
-        "土木施工",
-        "測量與施工管理"
+        "公路工程",
+        "軌道工程",
+        "設計與監造"
       ],
       "fit": 65,
       "reason": "台灣相關技術與工程供應鏈可評估；仍須確認在地履約、實績與聯合投標條款。",
@@ -793,13 +798,13 @@
       "document": "319",
       "process": "CABEI-WKS-004-2147/2026",
       "originalTitle": "Construction and Equipment of Fairweather Camp Medic Centre",
-      "title": "Fairweather難民營醫療中心的建造和裝置",
+      "title": "Fairweather 營區醫療中心興建與設備配置工程（貝里斯）",
       "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/319-CABEI-WKS-004-2147%2F2026",
       "officialSummary": "Construction and Equipment of Fairweather Camp Medic Centre",
       "executor": "Ministry of Economic Development (MED)",
       "sourceLanguage": "en",
       "country": "貝里斯",
-      "industry": "設備與安全用品",
+      "industry": "醫療建築與設備",
       "category": "工程／服務",
       "method": "國內公開招標／一階段一信封",
       "originalMethod": "Licitación Pública Nacional-1E-1S-Una etapa - un sobre",
@@ -807,16 +812,17 @@
       "deadlineUtc": "2027-01-19T06:00:00.000Z",
       "deadlineDate": "2027-01-19",
       "capabilities": [
-        "整批供應",
-        "現場安裝"
+        "醫院興建",
+        "醫療設備配置",
+        "機電整合"
       ],
-      "fit": 63,
+      "fit": 65,
       "reason": "可評估台灣設備或產品供應；未核實具本案認證及跨境交付能力的公司，不列具名推薦。",
       "noCompanyReason": "暫無經逐案核對的具名台灣廠商；可先評估供應鏈及當地合作通路。",
       "amount": "未載明",
       "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
       "sourceAmount": "411380.25",
-      "summary": "CABEI 公開採購「Fairweather難民營醫療中心的建造和裝置」。Fairweather難民營醫療中心的建造和裝置",
+      "summary": "CABEI 公開採購「Fairweather 營區醫療中心興建與設備配置工程（貝里斯）」。Fairweather 營區醫療中心興建與設備配置工程（貝里斯）",
       "qualifications": [
         "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
       ],
@@ -828,7 +834,8 @@
       "translationVersion": "offline-opus-v2",
       "translationUpdatedAt": "2026-12-12T04:21:19.433107+00:00",
       "documentAccessZh": "https://procurement.gov.bz/opportunities/ adminassistant.bisp@met.gov.bz ProjectManager.rsp@met.gov.bz",
-      "translationWarnings": []
+      "translationWarnings": [],
+      "revisionSourceTitle": "Construction and Equipment of Fairweather Camp Medic Centre"
     },
     {
       "id": "307",
@@ -841,7 +848,7 @@
       "executor": "Organismo Judicial Guatemala (OJ)",
       "sourceLanguage": "es",
       "country": "瓜地馬拉",
-      "industry": "基礎設施與工程",
+      "industry": "建築工程與監造",
       "category": "顧問服務",
       "method": "加速公開徵選",
       "originalMethod": "Concurso Público Acelerado-SBCC-Selección Basada en Calidad y Costo",
@@ -849,9 +856,9 @@
       "deadlineUtc": "2027-01-22T06:00:00.000Z",
       "deadlineDate": "2027-01-22",
       "capabilities": [
-        "水利工程",
-        "土木施工",
-        "測量與施工管理"
+        "建築興建",
+        "工程監造",
+        "設備配置"
       ],
       "fit": 65,
       "reason": "台灣相關技術與工程供應鏈可評估；仍須確認在地履約、實績與聯合投標條款。",
@@ -887,7 +894,7 @@
       "executor": "Ministerio de Obras Públicas y de Transporte (MOPT)",
       "sourceLanguage": "es",
       "country": "薩爾瓦多",
-      "industry": "數位與資通訊",
+      "industry": "軟體授權採購",
       "category": "貨品",
       "method": "國際公開招標／一階段一信封",
       "originalMethod": "Licitación Pública Internacional-1E-1S-Una etapa - un sobre",
@@ -895,10 +902,10 @@
       "deadlineUtc": "2027-01-29T06:00:00.000Z",
       "deadlineDate": "2027-01-29",
       "capabilities": [
-        "資料中心",
-        "系統整合"
+        "軟體授權",
+        "原廠授權確認"
       ],
-      "fit": 88,
+      "fit": 72,
       "reason": "台灣相關技術與工程供應鏈可評估；仍須確認在地履約、實績與聯合投標條款。",
       "noCompanyReason": "暫無經逐案核對的具名台灣廠商；可先評估供應鏈及當地合作通路。",
       "amount": "未載明",
@@ -930,7 +937,7 @@
       "executor": "Instituto Costarricense de Ferrocarriles – TRP (INCOFER – TRP)",
       "sourceLanguage": "es",
       "country": "哥斯大黎加",
-      "industry": "基礎設施與工程",
+      "industry": "交通與軌道工程",
       "category": "顧問服務",
       "method": "品質與價格評選",
       "originalMethod": "Selección Basada en Calidad y Costo-LC_Sin-SEI-Lista Corta (Sin SEI)",
@@ -938,9 +945,9 @@
       "deadlineUtc": "2027-02-08T06:00:00.000Z",
       "deadlineDate": "2027-02-08",
       "capabilities": [
-        "水利工程",
-        "土木施工",
-        "測量與施工管理"
+        "公路工程",
+        "軌道工程",
+        "設計與監造"
       ],
       "fit": 65,
       "reason": "台灣相關技術與工程供應鏈可評估；仍須確認在地履約、實績與聯合投標條款。",
@@ -976,7 +983,7 @@
       "executor": "Secretaría de Infraestructura y Transporte (SIT)",
       "sourceLanguage": "es",
       "country": "宏都拉斯",
-      "industry": "基礎設施與工程",
+      "industry": "交通與軌道工程",
       "category": "顧問服務",
       "method": "加速公開徵選",
       "originalMethod": "Concurso Público Acelerado-SBCC-Selección Basada en Calidad y Costo",
@@ -984,9 +991,9 @@
       "deadlineUtc": "2027-02-15T06:00:00.000Z",
       "deadlineDate": "2027-02-15",
       "capabilities": [
-        "水利工程",
-        "土木施工",
-        "測量與施工管理"
+        "公路工程",
+        "軌道工程",
+        "設計與監造"
       ],
       "fit": 65,
       "reason": "台灣相關技術與工程供應鏈可評估；仍須確認在地履約、實績與聯合投標條款。",
@@ -1020,7 +1027,7 @@
       "executor": "Consejo Nacional de Vialidad - Ruta Uno (CONAVI)",
       "sourceLanguage": "es",
       "country": "哥斯大黎加",
-      "industry": "基礎設施與工程",
+      "industry": "交通與軌道工程",
       "category": "工程／服務",
       "method": "徵求報價／一階段兩信封",
       "originalMethod": "Solicitud de Ofertas-1E-2S-Una Etapa-Dos Sobres",
@@ -1028,9 +1035,9 @@
       "deadlineUtc": "2027-04-21T06:00:00.000Z",
       "deadlineDate": "2027-04-21",
       "capabilities": [
-        "水利工程",
-        "土木施工",
-        "測量與施工管理"
+        "公路工程",
+        "軌道工程",
+        "設計與監造"
       ],
       "fit": 65,
       "reason": "台灣相關技術與工程供應鏈可評估；仍須確認在地履約、實績與聯合投標條款。",
@@ -1190,107 +1197,182 @@
   "taiwanCompanySuggestions": {
     "288": [
       {
-        "name": "中華顧問工程司（CECI）",
-        "role": "工程顧問／專案管理",
-        "why": "公共建設、交通、水利與專案管理能力可支援設計審查或工程顧問角色。",
-        "url": "https://www.ceci.org.tw/en/about/our-story.aspx"
+        "name": "台灣世曦工程顧問（CECI）",
+        "role": "公路／鐵路工程顧問",
+        "why": "公路、橋梁、鐵路與捷運的規劃、設計、監造及專案管理為其核心業務，可評估設計審查或 PMO 角色。",
+        "url": "https://www.ceci.com.tw/"
+      },
+      {
+        "name": "中興工程顧問（SINOTECH）",
+        "role": "交通與軌道工程顧問",
+        "why": "設有軌道事業責任中心，公路、鐵路、捷運與高鐵經驗可支援設計與監造；現地執業須與當地團隊合作。",
+        "url": "https://www.sinotech.com.tw/tc/Services.aspx?mid=28"
       },
       {
         "name": "亞新工程顧問（MAA Group）",
-        "role": "工程與環境顧問",
-        "why": "可評估建築、基礎設施、環境及專案管理工作，並與當地執業團隊合作。",
+        "role": "基礎設施工程顧問",
+        "why": "可評估交通基礎設施設計、環境及專案管理工作，並與當地執業團隊合作。",
         "url": "https://www2.maaconsultants.com/en/about/detail.php?dpid=2"
-      },
-      {
-        "name": "中鼎工程（CTCI）",
-        "role": "EPC／工程整合",
-        "why": "可評估工程整合、機電或環境技術分包；現地施工宜由區域夥伴主導。",
-        "url": "https://www.ctci.com/"
       }
     ],
     "289": [
       {
-        "name": "中華顧問工程司（CECI）",
-        "role": "工程顧問／專案管理",
-        "why": "公共建設、交通、水利與專案管理能力可支援設計審查或工程顧問角色。",
-        "url": "https://www.ceci.org.tw/en/about/our-story.aspx"
+        "name": "台灣世曦工程顧問（CECI）",
+        "role": "公路／鐵路工程顧問",
+        "why": "公路、橋梁、鐵路與捷運的規劃、設計、監造及專案管理為其核心業務，可評估設計審查或 PMO 角色。",
+        "url": "https://www.ceci.com.tw/"
+      },
+      {
+        "name": "中興工程顧問（SINOTECH）",
+        "role": "交通與軌道工程顧問",
+        "why": "設有軌道事業責任中心，公路、鐵路、捷運與高鐵經驗可支援設計與監造；現地執業須與當地團隊合作。",
+        "url": "https://www.sinotech.com.tw/tc/Services.aspx?mid=28"
       },
       {
         "name": "亞新工程顧問（MAA Group）",
-        "role": "工程與環境顧問",
-        "why": "可評估建築、基礎設施、環境及專案管理工作，並與當地執業團隊合作。",
+        "role": "基礎設施工程顧問",
+        "why": "可評估交通基礎設施設計、環境及專案管理工作，並與當地執業團隊合作。",
         "url": "https://www2.maaconsultants.com/en/about/detail.php?dpid=2"
-      },
-      {
-        "name": "中鼎工程（CTCI）",
-        "role": "EPC／工程整合",
-        "why": "可評估工程整合、機電或環境技術分包；現地施工宜由區域夥伴主導。",
-        "url": "https://www.ctci.com/"
       }
     ],
-    "290": [],
+    "290": [
+      {
+        "name": "大同世界科技",
+        "role": "電腦設備供應整合",
+        "why": "電腦及週邊設備批發與系統整合為其登記業務，可評估整批供應與安裝支援。",
+        "url": "https://www.etatung.com/"
+      },
+      {
+        "name": "精誠資訊（SYSTEX）",
+        "role": "企業 IT 設備與服務",
+        "why": "企業 IT 整合與維運服務可搭配設備供應；須確認指定品牌授權。",
+        "url": "https://www.systex.com/"
+      },
+      {
+        "name": "神通資訊（MiTAC）",
+        "role": "系統整合與設備服務",
+        "why": "系統整合與遠距監控維護經驗可評估設備供應及後續維運。",
+        "url": "https://www.mitac.com.tw/"
+      }
+    ],
     "292": [
       {
-        "name": "中華顧問工程司（CECI）",
-        "role": "工程顧問／專案管理",
-        "why": "公共建設、交通、水利與專案管理能力可支援設計審查或工程顧問角色。",
-        "url": "https://www.ceci.org.tw/en/about/our-story.aspx"
+        "name": "潤弘精密工程",
+        "role": "醫療建築統包",
+        "why": "營建統包整合設計、施工與機電，醫療大樓為其承攬類型之一，可評估統包工程分工。",
+        "url": "https://www.rtc.com.tw/company/?e-page-275d712f=2"
       },
       {
-        "name": "亞新工程顧問（MAA Group）",
-        "role": "工程與環境顧問",
-        "why": "可評估建築、基礎設施、環境及專案管理工作，並與當地執業團隊合作。",
-        "url": "https://www2.maaconsultants.com/en/about/detail.php?dpid=2"
+        "name": "互助營造",
+        "role": "醫院建築施工",
+        "why": "公共建築與醫院工程實績，統包承攬含土建機電與設備；海外執照與現地團隊須逐案核對。",
+        "url": "https://www.futsu.com.tw/"
       },
       {
-        "name": "中鼎工程（CTCI）",
-        "role": "EPC／工程整合",
-        "why": "可評估工程整合、機電或環境技術分包；現地施工宜由區域夥伴主導。",
-        "url": "https://www.ctci.com/"
+        "name": "明基三豐醫療器材",
+        "role": "手術室與醫療設備",
+        "why": "手術燈、手術檯、吊塔與手術室整合方案為其產品線，可評估設備配置部分。",
+        "url": "https://benqmedicaltech.com/"
+      },
+      {
+        "name": "中興工程顧問（SINOTECH）",
+        "role": "建築工程顧問",
+        "why": "土木及建築事業單位可支援醫療建築設計審查、監造與專案管理。",
+        "url": "https://www.sinotech.com.tw/tc/Services.aspx?mid=28"
       }
     ],
     "294": [
       {
-        "name": "中華顧問工程司（CECI）",
-        "role": "工程顧問／專案管理",
-        "why": "公共建設、交通、水利與專案管理能力可支援設計審查或工程顧問角色。",
-        "url": "https://www.ceci.org.tw/en/about/our-story.aspx"
-      },
-      {
         "name": "亞新工程顧問（MAA Group）",
-        "role": "工程與環境顧問",
-        "why": "可評估建築、基礎設施、環境及專案管理工作，並與當地執業團隊合作。",
+        "role": "建築與基礎設施顧問",
+        "why": "可評估建築設計、監造、環境及專案管理工作，並與當地執業團隊合作。",
         "url": "https://www2.maaconsultants.com/en/about/detail.php?dpid=2"
       },
       {
-        "name": "中鼎工程（CTCI）",
-        "role": "EPC／工程整合",
-        "why": "可評估工程整合、機電或環境技術分包；現地施工宜由區域夥伴主導。",
-        "url": "https://www.ctci.com/"
+        "name": "中興工程顧問（SINOTECH）",
+        "role": "土木建築工程顧問",
+        "why": "土木及建築事業單位涵蓋建築規劃、結構與專案管理，可支援設計審查與監造。",
+        "url": "https://www.sinotech.com.tw/tc/Services.aspx?mid=28"
+      },
+      {
+        "name": "互助營造",
+        "role": "建築統包施工",
+        "why": "建築工程統包（含土建機電、設備及景觀）與公共建築、醫院、學校實績；海外施工須評估當地合作與執照。",
+        "url": "https://www.futsu.com.tw/"
+      },
+      {
+        "name": "潤弘精密工程",
+        "role": "營建統包／預鑄工法",
+        "why": "甲級營造廠，設計施工統包與預鑄工法可評估工期導向的建築工程；現地施工須與區域夥伴合作。",
+        "url": "https://www.rtc.com.tw/company/?e-page-275d712f=2"
       }
     ],
     "299": [
       {
-        "name": "中華顧問工程司（CECI）",
-        "role": "工程顧問／專案管理",
-        "why": "公共建設、交通、水利與專案管理能力可支援設計審查或工程顧問角色。",
-        "url": "https://www.ceci.org.tw/en/about/our-story.aspx"
+        "name": "台灣世曦工程顧問（CECI）",
+        "role": "公路／鐵路工程顧問",
+        "why": "公路、橋梁、鐵路與捷運的規劃、設計、監造及專案管理為其核心業務，可評估設計審查或 PMO 角色。",
+        "url": "https://www.ceci.com.tw/"
+      },
+      {
+        "name": "中興工程顧問（SINOTECH）",
+        "role": "交通與軌道工程顧問",
+        "why": "設有軌道事業責任中心，公路、鐵路、捷運與高鐵經驗可支援設計與監造；現地執業須與當地團隊合作。",
+        "url": "https://www.sinotech.com.tw/tc/Services.aspx?mid=28"
       },
       {
         "name": "亞新工程顧問（MAA Group）",
-        "role": "工程與環境顧問",
-        "why": "可評估建築、基礎設施、環境及專案管理工作，並與當地執業團隊合作。",
+        "role": "基礎設施工程顧問",
+        "why": "可評估交通基礎設施設計、環境及專案管理工作，並與當地執業團隊合作。",
+        "url": "https://www2.maaconsultants.com/en/about/detail.php?dpid=2"
+      }
+    ],
+    "300": [
+      {
+        "name": "亞新工程顧問（MAA Group）",
+        "role": "建築與基礎設施顧問",
+        "why": "可評估建築設計、監造、環境及專案管理工作，並與當地執業團隊合作。",
         "url": "https://www2.maaconsultants.com/en/about/detail.php?dpid=2"
       },
       {
-        "name": "中鼎工程（CTCI）",
-        "role": "EPC／工程整合",
-        "why": "可評估工程整合、機電或環境技術分包；現地施工宜由區域夥伴主導。",
-        "url": "https://www.ctci.com/"
+        "name": "中興工程顧問（SINOTECH）",
+        "role": "土木建築工程顧問",
+        "why": "土木及建築事業單位涵蓋建築規劃、結構與專案管理，可支援設計審查與監造。",
+        "url": "https://www.sinotech.com.tw/tc/Services.aspx?mid=28"
+      },
+      {
+        "name": "互助營造",
+        "role": "建築統包施工",
+        "why": "建築工程統包（含土建機電、設備及景觀）與公共建築、醫院、學校實績；海外施工須評估當地合作與執照。",
+        "url": "https://www.futsu.com.tw/"
+      },
+      {
+        "name": "潤弘精密工程",
+        "role": "營建統包／預鑄工法",
+        "why": "甲級營造廠，設計施工統包與預鑄工法可評估工期導向的建築工程；現地施工須與區域夥伴合作。",
+        "url": "https://www.rtc.com.tw/company/?e-page-275d712f=2"
       }
     ],
-    "300": [],
-    "301": [],
+    "301": [
+      {
+        "name": "精鼎有限公司",
+        "role": "氣體偵測／呼吸防護／熱像儀",
+        "why": "代理氣體偵測系統、自給式空氣呼吸器（SCBA）、防護裝備與熱像儀，產品線與本類案件高度對應；須確認原廠授權與出口條件。",
+        "url": "https://www.twphc.com/catalog-detail/Microtector-III-G888C/"
+      },
+      {
+        "name": "弘軒科技",
+        "role": "熱影像量測設備",
+        "why": "熱影像攝影與溫度量測系統可評估熱像設備供應部分。",
+        "url": "http://www.gti.tw/"
+      },
+      {
+        "name": "大同世界科技",
+        "role": "智慧安防整合",
+        "why": "智慧安防與系統整合服務可搭配設備供應與安裝支援。",
+        "url": "https://www.etatung.com/"
+      }
+    ],
     "302": [
       {
         "name": "精誠資訊（SYSTEX）",
@@ -1303,73 +1385,110 @@
         "role": "系統整合與維運",
         "why": "可評估平台整合、資料中心服務與技術維運；須確認指定品牌授權。",
         "url": "https://www.iisigroup.com/en/about-en/services/"
+      },
+      {
+        "name": "大同世界科技",
+        "role": "資訊設備與系統整合",
+        "why": "電腦及週邊設備供應、系統整合與智慧安防可對應設備採購與授權案件；須確認品牌授權與跨境交付。",
+        "url": "https://www.etatung.com/"
       }
     ],
     "304": [],
     "305": [
       {
-        "name": "中華顧問工程司（CECI）",
-        "role": "工程顧問／專案管理",
-        "why": "公共建設、交通、水利與專案管理能力可支援設計審查或工程顧問角色。",
-        "url": "https://www.ceci.org.tw/en/about/our-story.aspx"
-      },
-      {
         "name": "亞新工程顧問（MAA Group）",
-        "role": "工程與環境顧問",
-        "why": "可評估建築、基礎設施、環境及專案管理工作，並與當地執業團隊合作。",
+        "role": "建築與基礎設施顧問",
+        "why": "可評估建築設計、監造、環境及專案管理工作，並與當地執業團隊合作。",
         "url": "https://www2.maaconsultants.com/en/about/detail.php?dpid=2"
       },
       {
-        "name": "中鼎工程（CTCI）",
-        "role": "EPC／工程整合",
-        "why": "可評估工程整合、機電或環境技術分包；現地施工宜由區域夥伴主導。",
-        "url": "https://www.ctci.com/"
+        "name": "中興工程顧問（SINOTECH）",
+        "role": "土木建築工程顧問",
+        "why": "土木及建築事業單位涵蓋建築規劃、結構與專案管理，可支援設計審查與監造。",
+        "url": "https://www.sinotech.com.tw/tc/Services.aspx?mid=28"
+      },
+      {
+        "name": "互助營造",
+        "role": "建築統包施工",
+        "why": "建築工程統包（含土建機電、設備及景觀）與公共建築、醫院、學校實績；海外施工須評估當地合作與執照。",
+        "url": "https://www.futsu.com.tw/"
+      },
+      {
+        "name": "潤弘精密工程",
+        "role": "營建統包／預鑄工法",
+        "why": "甲級營造廠，設計施工統包與預鑄工法可評估工期導向的建築工程；現地施工須與區域夥伴合作。",
+        "url": "https://www.rtc.com.tw/company/?e-page-275d712f=2"
       }
     ],
     "306": [
       {
-        "name": "中華顧問工程司（CECI）",
-        "role": "工程顧問／專案管理",
-        "why": "公共建設、交通、水利與專案管理能力可支援設計審查或工程顧問角色。",
-        "url": "https://www.ceci.org.tw/en/about/our-story.aspx"
+        "name": "台灣世曦工程顧問（CECI）",
+        "role": "公路／鐵路工程顧問",
+        "why": "公路、橋梁、鐵路與捷運的規劃、設計、監造及專案管理為其核心業務，可評估設計審查或 PMO 角色。",
+        "url": "https://www.ceci.com.tw/"
+      },
+      {
+        "name": "中興工程顧問（SINOTECH）",
+        "role": "交通與軌道工程顧問",
+        "why": "設有軌道事業責任中心，公路、鐵路、捷運與高鐵經驗可支援設計與監造；現地執業須與當地團隊合作。",
+        "url": "https://www.sinotech.com.tw/tc/Services.aspx?mid=28"
       },
       {
         "name": "亞新工程顧問（MAA Group）",
-        "role": "工程與環境顧問",
-        "why": "可評估建築、基礎設施、環境及專案管理工作，並與當地執業團隊合作。",
+        "role": "基礎設施工程顧問",
+        "why": "可評估交通基礎設施設計、環境及專案管理工作，並與當地執業團隊合作。",
         "url": "https://www2.maaconsultants.com/en/about/detail.php?dpid=2"
-      },
-      {
-        "name": "中鼎工程（CTCI）",
-        "role": "EPC／工程整合",
-        "why": "可評估工程整合、機電或環境技術分包；現地施工宜由區域夥伴主導。",
-        "url": "https://www.ctci.com/"
       }
     ],
     "307": [
       {
-        "name": "中華顧問工程司（CECI）",
-        "role": "工程顧問／專案管理",
-        "why": "公共建設、交通、水利與專案管理能力可支援設計審查或工程顧問角色。",
-        "url": "https://www.ceci.org.tw/en/about/our-story.aspx"
-      },
-      {
         "name": "亞新工程顧問（MAA Group）",
-        "role": "工程與環境顧問",
-        "why": "可評估建築、基礎設施、環境及專案管理工作，並與當地執業團隊合作。",
+        "role": "建築與基礎設施顧問",
+        "why": "可評估建築設計、監造、環境及專案管理工作，並與當地執業團隊合作。",
         "url": "https://www2.maaconsultants.com/en/about/detail.php?dpid=2"
       },
       {
-        "name": "中鼎工程（CTCI）",
-        "role": "EPC／工程整合",
-        "why": "可評估工程整合、機電或環境技術分包；現地施工宜由區域夥伴主導。",
-        "url": "https://www.ctci.com/"
+        "name": "中興工程顧問（SINOTECH）",
+        "role": "土木建築工程顧問",
+        "why": "土木及建築事業單位涵蓋建築規劃、結構與專案管理，可支援設計審查與監造。",
+        "url": "https://www.sinotech.com.tw/tc/Services.aspx?mid=28"
+      },
+      {
+        "name": "互助營造",
+        "role": "建築統包施工",
+        "why": "建築工程統包（含土建機電、設備及景觀）與公共建築、醫院、學校實績；海外施工須評估當地合作與執照。",
+        "url": "https://www.futsu.com.tw/"
+      },
+      {
+        "name": "潤弘精密工程",
+        "role": "營建統包／預鑄工法",
+        "why": "甲級營造廠，設計施工統包與預鑄工法可評估工期導向的建築工程；現地施工須與區域夥伴合作。",
+        "url": "https://www.rtc.com.tw/company/?e-page-275d712f=2"
       }
     ],
     "308": [],
     "309": [],
     "310": [],
-    "311": [],
+    "311": [
+      {
+        "name": "精誠資訊（SYSTEX）",
+        "role": "企業 IT 整合",
+        "why": "企業軟體、資料中心與維運服務可對應授權或設備支援案件。",
+        "url": "https://www.systex.com/"
+      },
+      {
+        "name": "資拓宏宇（IISI）",
+        "role": "系統整合與維運",
+        "why": "可評估平台整合、資料中心服務與技術維運；須確認指定品牌授權。",
+        "url": "https://www.iisigroup.com/en/about-en/services/"
+      },
+      {
+        "name": "大同世界科技",
+        "role": "資訊設備與系統整合",
+        "why": "電腦及週邊設備供應、系統整合與智慧安防可對應設備採購與授權案件；須確認品牌授權與跨境交付。",
+        "url": "https://www.etatung.com/"
+      }
+    ],
     "312": [],
     "313": [],
     "314": [],
@@ -1377,25 +1496,50 @@
     "316": [],
     "317": [
       {
-        "name": "中華顧問工程司（CECI）",
-        "role": "工程顧問／專案管理",
-        "why": "公共建設、交通、水利與專案管理能力可支援設計審查或工程顧問角色。",
-        "url": "https://www.ceci.org.tw/en/about/our-story.aspx"
+        "name": "台灣世曦工程顧問（CECI）",
+        "role": "公路／鐵路工程顧問",
+        "why": "公路、橋梁、鐵路與捷運的規劃、設計、監造及專案管理為其核心業務，可評估設計審查或 PMO 角色。",
+        "url": "https://www.ceci.com.tw/"
+      },
+      {
+        "name": "中興工程顧問（SINOTECH）",
+        "role": "交通與軌道工程顧問",
+        "why": "設有軌道事業責任中心，公路、鐵路、捷運與高鐵經驗可支援設計與監造；現地執業須與當地團隊合作。",
+        "url": "https://www.sinotech.com.tw/tc/Services.aspx?mid=28"
       },
       {
         "name": "亞新工程顧問（MAA Group）",
-        "role": "工程與環境顧問",
-        "why": "可評估建築、基礎設施、環境及專案管理工作，並與當地執業團隊合作。",
+        "role": "基礎設施工程顧問",
+        "why": "可評估交通基礎設施設計、環境及專案管理工作，並與當地執業團隊合作。",
         "url": "https://www2.maaconsultants.com/en/about/detail.php?dpid=2"
-      },
-      {
-        "name": "中鼎工程（CTCI）",
-        "role": "EPC／工程整合",
-        "why": "可評估工程整合、機電或環境技術分包；現地施工宜由區域夥伴主導。",
-        "url": "https://www.ctci.com/"
       }
     ],
-    "319": []
+    "319": [
+      {
+        "name": "潤弘精密工程",
+        "role": "醫療建築統包",
+        "why": "營建統包整合設計、施工與機電，醫療大樓為其承攬類型之一，可評估統包工程分工。",
+        "url": "https://www.rtc.com.tw/company/?e-page-275d712f=2"
+      },
+      {
+        "name": "互助營造",
+        "role": "醫院建築施工",
+        "why": "公共建築與醫院工程實績，統包承攬含土建機電與設備；海外執照與現地團隊須逐案核對。",
+        "url": "https://www.futsu.com.tw/"
+      },
+      {
+        "name": "明基三豐醫療器材",
+        "role": "手術室與醫療設備",
+        "why": "手術燈、手術檯、吊塔與手術室整合方案為其產品線，可評估設備配置部分。",
+        "url": "https://benqmedicaltech.com/"
+      },
+      {
+        "name": "中興工程顧問（SINOTECH）",
+        "role": "建築工程顧問",
+        "why": "土木及建築事業單位可支援醫療建築設計審查、監造與專案管理。",
+        "url": "https://www.sinotech.com.tw/tc/Services.aspx?mid=28"
+      }
+    ]
   },
   "translationCache": {
     "d7c6c88d61deb7c7fa5ea8c96cd982d156f402aab84768a3402841a1eafae561": "【待校訂：分段翻譯】徵聘1名行政助理 CABEI (徵聘一人,在行政股和他的能力範圍內,協助執行股行政主管) 48 月",
