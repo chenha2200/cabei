@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T04:20:40.232Z",
+  "generatedAt": "2026-12-13T16:40:28.404Z",
   "source": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion",
   "opportunities": [
     {
@@ -26,7 +26,7 @@
         "維運支援"
       ],
       "fit": 68,
-      "reason": "可評估台灣設備或產品供應；未核實具本案認證及跨境交付能力的公司，不列具名推薦。",
+      "reason": "台灣相關技術與工程供應鏈可評估；仍須確認在地履約、實績與聯合投標條款。",
       "noCompanyReason": "暫無經逐案核對的具名台灣廠商；可先評估供應鏈及當地合作通路。",
       "amount": "未載明",
       "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
@@ -245,7 +245,7 @@
         "原廠授權確認"
       ],
       "fit": 72,
-      "reason": "可評估台灣設備或產品供應；未核實具本案認證及跨境交付能力的公司，不列具名推薦。",
+      "reason": "台灣相關技術與工程供應鏈可評估；仍須確認在地履約、實績與聯合投標條款。",
       "noCompanyReason": "暫無經逐案核對的具名台灣廠商；可先評估供應鏈及當地合作通路。",
       "amount": "未載明",
       "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
@@ -423,7 +423,7 @@
         "熱影像"
       ],
       "fit": 63,
-      "reason": "可評估台灣設備或產品供應；未核實具本案認證及跨境交付能力的公司，不列具名推薦。",
+      "reason": "台灣相關技術與工程供應鏈可評估；仍須確認在地履約、實績與聯合投標條款。",
       "noCompanyReason": "暫無經逐案核對的具名台灣廠商；可先評估供應鏈及當地合作通路。",
       "amount": "未載明",
       "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
@@ -643,7 +643,7 @@
         "設備配置"
       ],
       "fit": 65,
-      "reason": "可評估台灣設備或產品供應；未核實具本案認證及跨境交付能力的公司，不列具名推薦。",
+      "reason": "台灣相關技術與工程供應鏈可評估；仍須確認在地履約、實績與聯合投標條款。",
       "noCompanyReason": "暫無經逐案核對的具名台灣廠商；可先評估供應鏈及當地合作通路。",
       "amount": "未載明",
       "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
@@ -724,9 +724,9 @@
       "deadlineUtc": "2027-01-12T06:00:00.000Z",
       "deadlineDate": "2027-01-12",
       "capabilities": [
-        "水利工程",
-        "土木施工",
-        "測量與施工管理"
+        "建築興建",
+        "工程監造",
+        "設備配置"
       ],
       "fit": 20,
       "reason": "本案採購個人顧問，不應以台灣企業名單替代個人資格審查。",
@@ -817,22 +817,22 @@
         "機電整合"
       ],
       "fit": 65,
-      "reason": "可評估台灣設備或產品供應；未核實具本案認證及跨境交付能力的公司，不列具名推薦。",
+      "reason": "台灣相關技術與工程供應鏈可評估；仍須確認在地履約、實績與聯合投標條款。",
       "noCompanyReason": "暫無經逐案核對的具名台灣廠商；可先評估供應鏈及當地合作通路。",
       "amount": "未載明",
       "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
       "sourceAmount": "411380.25",
-      "summary": "CABEI 公開採購「Fairweather 營區醫療中心興建與設備配置工程（貝里斯）」。Fairweather 營區醫療中心興建與設備配置工程（貝里斯）",
+      "summary": "CABEI 公開採購「Fairweather 營區醫療中心興建與設備配置工程（貝里斯）」。Fairweather難民營醫療中心的建造和裝置",
       "qualifications": [
         "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
       ],
       "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：Fairweather難民營醫療中心的建造和裝置",
       "analysisMode": "offline-translation",
       "documentAccess": "https://procurement.gov.bz/opportunities/ adminassistant.bisp@met.gov.bz ProjectManager.rsp@met.gov.bz",
-      "translationFingerprint": "34427b7c1ef31bd21f2a732c00c9e056d51a7056fb537622bf99e2ebe85c89e2",
+      "translationFingerprint": "154b2a5870747b8f0b3de26941c12883d5b04d5cccf544bac0329240e696bc42",
       "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
       "translationVersion": "offline-opus-v2",
-      "translationUpdatedAt": "2026-12-12T04:21:19.433107+00:00",
+      "translationUpdatedAt": "2026-12-13T16:40:36.528535+00:00",
       "documentAccessZh": "https://procurement.gov.bz/opportunities/ adminassistant.bisp@met.gov.bz ProjectManager.rsp@met.gov.bz",
       "translationWarnings": [],
       "revisionSourceTitle": "Construction and Equipment of Fairweather Camp Medic Centre"
