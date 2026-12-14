@@ -1,51 +1,7 @@
 {
-  "generatedAt": "2026-12-13T16:40:28.404Z",
+  "generatedAt": "2026-12-14T14:24:35.309Z",
   "source": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion",
   "opportunities": [
-    {
-      "id": "290",
-      "document": "290",
-      "process": "LPI02/2026-FGR-BCIE",
-      "originalTitle": "“Suministro de Computadoras para el Complejo de las Oficinas Centrales de la Fiscalía General de la República de El Salvador”",
-      "title": "薩爾瓦多共和國檢察總長辦公室中央辦公大樓電腦設備供應",
-      "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/290-LPI02%2F2026-FGR-BCIE",
-      "officialSummary": "Suministro de Computadoras para el Complejo de las Oficinas Centrales de la Fiscalía General de la República de El Salvador",
-      "executor": "Fiscalía General de la República (FGR)",
-      "sourceLanguage": "es",
-      "country": "薩爾瓦多",
-      "industry": "電腦設備供應",
-      "category": "工程／服務",
-      "method": "國際公開招標／一階段一信封",
-      "originalMethod": "Licitación Pública Internacional-1E-1S-Una etapa - un sobre",
-      "published": "2026-10-29",
-      "deadlineUtc": "2026-12-14T06:00:00.000Z",
-      "deadlineDate": "2026-12-14",
-      "capabilities": [
-        "電腦設備供應",
-        "系統整合",
-        "維運支援"
-      ],
-      "fit": 68,
-      "reason": "台灣相關技術與工程供應鏈可評估；仍須確認在地履約、實績與聯合投標條款。",
-      "noCompanyReason": "暫無經逐案核對的具名台灣廠商；可先評估供應鏈及當地合作通路。",
-      "amount": "未載明",
-      "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
-      "sourceAmount": "727211.70",
-      "summary": "CABEI 公開採購「薩爾瓦多共和國檢察總長辦公室中央辦公大樓電腦設備供應」。為薩爾瓦多共和國總檢察長辦公室中央辦公室大樓提供計算機",
-      "qualifications": [
-        "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
-      ],
-      "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：為薩爾瓦多共和國總檢察長辦公室中央辦公室大樓提供計算機",
-      "analysisMode": "offline-translation",
-      "documentAccess": "Para descarga en el sitio web del portal de compras de El Salvador www.comprasal.gob.sv, además se publicará en el sitio web del portal de la Fiscalía General de la República de El Salvador, habilitado para ello en el sitio web www.fgr.gob.sv Avenida El Boquerón y Calle Izalco, Urbanización Santa Elena, Lote S/N, distrito de Antiguo Cuscatlán, municipio de La Libertad Este, departamento de La Libertad.",
-      "translationFingerprint": "709030b7d92a8d2f0a681ee180def513202d02b99601a1ddb44ce565d25ebe38",
-      "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
-      "translationVersion": "offline-opus-v2",
-      "translationUpdatedAt": "2026-12-12T04:21:19.254355+00:00",
-      "documentAccessZh": "薩爾瓦多購物入口網站www.comprorasal.gob.sv網站下載時,還將在薩爾瓦多共和國總檢察長辦公室入口網站上公佈,並可在www.fgr.gov.sv Avenida El Boquerón和Calle Izalco網站上公佈,Urbanización Santa。 Elena, Lote S/N,Antiguo Cuscatlán區,埃斯特拉自由市,拉利伯塔德省。",
-      "translationWarnings": [],
-      "revisionSourceTitle": "“Suministro de Computadoras para el Complejo de las Oficinas Centrales de la Fiscalía General de la República de El Salvador”"
-    },
     {
       "id": "304",
       "document": "304",
@@ -1071,7 +1027,6 @@
       }
     ],
     "289": [],
-    "290": [],
     "292": [
       {
         "name": "官方文件取得入口",
@@ -1233,26 +1188,6 @@
         "role": "基礎設施工程顧問",
         "why": "可評估交通基礎設施設計、環境及專案管理工作，並與當地執業團隊合作。",
         "url": "https://www2.maaconsultants.com/en/about/detail.php?dpid=2"
-      }
-    ],
-    "290": [
-      {
-        "name": "大同世界科技",
-        "role": "電腦設備供應整合",
-        "why": "電腦及週邊設備批發與系統整合為其登記業務，可評估整批供應與安裝支援。",
-        "url": "https://www.etatung.com/"
-      },
-      {
-        "name": "精誠資訊（SYSTEX）",
-        "role": "企業 IT 設備與服務",
-        "why": "企業 IT 整合與維運服務可搭配設備供應；須確認指定品牌授權。",
-        "url": "https://www.systex.com/"
-      },
-      {
-        "name": "神通資訊（MiTAC）",
-        "role": "系統整合與設備服務",
-        "why": "系統整合與遠距監控維護經驗可評估設備供應及後續維運。",
-        "url": "https://www.mitac.com.tw/"
       }
     ],
     "292": [
