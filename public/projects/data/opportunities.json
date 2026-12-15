@@ -1,51 +1,7 @@
 {
-  "generatedAt": "2026-12-14T14:24:35.309Z",
+  "generatedAt": "2026-12-15T19:39:52.985Z",
   "source": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion",
   "opportunities": [
-    {
-      "id": "304",
-      "document": "304",
-      "process": "SLV-2025-2337-12836-CI",
-      "originalTitle": "Coordinador General. Salario mensual es de: $7,000.00 con IVA, por un período de 3 años.",
-      "title": "總協調員（月薪 $7,000，含增值稅，聘期 3 年）",
-      "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/304-SLV-2025-2337-12836-CI",
-      "officialSummary": "Contratar los Servicios de Consultoría Individual de un “COORDINADOR GENERAL”, que vele por la efectiva administración, ejecución y liquidación de los Programas Surf City Fase I y Surf City Fase II y la ejecución de los Proyectos correspondientes con base a lo establecido en los Contratos de Préstamos BCIE No. 2337, BCIE No. 2347, y OFID No. 16719P; así como la coordinación de la Unidad Ejecutora, que estará conformada por consultores individuales de diferentes especialidades que garantizarán el cumplimiento y alcance del Programa y de los términos establecidos en los Contratos de Préstamo que financien el Programa.",
-      "executor": "Ministerio de Obras Públicas y de Transporte (MOPT)",
-      "sourceLanguage": "es",
-      "country": "薩爾瓦多",
-      "industry": "個人顧問",
-      "category": "個人顧問",
-      "method": "資格比較",
-      "originalMethod": "Comparación de Calificaciones-CC-Comparación de Calificaciones",
-      "published": "2026-12-01",
-      "deadlineUtc": "2026-12-15T06:00:00.000Z",
-      "deadlineDate": "2026-12-15",
-      "capabilities": [
-        "專案顧問"
-      ],
-      "fit": 20,
-      "reason": "本案採購個人顧問，不應以台灣企業名單替代個人資格審查。",
-      "noCompanyReason": "個人顧問或行政職務，需由符合官方條件的個人申請；公司不是直接投標候選。",
-      "amount": "未載明",
-      "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
-      "sourceAmount": "252000.00",
-      "summary": "CABEI 公開採購「總協調員（月薪 $7,000，含增值稅，聘期 3 年）」。僱用“COORDINADOR GENERAL”個人諮詢服務,以確保對Surf市第一階段和Surf 市一級II方案的有效管理、執行和清算,並根據《公約》的規定執行相應的專案。 【待校訂：分段翻譯】貸款 BCIE 沒有 2337, BCIE 沒有 2347, 與 OFID 沒有 16719 P;以及執行股的協調,執行股將由不同專業的個別顧問組成,以確保該方案的遵守和範圍以及《行動綱領》所規定的條件。 為該方案提供資金的貸款。",
-      "qualifications": [
-        "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
-      ],
-      "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：僱用“COORDINADOR GENERAL”個人諮詢服務,以確保對Surf市第一階段和Surf 市一級II方案的有效管理、執行和清算,並根據《公約》的規定執行相應的專案。 【待校訂：分段翻譯】貸款 BCIE 沒有 2337, BCIE 沒有 2347, 與 OFID 沒有 16719 P;以及執行股的協調,執行股將由不同專業的個別顧問組成,以確保該方案的遵守和範圍以及《行動綱領》所規定的條件。 為該方案提供資金的貸款。",
-      "analysisMode": "offline-translation",
-      "documentAccess": "Solicitar los TDR en la dirección electrónica ucp@mop.gob.sv o descargarlos en el sitio www.comprasal.gob.sv ucp@mop.gob.sv",
-      "translationFingerprint": "8d4b55b69885b41f519ad0e71a7706b98d2175df9b55fae2554f4c07b104ac0c",
-      "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
-      "translationVersion": "offline-opus-v2",
-      "translationUpdatedAt": "2026-12-12T04:21:19.255210+00:00",
-      "documentAccessZh": "在 ucp@mop.gob.sv 的電子郵件地址申請TDR,或在www.comprasal.gob.sv ucp@mop.gob.sv上下載這些地址",
-      "translationWarnings": [
-        "重要資料檢查未通過，保留原文"
-      ],
-      "revisionSourceTitle": "Coordinador General. Salario mensual es de: $7,000.00 con IVA, por un período de 3 años."
-    },
     {
       "id": "316",
       "document": "316",
@@ -750,6 +706,49 @@
       "revisionSourceTitle": "Construcción de paso a desnivel en intersección del Bulevar Constitución (SAL37N A) y calle La Gloria, distrito de Mejicanos, departamento de San Salvador"
     },
     {
+      "id": "321",
+      "document": "321",
+      "process": "NIC-2025-2278-18945-O",
+      "originalTitle": "Construcción de infraestructura de apoyo al manejo seguro de residuos en 22 unidades de salud a nivel nacional\"",
+      "title": "建設基礎設施,支援全國22衛生單位的安全廢物管理",
+      "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/321-NIC-2025-2278-18945-O",
+      "officialSummary": "Objetivos generales de la obra a contratar. Contratación de la(s) empresa(s) para la construcción de 22 casetas para equipos trituradores ubicadas en distintas regiones del país. Las casetas proyectadas estarán diseñadas para albergar equipos trituradores cuya capacidad operativa se ajustará a la demanda específica de cada unidad de salud, garantizando un manejo eficiente de los desechos hospitalarios generados.",
+      "executor": "Ministerio de Salud (MINSA)",
+      "sourceLanguage": "es",
+      "country": "尼加拉瓜",
+      "industry": "永續與環境工程",
+      "category": "工程／服務",
+      "method": "徵求報價／一階段一信封",
+      "originalMethod": "Solicitud de Ofertas-1E-1S-Una Etapa-Un Sobre",
+      "published": "2026-12-14",
+      "deadlineUtc": "2027-01-19T06:00:00.000Z",
+      "deadlineDate": "2027-01-19",
+      "capabilities": [
+        "廢棄物管理",
+        "環境工程",
+        "水務營運"
+      ],
+      "fit": 68,
+      "reason": "台灣相關技術與工程供應鏈可評估；仍須確認在地履約、實績與聯合投標條款。",
+      "noCompanyReason": "暫無經逐案核對的具名台灣廠商；可先評估供應鏈及當地合作通路。",
+      "amount": "未載明",
+      "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
+      "sourceAmount": "668493.00",
+      "summary": "CABEI 公開採購「建設基礎設施,支援全國22衛生單位的安全廢物管理」。公司關於在該國不同地區建造22車廂粉碎裝置的合同。 對每個保健單位的具體需求,確保有效管理醫院產生的廢物。",
+      "qualifications": [
+        "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
+      ],
+      "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：公司關於在該國不同地區建造22車廂粉碎裝置的合同。 對每個保健單位的具體需求,確保有效管理醫院產生的廢物。",
+      "analysisMode": "offline-translation",
+      "documentAccess": "https://www.gestion.nicaraguacompra.gob.ni Oficina de la División de Adquisiciones, Complejo Nacional de Salud “Doctora Concepción Palacios”, costado oeste, Colonia Primero de Mayo. Managua, Nicaragua",
+      "translationFingerprint": "ae8124326df4c93190f1792603dd767f01e5ac131a9c3c098f030c7118a44af5",
+      "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
+      "translationVersion": "offline-opus-v2",
+      "translationUpdatedAt": "2026-12-15T19:40:03.545699+00:00",
+      "documentAccessZh": "採購司https://www.gestion.nicaraguacompra.gob.ni辦公室,尼加拉瓜馬那瓜Colonia Primerro de Mayo西面國家衛生綜合體“Palacios醫生”",
+      "translationWarnings": []
+    },
+    {
       "id": "319",
       "document": "319",
       "process": "CABEI-WKS-004-2147/2026",
@@ -840,6 +839,49 @@
       "revisionSourceTitle": "Supervisión del Proyecto Construcción Complejo Judicial, municipio de Malacatán, San Marcos."
     },
     {
+      "id": "320",
+      "document": "320",
+      "process": "GTM-2026-2181DEFENSAPP-34035-O",
+      "originalTitle": "IDPP-01 Mejora de Sede Central, Mejoramiento de las instalaciones actuales del edificio IDPP Central (Sistema de Agua)",
+      "title": "IDPP-01總部改進、IDPP中央大樓現有設施升級(水系統)",
+      "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/320-GTM-2026-2181DEFENSAPP-34035-O",
+      "officialSummary": "Mejorar las instalaciones del sistema de agua en la Sede Central del Instituto de la Defensa Pública Penal, debido a que actualmente, el suministro de agua no ha sido constante y en muchas ocasiones es insuficiente para la demanda que requieren las dimensiones de la Sede Central del Instituto de la Defensa Pública Penal. Por lo tanto, se busca contar con instalaciones hidráulicas que suministren agua a la Sede Central del Instituto de la Defensa Pública Penal de forma eficiente.",
+      "executor": "Instituto de la Defensa Pública Penal de Guatemala (IDPP)",
+      "sourceLanguage": "es",
+      "country": "瓜地馬拉",
+      "industry": "基礎設施與工程",
+      "category": "工程／服務",
+      "method": "國內公開招標／一階段一信封",
+      "originalMethod": "Licitación Pública Nacional-1E-1S-Una etapa - un sobre",
+      "published": "2026-12-14",
+      "deadlineUtc": "2027-01-25T06:00:00.000Z",
+      "deadlineDate": "2027-01-25",
+      "capabilities": [
+        "水利工程",
+        "土木施工",
+        "測量與施工管理"
+      ],
+      "fit": 65,
+      "reason": "台灣相關技術與工程供應鏈可評估；仍須確認在地履約、實績與聯合投標條款。",
+      "noCompanyReason": "暫無經逐案核對的具名台灣廠商；可先評估供應鏈及當地合作通路。",
+      "amount": "未載明",
+      "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
+      "sourceAmount": "276000.00",
+      "summary": "CABEI 公開採購「IDPP-01總部改進、IDPP中央大樓現有設施升級(水系統)」。改善公共刑事辯護研究所中央總部的供水系統設施,因為供水一直不固定,而且往往不足以滿足對研究所總部規模的需求。 公設刑事辯護處:因此,設法建立水利設施,以有效的方式向公設刑事辯護律師協會中央總部供水。",
+      "qualifications": [
+        "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
+      ],
+      "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：改善公共刑事辯護研究所中央總部的供水系統設施,因為供水一直不固定,而且往往不足以滿足對研究所總部規模的需求。 公設刑事辯護處:因此,設法建立水利設施,以有效的方式向公設刑事辯護律師協會中央總部供水。",
+      "analysisMode": "offline-translation",
+      "documentAccess": "Dirección electronica: https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=31041493&o=5 Dirección electronica: https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=31041493&o=5 Dirección física: 7ª. Avenida 10-35 Zona 1, Ciudad de Guatemala, a partir del 14 de diciembre de 2026 en horario de 10:00 a 15:00 horas, 3er. Nivel Oficina 3-12",
+      "translationFingerprint": "e50473e079d3143146ced8b0ac33526958f195a2a3ac59116ac711653abc4b05",
+      "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
+      "translationVersion": "offline-opus-v2",
+      "translationUpdatedAt": "2026-12-15T19:40:08.240234+00:00",
+      "documentAccessZh": "【待校訂：分段翻譯】電子地址: https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=31041493&o=5 電子地址: https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=31041493&o=5 實際地址: 7 a. 道路 10-35 區 1, 瓜地馬拉城 14 12月31日終了年度 2026 從10:00到15:00小時,3er.辦公室級別3-12",
+      "translationWarnings": []
+    },
+    {
       "id": "302",
       "document": "302",
       "process": "SLV-2026-2237-34040-B",
@@ -881,6 +923,47 @@
       "documentAccessZh": "【待校訂：分段翻譯】- 在網站:www.comprorasal.gob.sv 免費下載。 09:00 小時 26 聯 合 國 2026 直到 23:55 小時 28 一月份的會費 2027. - 公共工程和運輸部從今天起下載www.mop.gob.sv.。 26 聯 合 國 【待校訂：分段翻譯】2026. 要完成透過上述網站的下載程式, 您必須傳送電子郵件到地址 ucp@mop.gob.sv ;透過提供公司名稱、電子郵件和電話號碼進行聯絡,否則程序將無法完成 公共工程和運輸部公共採購股辦公室,Modulo“E”,Plantel La Lechuza Km. 5 1⁄2 Carretera a Santa Tecla對面武裝部隊總參謀部,聖薩爾瓦多,薩爾瓦多,C.A。",
       "translationWarnings": [],
       "revisionSourceTitle": "SUMINISTRO DE EQUIPO INFORMÁTICO, SOFTWARE, LICENCIAS Y PROGRAMA DE FORTALECIMIENTO TÉCNICO EN ENTORNOS COLABORATIVOS DE INTEROPERABILIDAD DIGITAL Y SERVICIOS CONEXOS PARA LA UNIDAD EJECUTORA DEL PROGRAMA"
+    },
+    {
+      "id": "322",
+      "document": "322",
+      "process": "NIC-2025-2263-19928-B",
+      "originalTitle": "Adquisición de Insumos Agrícolas para la producción de semilla",
+      "title": "獲得用於種子生產的農業投入",
+      "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/322-NIC-2025-2263-19928-B",
+      "officialSummary": "Garantizar los requerimientos de insumos agrícolas utilizados en la producción de semillas y materiales para la siembra de categorías superiores en los cultivos de granos básicos, frutas y hortalizas establecidos por el Ministerio Agropecuario a nivel nacional.",
+      "executor": "Ministerio de Hacienda y Crédito Público (MHCP)",
+      "sourceLanguage": "es",
+      "country": "尼加拉瓜",
+      "industry": "個人／專業顧問",
+      "category": "貨品",
+      "method": "國際公開招標／一階段一信封",
+      "originalMethod": "Licitación Pública Internacional-1E-1S-Una etapa - un sobre",
+      "published": "2026-12-16",
+      "deadlineUtc": "2027-02-01T06:00:00.000Z",
+      "deadlineDate": "2027-02-01",
+      "capabilities": [
+        "專案顧問"
+      ],
+      "fit": 28,
+      "reason": "可評估台灣設備或產品供應；未核實具本案認證及跨境交付能力的公司，不列具名推薦。",
+      "noCompanyReason": "暫無經逐案核對的具名台灣廠商；可先評估供應鏈及當地合作通路。",
+      "amount": "未載明",
+      "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
+      "sourceAmount": "460000.00",
+      "summary": "CABEI 公開採購「獲得用於種子生產的農業投入」。保障用於生產種子和材料的農業投入的要求,以便在農業部在國家一級建立的基本穀物、水果和蔬菜作物中種植更高類別的種子和材料。",
+      "qualifications": [
+        "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
+      ],
+      "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：保障用於生產種子和材料的農業投入的要求,以便在農業部在國家一級建立的基本穀物、水果和蔬菜作物中種植更高類別的種子和材料。",
+      "analysisMode": "offline-translation",
+      "documentAccess": "https://www.nicaraguacompra.gob.ni/ Estatua de Montoya 2 c al norte, mano izquierda 2do piso, Managua, Nicaragua.",
+      "translationFingerprint": "d352a9cb45e432aa155ce56fbe09eea7f868b1ac5fd8903f4f3a7df2e35439a9",
+      "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
+      "translationVersion": "offline-opus-v2",
+      "translationUpdatedAt": "2026-12-15T19:40:15.048641+00:00",
+      "documentAccessZh": "北面蒙託亞2的https://www.nicaraguacompra.gob.ni/標誌,左手2do地板,尼加拉瓜馬那瓜。",
+      "translationWarnings": []
     },
     {
       "id": "299",
@@ -1057,7 +1140,6 @@
       }
     ],
     "302": [],
-    "304": [],
     "305": [
       {
         "name": "官方文件取得入口",
@@ -1146,6 +1228,24 @@
       {
         "name": "官方文件取得入口",
         "url": "https://procurement.gov.bz/opportunities/"
+      }
+    ],
+    "320": [
+      {
+        "name": "官方文件取得入口",
+        "url": "https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=31041493&o=5"
+      }
+    ],
+    "321": [
+      {
+        "name": "官方文件取得入口",
+        "url": "https://www.gestion.nicaraguacompra.gob.ni"
+      }
+    ],
+    "322": [
+      {
+        "name": "官方文件取得入口",
+        "url": "https://www.nicaraguacompra.gob.ni/"
       }
     ]
   },
@@ -1328,7 +1428,6 @@
         "url": "https://www.etatung.com/"
       }
     ],
-    "304": [],
     "305": [
       {
         "name": "亞新工程顧問（MAA Group）",
@@ -1474,7 +1573,54 @@
         "why": "土木及建築事業單位可支援醫療建築設計審查、監造與專案管理。",
         "url": "https://www.sinotech.com.tw/tc/Services.aspx?mid=28"
       }
-    ]
+    ],
+    "320": [
+      {
+        "name": "台灣世曦工程顧問（CECI）",
+        "role": "工程顧問／專案管理",
+        "why": "公共建設、交通、水利與專案管理能力可支援設計審查或工程顧問角色。",
+        "url": "https://www.ceci.com.tw/"
+      },
+      {
+        "name": "中興工程顧問（SINOTECH）",
+        "role": "綜合工程顧問",
+        "why": "水利、土木建築、環工、軌道與機電事業單位齊全，可依案件性質切入設計或監造。",
+        "url": "https://www.sinotech.com.tw/tc/Services.aspx?mid=28"
+      },
+      {
+        "name": "亞新工程顧問（MAA Group）",
+        "role": "工程與環境顧問",
+        "why": "可評估建築、基礎設施、環境及專案管理工作，並與當地執業團隊合作。",
+        "url": "https://www2.maaconsultants.com/en/about/detail.php?dpid=2"
+      },
+      {
+        "name": "中鼎工程（CTCI）",
+        "role": "EPC／工程整合",
+        "why": "可評估工程整合、機電或環境技術分包；現地施工宜由區域夥伴主導。",
+        "url": "https://www.ctci.com/"
+      }
+    ],
+    "321": [
+      {
+        "name": "崑鼎（ECOVE）",
+        "role": "廢棄物與資源循環營運",
+        "why": "中鼎集團子公司，廢棄物清運、焚化能資源轉換與再生水營運為核心業務，可評估廢棄物整合管理支援。",
+        "url": "https://www.ecove.com/CSR/page.aspx?C=0101&L=CH"
+      },
+      {
+        "name": "中鼎工程（CTCI）",
+        "role": "環境工程統包",
+        "why": "可評估環境技術、機電與工程整合分包；現地施工宜由區域夥伴主導。",
+        "url": "https://www.ctci.com/"
+      },
+      {
+        "name": "中興工程顧問（SINOTECH）",
+        "role": "環境與水利工程顧問",
+        "why": "環工與水利事業單位可支援環境影響評估、水資源與污染整治規劃。",
+        "url": "https://www.sinotech.com.tw/tc/Services.aspx?mid=28"
+      }
+    ],
+    "322": []
   },
   "translationCache": {
     "d7c6c88d61deb7c7fa5ea8c96cd982d156f402aab84768a3402841a1eafae561": "【待校訂：分段翻譯】徵聘1名行政助理 CABEI (徵聘一人,在行政股和他的能力範圍內,協助執行股行政主管) 48 月",
@@ -1666,6 +1812,15 @@
     "273e1bc9d8f53df9ee63202a6e8a127e1cdf0bee637331ec35d02410c4ac7028": "https://www.mined.gob.sv/2026/12/09/cc-17-2026-mineducyt-bcie/ https://www.comprasal.gob.sv/ 公共採購局-DCP,位於Alameda Juan Pablo II和Calle Guadalupe,總計劃,政府中心,A-1大樓,二級,薩爾瓦多聖薩爾瓦多",
     "36adfcad7785d24e873966411238573804c3a2a5c08849193f8701486c73d174": "Santa Rosa de Copán-Cucuyagua公路改善的最後設計",
     "779e42e31c630a3ec8f6a3fd30b941ad67f4893e7ff01d88d9791b30fdfd18d9": "該專案包括詳細設計(調整、鋪路結構和補充工程)和評價整體可行性——技術、財政、環境、社會和氣候——以改善Santa Rosa de Copán-Cucuyagua公路的27.06公里。 干預包括處理8個地質故障點。",
-    "372f14a36a0a1376fdf2f3074c8c022dee5893d524be83c23d843109dc981273": "Fairweather難民營醫療中心的建造和裝置"
+    "372f14a36a0a1376fdf2f3074c8c022dee5893d524be83c23d843109dc981273": "Fairweather難民營醫療中心的建造和裝置",
+    "7a4b4214faeb2119bd4fcace6374cf7891cb2c1573e7dd90dc168d3a322acf37": "建設基礎設施,支援全國22衛生單位的安全廢物管理",
+    "5c407981299d1685de9341165e10e252c4192ad54194d3afe893b4f11b7b313a": "公司關於在該國不同地區建造22車廂粉碎裝置的合同。 對每個保健單位的具體需求,確保有效管理醫院產生的廢物。",
+    "81995c93a9f49e5338baf3afa3e6935510bc85058caedb4214627d0197b2ca4f": "採購司https://www.gestion.nicaraguacompra.gob.ni辦公室,尼加拉瓜馬那瓜Colonia Primerro de Mayo西面國家衛生綜合體“Palacios醫生”",
+    "d571b7ccfdc23b7efb91bb838bf40f640eb9de561ff2acccf440f5e3eb370578": "IDPP-01總部改進、IDPP中央大樓現有設施升級(水系統)",
+    "34fae1510eed875f6b9dcf9878ba7e4b643d69eadd4647a13a2c925410e43f7b": "改善公共刑事辯護研究所中央總部的供水系統設施,因為供水一直不固定,而且往往不足以滿足對研究所總部規模的需求。 公設刑事辯護處:因此,設法建立水利設施,以有效的方式向公設刑事辯護律師協會中央總部供水。",
+    "1d9ade29006eaa1f4fd01b760bf19aa0e4fa007bd5a1dd05ace5170c8d1f23c0": "【待校訂：分段翻譯】電子地址: https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=31041493&o=5 電子地址: https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=31041493&o=5 實際地址: 7 a. 道路 10-35 區 1, 瓜地馬拉城 14 12月31日終了年度 2026 從10:00到15:00小時,3er.辦公室級別3-12",
+    "a5b5b5b352ef9f800d5c16f38bd2d838106ae68e48a990d7a1355daaad536874": "獲得用於種子生產的農業投入",
+    "45cb6685890dc14ee209f3a45637a24d4e0f4b20d3fa80be22c559f750945e90": "保障用於生產種子和材料的農業投入的要求,以便在農業部在國家一級建立的基本穀物、水果和蔬菜作物中種植更高類別的種子和材料。",
+    "21028e2805fdb2fb78025424d2b88b22495cf044a7f63c5d670a8f809cb0ee2e": "北面蒙託亞2的https://www.nicaraguacompra.gob.ni/標誌,左手2do地板,尼加拉瓜馬那瓜。"
   }
 }
