@@ -1,226 +1,7 @@
 {
-  "generatedAt": "2026-12-15T19:39:52.985Z",
+  "generatedAt": "2026-12-16T11:48:03.698Z",
   "source": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion",
   "opportunities": [
-    {
-      "id": "316",
-      "document": "316",
-      "process": "SLV-2026-2256-41346-CI",
-      "originalTitle": "Contratación de 2 especialistas de control para la Unidad Gestora de Proyectos (UGP) | Cantidad de consultores: 2 | Honorarios mensuales: $2,500.00 | Plazo contractual: 9 meses",
-      "title": "專案管理單位（UGP）控制專家 2 名聘任（月費 $2,500，聘期 9 個月）",
-      "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/316-SLV-2026-2256-41346-CI",
-      "officialSummary": "CONTRATACIÓN DE 2 ESPECIALISTAS DE CONTROL PARA LA UNIDAD GESTORA DE PROYECTOS (UGP)",
-      "executor": "Ministerio de Educación, Ciencia y Tecnología (MINEDUCYT)",
-      "sourceLanguage": "es",
-      "country": "薩爾瓦多",
-      "industry": "個人顧問",
-      "category": "個人顧問",
-      "method": "資格比較",
-      "originalMethod": "Comparación de Calificaciones-CC-Comparación de Calificaciones",
-      "published": "2026-12-09",
-      "deadlineUtc": "2026-12-16T06:00:00.000Z",
-      "deadlineDate": "2026-12-16",
-      "capabilities": [
-        "專案顧問"
-      ],
-      "fit": 20,
-      "reason": "本案採購個人顧問，不應以台灣企業名單替代個人資格審查。",
-      "noCompanyReason": "個人顧問或行政職務，需由符合官方條件的個人申請；公司不是直接投標候選。",
-      "amount": "未載明",
-      "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
-      "sourceAmount": "45000.00",
-      "summary": "CABEI 公開採購「專案管理單位（UGP）控制專家 2 名聘任（月費 $2,500，聘期 9 個月）」。【待校訂：分段翻譯】訂立合同 DE 2 ESPECIALISTAS DE CONTROL PARA LA UNIDAD GESTORA DE PROYECTOS ( UGP )",
-      "qualifications": [
-        "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
-      ],
-      "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：【待校訂：分段翻譯】訂立合同 DE 2 ESPECIALISTAS DE CONTROL PARA LA UNIDAD GESTORA DE PROYECTOS ( UGP )",
-      "analysisMode": "offline-translation",
-      "documentAccess": "https://www.mined.gob.sv/2026/12/09/cc-21-2026-mineducyt-bcie/ https://www.comprasal.gob.sv/ Dirección de Compras Públicas -DCP-, ubicada en Alameda Juan Pablo II y Calle Guadalupe, Plan maestro, Centro de Gobierno, Edificio A-1, Segundo Nivel, San Salvador, El Salvador",
-      "translationFingerprint": "cb82c606370176f9fb88f41eebd615c1e7c65dadef372af61d459484c07d4b7d",
-      "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
-      "translationVersion": "offline-opus-v2",
-      "translationUpdatedAt": "2026-12-12T04:21:19.255548+00:00",
-      "documentAccessZh": "https://www.mined.gob.sv/2026/12/09/cc-21-2026-mineducyt-bcie/ https://www.comprasal.gob.sv/ 公共採購局-DCP,位於Alameda Juan Pablo II和Calle Guadalupe,總計劃,政府中心,A-1大樓,二級,薩爾瓦多聖薩爾瓦多",
-      "translationWarnings": [
-        "重要資料檢查未通過，保留原文"
-      ],
-      "revisionSourceTitle": "Contratación de 2 especialistas de control para la Unidad Gestora de Proyectos (UGP) | Cantidad de consultores: 2 | Honorarios mensuales: $2,500.00 | Plazo contractual: 9 meses"
-    },
-    {
-      "id": "315",
-      "document": "315",
-      "process": "SLV-2025-2256-13944-CI",
-      "originalTitle": "CONTRATACIÓN DE TRES ESPECIALISTAS EN HIDRÁULICA PARA LA UNIDAD GESTORA DE PROYECTOS (UGP). CANTIDAD DE CONSULTORES: 3 | HONORARIO MENSUAL: $3,000.00 | PERIODO DE CONTRATACIÓN: 10 MESES",
-      "title": "專案管理單位（UGP）水利專家 3 名聘任（月費 $3,000，聘期 10 個月）",
-      "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/315-SLV-2025-2256-13944-CI",
-      "officialSummary": "CONTRATACIÓN DE TRES ESPECIALISTAS EN HIDRÁULICA PARA LA UNIDAD GESTORA DE PROYECTOS (UGP)",
-      "executor": "Ministerio de Educación, Ciencia y Tecnología (MINEDUCYT)",
-      "sourceLanguage": "es",
-      "country": "薩爾瓦多",
-      "industry": "個人顧問",
-      "category": "個人顧問",
-      "method": "資格比較",
-      "originalMethod": "Comparación de Calificaciones-CC-Comparación de Calificaciones",
-      "published": "2026-12-09",
-      "deadlineUtc": "2026-12-16T06:00:00.000Z",
-      "deadlineDate": "2026-12-16",
-      "capabilities": [
-        "專案顧問"
-      ],
-      "fit": 20,
-      "reason": "本案採購個人顧問，不應以台灣企業名單替代個人資格審查。",
-      "noCompanyReason": "個人顧問或行政職務，需由符合官方條件的個人申請；公司不是直接投標候選。",
-      "amount": "未載明",
-      "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
-      "sourceAmount": "90000.00",
-      "summary": "CABEI 公開採購「專案管理單位（UGP）水利專家 3 名聘任（月費 $3,000，聘期 10 個月）」。【待校訂：分段翻譯】訂立合同 DE TRES ESPECIALISTAS EN 九頭蛇 PARA LA UNIDAD GESTORA DE PROYECTOS ( UGP )",
-      "qualifications": [
-        "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
-      ],
-      "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：【待校訂：分段翻譯】訂立合同 DE TRES ESPECIALISTAS EN 九頭蛇 PARA LA UNIDAD GESTORA DE PROYECTOS ( UGP )",
-      "analysisMode": "offline-translation",
-      "documentAccess": "https://www.mined.gob.sv/2026/12/09/cc-18-2026-mineducyt-bcie/ https://www.comprasal.gob.sv/ Dirección de Compras Públicas -DCP-, ubicada en Alameda Juan Pablo II y Calle Guadalupe, Plan maestro, Centro de Gobierno, Edificio A-1, Segundo Nivel, San Salvador, El Salvador",
-      "translationFingerprint": "5d2dc330dcdae2e2070f97973096e31fdf1b48e9fba3fe56037546df11f66d4a",
-      "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
-      "translationVersion": "offline-opus-v2",
-      "translationUpdatedAt": "2026-12-12T04:21:19.255821+00:00",
-      "documentAccessZh": "https://www.mined.gob.sv/2026/12/09/cc-18-2026-mineducyt-bcie/ https://www.comprasal.gob.sv/ 公共採購局-DCP,位於Alameda Juan Pablo II和Calle Guadalupe,總計劃,政府中心,A-1大樓,二級,薩爾瓦多聖薩爾瓦多",
-      "translationWarnings": [
-        "重要資料檢查未通過，保留原文"
-      ],
-      "revisionSourceTitle": "CONTRATACIÓN DE TRES ESPECIALISTAS EN HIDRÁULICA PARA LA UNIDAD GESTORA DE PROYECTOS (UGP). CANTIDAD DE CONSULTORES: 3 | HONORARIO MENSUAL: $3,000.00 | PERIODO DE CONTRATACIÓN: 10 MESES"
-    },
-    {
-      "id": "314",
-      "document": "314",
-      "process": "SLV-2025-2256-13943-CI",
-      "originalTitle": "CONTRATACIÓN DE TRES ESPECIALISTAS EN ESTRUCTURAS PARA LA UNIDAD GESTORA DE PROYECTOS (UGP). CANTIDAD DE CONSULTORES: 3 | HONORARIO MENSUAL: $3,000.00 | PERIODO DE CONTRATACIÓN: 10 MESES",
-      "title": "專案管理單位（UGP）結構專家 3 名聘任（月費 $3,000，聘期 10 個月）",
-      "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/314-SLV-2025-2256-13943-CI",
-      "officialSummary": "CONTRATACIÓN DE TRES ESPECIALISTAS EN ESTRUCTURAS PARA LA UNIDAD GESTORA DE PROYECTOS (UGP)",
-      "executor": "Ministerio de Educación, Ciencia y Tecnología (MINEDUCYT)",
-      "sourceLanguage": "es",
-      "country": "薩爾瓦多",
-      "industry": "個人顧問",
-      "category": "個人顧問",
-      "method": "資格比較",
-      "originalMethod": "Comparación de Calificaciones-CC-Comparación de Calificaciones",
-      "published": "2026-12-09",
-      "deadlineUtc": "2026-12-16T06:00:00.000Z",
-      "deadlineDate": "2026-12-16",
-      "capabilities": [
-        "專案顧問"
-      ],
-      "fit": 20,
-      "reason": "本案採購個人顧問，不應以台灣企業名單替代個人資格審查。",
-      "noCompanyReason": "個人顧問或行政職務，需由符合官方條件的個人申請；公司不是直接投標候選。",
-      "amount": "未載明",
-      "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
-      "sourceAmount": "90000.00",
-      "summary": "CABEI 公開採購「專案管理單位（UGP）結構專家 3 名聘任（月費 $3,000，聘期 10 個月）」。【待校訂：分段翻譯】訂立合同 DE TRES ESPECIALISTAS EN ESTRUCTURAS PARA LA UNIDAD GESTORA DE PROYECTOS ( UGP )",
-      "qualifications": [
-        "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
-      ],
-      "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：【待校訂：分段翻譯】訂立合同 DE TRES ESPECIALISTAS EN ESTRUCTURAS PARA LA UNIDAD GESTORA DE PROYECTOS ( UGP )",
-      "analysisMode": "offline-translation",
-      "documentAccess": "https://www.mined.gob.sv/2026/12/09/cc-17-2026-mineducyt-bcie/ https://www.comprasal.gob.sv/ Dirección de Compras Públicas -DCP-, ubicada en Alameda Juan Pablo II y Calle Guadalupe, Plan maestro, Centro de Gobierno, Edificio A-1, Segundo Nivel, San Salvador, El Salvador",
-      "translationFingerprint": "b9b71d378c8c5d4877ad0a9a8cf519f736e2db876547622b0a55e8e9de670214",
-      "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
-      "translationVersion": "offline-opus-v2",
-      "translationUpdatedAt": "2026-12-12T04:21:19.256057+00:00",
-      "documentAccessZh": "https://www.mined.gob.sv/2026/12/09/cc-17-2026-mineducyt-bcie/ https://www.comprasal.gob.sv/ 公共採購局-DCP,位於Alameda Juan Pablo II和Calle Guadalupe,總計劃,政府中心,A-1大樓,二級,薩爾瓦多聖薩爾瓦多",
-      "translationWarnings": [
-        "重要資料檢查未通過，保留原文"
-      ],
-      "revisionSourceTitle": "CONTRATACIÓN DE TRES ESPECIALISTAS EN ESTRUCTURAS PARA LA UNIDAD GESTORA DE PROYECTOS (UGP). CANTIDAD DE CONSULTORES: 3 | HONORARIO MENSUAL: $3,000.00 | PERIODO DE CONTRATACIÓN: 10 MESES"
-    },
-    {
-      "id": "311",
-      "document": "311",
-      "process": "GTM-2026-2181GOBERNACIÓN-37830-S",
-      "originalTitle": "Licencias de programa Autocad para dos computadoras de Infraestructura",
-      "title": "基礎設施部門 2 台電腦 AutoCAD 軟體授權採購",
-      "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/311-GTM-2026-2181GOBERNACI%C3%93N-37830-S",
-      "officialSummary": "Fortalecer la capacidad operativa del personal de la UEEP mediante la adquisición de licencias de AutoCAD para dos computadoras del Área de Infraestructura y de una solución DRM (Digital Rights Management) de protección y control de documentos e información, que garantice el adecuado desempeño de las funciones administrativas, técnicas y operativas, asegurando la continuidad y eficiencia de los procesos institucionales.",
-      "executor": "Ministerio de Gobernación (MINGOB)",
-      "sourceLanguage": "es",
-      "country": "瓜地馬拉",
-      "industry": "軟體授權採購",
-      "category": "工程／服務",
-      "method": "價格比較",
-      "originalMethod": "Comparación de Precios-CP-Comparación de Precios",
-      "published": "2026-12-04",
-      "deadlineUtc": "2026-12-16T06:00:00.000Z",
-      "deadlineDate": "2026-12-16",
-      "capabilities": [
-        "軟體授權",
-        "原廠授權確認"
-      ],
-      "fit": 72,
-      "reason": "台灣相關技術與工程供應鏈可評估；仍須確認在地履約、實績與聯合投標條款。",
-      "noCompanyReason": "暫無經逐案核對的具名台灣廠商；可先評估供應鏈及當地合作通路。",
-      "amount": "未載明",
-      "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
-      "sourceAmount": "14847.24",
-      "summary": "CABEI 公開採購「基礎設施部門 2 台電腦 AutoCAD 軟體授權採購」。加強UEEP人員的業務能力,為基礎設施區兩臺計算機和一臺DRM(數字權利管理)檔案和資訊保護與控制解決方案購置AutoCAD許可證,確保 行政、技術和業務職能,確保業務流程的連續性和效率。",
-      "qualifications": [
-        "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
-      ],
-      "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：加強UEEP人員的業務能力,為基礎設施區兩臺計算機和一臺DRM(數字權利管理)檔案和資訊保護與控制解決方案購置AutoCAD許可證,確保 行政、技術和業務職能,確保業務流程的連續性和效率。",
-      "analysisMode": "offline-translation",
-      "documentAccess": "WWW.GUATECOMPRAS.GT, NOG: 32996837 https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=32996837&o=5",
-      "translationFingerprint": "a0364a3b6aa41682597b9a805c4963f6faba9a9bd2b693a3f7c3f9bf39996c1f",
-      "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
-      "translationVersion": "offline-opus-v2",
-      "translationUpdatedAt": "2026-12-12T04:21:19.256315+00:00",
-      "documentAccessZh": "WWW.GUATECOMPRAS.GT, NOG: 32996837 https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=32996837&o=5",
-      "translationWarnings": [],
-      "revisionSourceTitle": "Licencias de programa Autocad para dos computadoras de Infraestructura"
-    },
-    {
-      "id": "305",
-      "document": "305",
-      "process": "GTM-2026-2181GOBERNACIÓN-38141-O",
-      "originalTitle": "Construcción y Equipamiento del proyecto denominado \"Construcción Centro de Cumplimiento de Condena para Hombres, ubicado Finca Cuyuta, Lote 218, Masagua, Escuintla\"",
-      "title": "男子矯正中心興建與設備配置工程（Finca Cuyuta, Lote 218, Masagua, Escuintla）",
-      "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/305-GTM-2026-2181GOBERNACI%C3%93N-38141-O",
-      "officialSummary": "Identificar a los solicitantes que, conforme a los criterios establecidos en el Documento Base de Precalificación, acrediten la capacidad legal, administrativa, técnica y financiera, así como la experiencia requerida para ejecutar la construcción, el equipamiento y la puesta en marcha del Centro de Cumplimiento de Condena para Hombres, ubicado en Finca Cuyuta, Lote 218, Masagua, Escuintla; conforme al Diseño producto de la Fase de Reinversión del citado proyecto y los ajustes derivados de los planos de taller y de la ingeniería de detalle que resulten necesarios para la coordinación y compatibilización entre especialidades.",
-      "executor": "Ministerio de Gobernación (MINGOB)",
-      "sourceLanguage": "es",
-      "country": "瓜地馬拉",
-      "industry": "建築工程與監造",
-      "category": "工程／服務",
-      "method": "國際公開招標／一階段一信封",
-      "originalMethod": "Licitación Pública Internacional-1E-1S_PRECAL-Una Etapa-Un Sobre con Precalificación",
-      "published": "2026-12-01",
-      "deadlineUtc": "2026-12-16T06:00:00.000Z",
-      "deadlineDate": "2026-12-16",
-      "capabilities": [
-        "建築興建",
-        "工程監造",
-        "設備配置"
-      ],
-      "fit": 65,
-      "reason": "台灣相關技術與工程供應鏈可評估；仍須確認在地履約、實績與聯合投標條款。",
-      "noCompanyReason": "暫無經逐案核對的具名台灣廠商；可先評估供應鏈及當地合作通路。",
-      "amount": "未載明",
-      "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
-      "sourceAmount": "90017114.97",
-      "summary": "CABEI 公開採購「男子矯正中心興建與設備配置工程（Finca Cuyuta, Lote 218, Masagua, Escuintla）」。確定符合資格預審基本檔案所列標準的申請人,證明具備法律、行政、技術和財務能力,以及具備必要經驗,能夠開展該中心的建設、裝置和啟動工作。 男子定罪,位於埃斯昆特拉州Finca Cuyuta、Lote 218, Masagua;根據上述專案再投資階段的設計產品,以及根據車間計劃和對細節工程進行的調整,這些調整對於協調和 專業之間的相容性。",
-      "qualifications": [
-        "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
-      ],
-      "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：確定符合資格預審基本檔案所列標準的申請人,證明具備法律、行政、技術和財務能力,以及具備必要經驗,能夠開展該中心的建設、裝置和啟動工作。 男子定罪,位於埃斯昆特拉州Finca Cuyuta、Lote 218, Masagua;根據上述專案再投資階段的設計產品,以及根據車間計劃和對細節工程進行的調整,這些調整對於協調和 專業之間的相容性。",
-      "analysisMode": "offline-translation",
-      "documentAccess": "https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=32938640&o=5 www.guatecompras.gt, a través del NOG 32938640",
-      "translationFingerprint": "bf8d65fa12255ba37aef6cca66042fc62048554169854168a285d7fe1dcfa7af",
-      "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
-      "translationVersion": "offline-opus-v2",
-      "translationUpdatedAt": "2026-12-12T04:21:19.256607+00:00",
-      "documentAccessZh": "【待校訂：分段翻譯】https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=32938640&o=5 www.guatecompras.gt, 透過 NOG 32938640",
-      "translationWarnings": [],
-      "revisionSourceTitle": "Construcción y Equipamiento del proyecto denominado \"Construcción Centro de Cumplimiento de Condena para Hombres, ubicado Finca Cuyuta, Lote 218, Masagua, Escuintla\""
-    },
     {
       "id": "308",
       "document": "308",
@@ -1140,12 +921,6 @@
       }
     ],
     "302": [],
-    "305": [
-      {
-        "name": "官方文件取得入口",
-        "url": "https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=32938640&o=5"
-      }
-    ],
     "306": [],
     "307": [
       {
@@ -1170,12 +945,6 @@
       }
     ],
     "310": [],
-    "311": [
-      {
-        "name": "官方文件取得入口",
-        "url": "https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=32996837&o=5"
-      }
-    ],
     "312": [
       {
         "name": "官方文件取得入口",
@@ -1186,36 +955,6 @@
       {
         "name": "官方文件取得入口",
         "url": "http://sicc.honducompras.gob.hn/HC/procesos/ProcesoHistorico.aspx?Id0=NQAAADgAAAAwAAAA-lNy67j0DF9E%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=MgAAADAAAAAyAAAANgAAAC0AAAAyAAAAMwAAADMAAAA2AAAALQAAADMAAAA5AAAANgAAADcAAAAyAAAALQAAAEMAAABJAAAA-BDwIGOmrlbY%3d"
-      }
-    ],
-    "314": [
-      {
-        "name": "官方文件取得入口",
-        "url": "https://www.mined.gob.sv/2026/12/09/cc-17-2026-mineducyt-bcie/"
-      },
-      {
-        "name": "官方文件取得入口",
-        "url": "https://www.comprasal.gob.sv/"
-      }
-    ],
-    "315": [
-      {
-        "name": "官方文件取得入口",
-        "url": "https://www.mined.gob.sv/2026/12/09/cc-18-2026-mineducyt-bcie/"
-      },
-      {
-        "name": "官方文件取得入口",
-        "url": "https://www.comprasal.gob.sv/"
-      }
-    ],
-    "316": [
-      {
-        "name": "官方文件取得入口",
-        "url": "https://www.mined.gob.sv/2026/12/09/cc-21-2026-mineducyt-bcie/"
-      },
-      {
-        "name": "官方文件取得入口",
-        "url": "https://www.comprasal.gob.sv/"
       }
     ],
     "317": [
@@ -1428,32 +1167,6 @@
         "url": "https://www.etatung.com/"
       }
     ],
-    "305": [
-      {
-        "name": "亞新工程顧問（MAA Group）",
-        "role": "建築與基礎設施顧問",
-        "why": "可評估建築設計、監造、環境及專案管理工作，並與當地執業團隊合作。",
-        "url": "https://www2.maaconsultants.com/en/about/detail.php?dpid=2"
-      },
-      {
-        "name": "中興工程顧問（SINOTECH）",
-        "role": "土木建築工程顧問",
-        "why": "土木及建築事業單位涵蓋建築規劃、結構與專案管理，可支援設計審查與監造。",
-        "url": "https://www.sinotech.com.tw/tc/Services.aspx?mid=28"
-      },
-      {
-        "name": "互助營造",
-        "role": "建築統包施工",
-        "why": "建築工程統包（含土建機電、設備及景觀）與公共建築、醫院、學校實績；海外施工須評估當地合作與執照。",
-        "url": "https://www.futsu.com.tw/"
-      },
-      {
-        "name": "潤弘精密工程",
-        "role": "營建統包／預鑄工法",
-        "why": "甲級營造廠，設計施工統包與預鑄工法可評估工期導向的建築工程；現地施工須與區域夥伴合作。",
-        "url": "https://www.rtc.com.tw/company/?e-page-275d712f=2"
-      }
-    ],
     "306": [
       {
         "name": "台灣世曦工程顧問（CECI）",
@@ -1503,31 +1216,8 @@
     "308": [],
     "309": [],
     "310": [],
-    "311": [
-      {
-        "name": "精誠資訊（SYSTEX）",
-        "role": "企業 IT 整合",
-        "why": "企業軟體、資料中心與維運服務可對應授權或設備支援案件。",
-        "url": "https://www.systex.com/"
-      },
-      {
-        "name": "資拓宏宇（IISI）",
-        "role": "系統整合與維運",
-        "why": "可評估平台整合、資料中心服務與技術維運；須確認指定品牌授權。",
-        "url": "https://www.iisigroup.com/en/about-en/services/"
-      },
-      {
-        "name": "大同世界科技",
-        "role": "資訊設備與系統整合",
-        "why": "電腦及週邊設備供應、系統整合與智慧安防可對應設備採購與授權案件；須確認品牌授權與跨境交付。",
-        "url": "https://www.etatung.com/"
-      }
-    ],
     "312": [],
     "313": [],
-    "314": [],
-    "315": [],
-    "316": [],
     "317": [
       {
         "name": "台灣世曦工程顧問（CECI）",
