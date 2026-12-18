@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T06:02:47.644Z",
+  "generatedAt": "2026-12-18T04:02:45.595Z",
   "source": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion",
   "opportunities": [
     {
@@ -440,6 +440,47 @@
       "documentAccessZh": "procurement.gov.bz/opportunities/ adminassistant.bisp@met.gov.bz projectmanager.rsp@met.gov.bz",
       "translationWarnings": [],
       "revisionSourceTitle": "Supervision Services for the Construction Works for the Corozal Police Station"
+    },
+    {
+      "id": "324",
+      "document": "324",
+      "process": "NIC-2025-2338-16055-CF",
+      "originalTitle": "Contratación de Servicios de Auditoria Externa Multianual para los Estados Financieros y de cumplimiento del Programa.",
+      "title": "採購用於財務報表和方案合規的多年度外部審計服務。",
+      "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/324-NIC-2025-2338-16055-CF",
+      "officialSummary": "El objetivo de esta auditoría externa es obtener del Auditor una opinión sobre si los Estados Financieros han sido preparados, en todos sus aspectos importantes , de conformidad con los requerimientos del marco de información financiera aceptable, y suministrar información relacionada con la evaluación del sistema de control interno, que deberá efectuar con el alcance previsto en las Normas Internacionales de Auditoria.",
+      "executor": "Empresa Nicaragüense de Acueductos y Alcantarillados Sanitarios (ENACAL)",
+      "sourceLanguage": "es",
+      "country": "尼加拉瓜",
+      "industry": "個人／專業顧問",
+      "category": "顧問服務",
+      "method": "Selección de Firmas Auditoras-Con-LC-Con Lista Corta",
+      "originalMethod": "Selección de Firmas Auditoras-Con-LC-Con Lista Corta",
+      "published": "2026-12-18",
+      "deadlineUtc": "2027-01-18T06:00:00.000Z",
+      "deadlineDate": "2027-01-18",
+      "capabilities": [
+        "專案顧問"
+      ],
+      "fit": 28,
+      "reason": "可評估台灣設備或產品供應；未核實具本案認證及跨境交付能力的公司，不列具名推薦。",
+      "noCompanyReason": "暫無經逐案核對的具名台灣廠商；可先評估供應鏈及當地合作通路。",
+      "amount": "未載明",
+      "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
+      "sourceAmount": "200000.00",
+      "summary": "CABEI 公開採購「採購用於財務報表和方案合規的多年度外部審計服務。」。2. 這次外部審計的目的是徵求審計人對財務報表是否按照可接受的財務報告框架的要求在所有重要方面編制的意見,並提供與財務報表有關的資料。 在《國際審計準則》範圍內對內部控制系統進行評估。",
+      "qualifications": [
+        "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
+      ],
+      "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：2. 這次外部審計的目的是徵求審計人對財務報表是否按照可接受的財務報告框架的要求在所有重要方面編制的意見,並提供與財務報表有關的資料。 在《國際審計準則》範圍內對內部控制系統進行評估。",
+      "analysisMode": "offline-translation",
+      "documentAccess": "www.nicaraguacompra.gob.ni El Contratante pone a disposición de los interesados toda la documentación relacionada a este proceso: Términos de Referencia, Criterios de Evaluación, Formularios de la propuesta, Modelo de Contrato necesarios para la preparación de la propuesta. Dicha información estará disponible sin costo alguno: a. Para descarga en el sitio web: www.nicaraguacompra.gob.ni b. Físicamente en: solicitándolos al correo electrónico: adquisiciones.pisash@enacal.com.ni con copia a compras_a5@enacal.com.ni",
+      "translationFingerprint": "58f00439314de2f5b9ffeb8e50fd3bc38a8d6f2b90627f5103aa23ae1281f272",
+      "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
+      "translationVersion": "offline-opus-v2",
+      "translationUpdatedAt": "2026-12-18T04:03:14.897652+00:00",
+      "documentAccessZh": "合同方向有關各方提供與這一程序有關的所有檔案:編寫建議書所需的職權範圍、評價標準、建議書格式、示範合同。 【待校訂：分段翻譯】a. 可在以下網站下載:www.nicaraguacompra.gob.nib.b. adquisiciones.pisash@enacal.com.ni 複製到 compras_a5@enacal.com.ni",
+      "translationWarnings": []
     },
     {
       "id": "306",
@@ -985,7 +1026,8 @@
         "name": "官方文件取得入口",
         "url": "https://www.comprasal.gob.sv/"
       }
-    ]
+    ],
+    "324": []
   },
   "taiwanCompanySuggestions": {
     "288": [
@@ -1309,7 +1351,8 @@
       }
     ],
     "322": [],
-    "323": []
+    "323": [],
+    "324": []
   },
   "translationCache": {
     "d7c6c88d61deb7c7fa5ea8c96cd982d156f402aab84768a3402841a1eafae561": "【待校訂：分段翻譯】徵聘1名行政助理 CABEI (徵聘一人,在行政股和他的能力範圍內,協助執行股行政主管) 48 月",
@@ -1513,6 +1556,9 @@
     "21028e2805fdb2fb78025424d2b88b22495cf044a7f63c5d670a8f809cb0ee2e": "北面蒙託亞2的https://www.nicaraguacompra.gob.ni/標誌,左手2do地板,尼加拉瓜馬那瓜。",
     "d14842a199f49be6a919614f3ecb4bfc71dc9db6b9b6b4b2e2305e9d2f429248": "【待校訂：分段翻譯】徵聘人員 2 為專案管理股提供社會專家 UGP 顧問人數: 2 月費:美元 2,500.00 合同期限: 9 月數",
     "7c8580914c578aacb588fc1670429c125e72fb6b507cda60171c6d9ecc0dd5ee": "【待校訂：分段翻譯】訂立合同 DE 2 ESPECIALISTAS SOCIALES PARA LA UNIDAD GESTORA DEL PROYECTO  ( UGP )",
-    "8a729c227ec71848fa06df86ad3b0ae7e64d32d61bbbbacf64733c07db21d960": "https://www.mined.gob.sv/2026/12/16/cc-20-2026-mineducyt-bcie/ https://www.comprasal.gob.sv/ 公共採購局-DCP,位於Alameda Juan Pablo II和Calle Guadalupe,總計劃,政府中心,A-1大樓,二級,薩爾瓦多聖薩爾瓦多"
+    "8a729c227ec71848fa06df86ad3b0ae7e64d32d61bbbbacf64733c07db21d960": "https://www.mined.gob.sv/2026/12/16/cc-20-2026-mineducyt-bcie/ https://www.comprasal.gob.sv/ 公共採購局-DCP,位於Alameda Juan Pablo II和Calle Guadalupe,總計劃,政府中心,A-1大樓,二級,薩爾瓦多聖薩爾瓦多",
+    "c0231fd6fdc50cc6a77e52a566ec0633ff6acd195e345cdd7dc197d81f12d354": "採購用於財務報表和方案合規的多年度外部審計服務。",
+    "c44bdf32fa5bc39d00e14ef0ede97fcd78383dffc2449d0e72bbdb94bd216a98": "2. 這次外部審計的目的是徵求審計人對財務報表是否按照可接受的財務報告框架的要求在所有重要方面編制的意見,並提供與財務報表有關的資料。 在《國際審計準則》範圍內對內部控制系統進行評估。",
+    "6d91328fde82a464a49329f9215a6ce25018a3e570462789d9e3b4fd8872ad1f": "合同方向有關各方提供與這一程序有關的所有檔案:編寫建議書所需的職權範圍、評價標準、建議書格式、示範合同。 【待校訂：分段翻譯】a. 可在以下網站下載:www.nicaraguacompra.gob.nib.b. adquisiciones.pisash@enacal.com.ni 複製到 compras_a5@enacal.com.ni"
   }
 }
