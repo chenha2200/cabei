@@ -147,7 +147,7 @@
       "executor": "Entidad de Enlace del Ministerio de Hacienda y Finanzas de la Provincia de Chaco",
       "sourceLanguage": "es",
       "country": "阿根廷",
-      "industry": "建築工程與監造",
+      "industry": "教育技職",
       "category": "顧問服務",
       "method": "Concurso Público Internacional-SBCC-Selección Basada en Calidad y Costo",
       "originalMethod": "Concurso Público Internacional-SBCC-Selección Basada en Calidad y Costo",
@@ -155,9 +155,9 @@
       "deadlineUtc": "2026-12-22T03:00:00.000Z",
       "deadlineDate": "2026-12-22",
       "capabilities": [
-        "建築興建",
+        "教育設施興建",
         "工程監造",
-        "設備配置"
+        "教學設備配置"
       ],
       "fit": 65,
       "reason": "台灣相關技術與工程供應鏈可評估；仍須確認在地履約、實績與聯合投標條款。",

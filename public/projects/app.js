@@ -16,6 +16,7 @@ const capabilityGroups = [
   ["智慧城市", ["智慧城市", "數位治理", "IoT 感測", "智慧建築", "設施管理"]],
   ["環境永續", ["環境影響評估", "ESG", "水污染治理", "湖泊復育", "環境工程", "環境監測", "有機廢棄物", "循環經濟", "碳管理", "雨水排水", "水利工程", "廢棄物管理", "水務營運"]],
   ["研究顧問", ["市場研究", "資料分析", "品牌策略", "調查研究", "投資規劃", "專案顧問"]],
+  ["教育技職", ["技職教育", "職業訓練", "教學設備", "課程與師資培訓", "教育設施興建", "教學設備配置"]],
   ["交通工程", ["軌道顧問", "運輸規劃", "需求預測", "GIS", "可行性研究", "土木施工", "管線工程", "測量與施工管理", "公路工程", "軌道工程", "設計與監造"]],
   ["建築與醫療", ["建築興建", "工程監造", "設備配置", "醫院興建", "醫療設備配置", "機電整合"]],
   ["安全防護", ["氣體偵測", "呼吸防護", "熱影像"]],
@@ -33,7 +34,7 @@ function escapeHTML(value) { return String(value).replace(/[&<>'"]/g, c => ({"&"
 function companiesFor(item) { return taiwanCompanySuggestions[item.id] || []; }
 
 function populateControls() {
-  unique(opportunities.map(x => x.industry)).forEach(value => $("#industry").insertAdjacentHTML("beforeend", `<option value="${escapeHTML(value)}">${escapeHTML(value)}</option>`));
+  unique([...opportunities.map(x => x.industry), "教育技職"]).forEach(value => $("#industry").insertAdjacentHTML("beforeend", `<option value="${escapeHTML(value)}">${escapeHTML(value)}</option>`));
   unique(opportunities.map(x => x.country)).forEach(value => $("#country").insertAdjacentHTML("beforeend", `<option value="${escapeHTML(value)}">${escapeHTML(value)}</option>`));
   capabilityGroups.forEach(([label]) => $("#capabilities").insertAdjacentHTML("beforeend", `<button class="cap-chip" type="button" data-cap="${escapeHTML(label)}" aria-pressed="false">${escapeHTML(label)}</button>`));
 }

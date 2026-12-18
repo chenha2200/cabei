@@ -76,6 +76,8 @@ const companyCatalog = {
 const rules=[
  [/detectores de gases|respiración|cámaras térmicas|gas detectors?|thermal imaging|seguridad personal/i,"安全防護裝備",["氣體偵測","呼吸防護","熱影像"],63,"safetyEquipment"],
  [/hospital|medic centre|medical center|clínica/i,"醫療建築與設備",["醫院興建","醫療設備配置","機電整合"],65,"hospital"],
+ [/(?=.*(?:educaci[oó]n|centros?\s+educativos?|escuela|colegio|universidad|politécnico|instituto\s+(?:de\s+)?formaci[oó]n|formaci[oó]n\s+(?:t[eé]cnic[ao]|profesional|vocacional|superior|laboral)|school|university|vocational|training\s+(?:centre|center|institute)))(?=.*(?:construcci[oó]n|construction|supervisi[oó]n|supervision|infraestructura|infrastructure|equipamiento|equipment|obras|facility|facilities))/i,"教育技職",["教育設施興建","工程監造","教學設備配置"],65,"building"],
+ [/educaci[oó]n|centros?\s+educativos?|escuela|colegio|universidad|politécnico|instituto\s+(?:de\s+)?formaci[oó]n|formaci[oó]n\s+(?:t[eé]cnic[ao]|profesional|vocacional|superior|laboral)|capacitaci[oó]n\s+(?:t[eé]cnic[ao]|profesional|vocacional|laboral)|mobiliario\s+escolar|equipamiento\s+(?:educativo|escolar)|vocational|technical\s+(?:training|education)|\beducation\b|school|university|training\s+(?:centre|center|institute)|\bTVET\b/i,"教育技職",["技職教育","職業訓練","教學設備","課程與師資培訓"],68,null],
  [/tren rápido|ferrocarril|carretera|paso a desnivel|puente|railway|highway|corredor vial|ruta no/i,"交通與軌道工程",["公路工程","軌道工程","設計與監造"],65,"transport"],
  [/zero waste|residuos|saneamiento|agua potable|alcantarillado|ambiental/i,"永續與環境工程",["廢棄物管理","環境工程","水務營運"],68,"environment"],
  [/licencias|autocad/i,"軟體授權採購",["軟體授權","原廠授權確認"],72,"ict"],
