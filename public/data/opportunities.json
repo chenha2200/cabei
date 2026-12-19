@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T05:33:34.644Z",
+  "generatedAt": "2026-12-19T05:24:43.930Z",
   "source": "https://www.bcie.org/adquisiciones-institucionales/en-curso",
   "opportunities": [
     {
@@ -44,14 +44,14 @@
       "revisionSourceTitle": "068/2026 Apoyo a la Gestión Integral de Residuos Sólidos Urbanos de la provincia de Mendoza"
     },
     {
-      "id": "160015",
-      "document": "830",
+      "id": "300000030645591",
+      "document": "830,1",
       "process": "069/2026",
       "country": "區域／未載明",
       "industry": "專業顧問",
       "category": "顧問服務",
       "method": "公開招標",
-      "published": "2026-11-24",
+      "published": "2026-12-18",
       "deadlineUtc": "2026-12-28T23:00:00.000Z",
       "fit": 62,
       "title": "SICA 成員國 2040 年願景規劃顧問服務",
@@ -74,11 +74,11 @@
         "10年(10)在區域發展、經濟融入、戰略規劃或可持續發展議程設計方面的經驗；"
       ],
       "analysisMode": "offline-translation",
-      "documentUrl": "https://www.bcie.org/api/files/file/UCMFA03893617-Aviso.pdf",
-      "translationFingerprint": "865cbb8303d33fc55d4b31a006abf3099316bdf3f409d951f37207f51b785e9c",
+      "documentUrl": "https://www.bcie.org/api/files/file/UCMFA03937719-069%202026%20T%C3%A9rminos%20de%20Referencia.pdf",
+      "translationFingerprint": "dddeb8230eba1f8378bbae6733f0e65ab3c68aec12601a1f9e53cae04b55ebfe",
       "translationModel": "facebook/m2m100_418M (es→zh) + OpenCC s2twp",
       "translationVersion": "offline-guard-v1",
-      "translationUpdatedAt": "2026-12-12T04:21:04.932444+00:00",
+      "translationUpdatedAt": "2026-12-19T05:25:03.438910+00:00",
       "translationWarnings": [],
       "revisionSourceTitle": "069/2026 Consultoría para diseñar y conducir el proceso de formulación de una visión al año 2040 para los países del SICA"
     },
@@ -121,6 +121,47 @@
       "translationWarnings": []
     },
     {
+      "id": "165014",
+      "document": "836",
+      "process": "069/2026",
+      "country": "區域／未載明",
+      "industry": "一般供應",
+      "category": "貨品",
+      "method": "公開詢價",
+      "published": "2026-12-18",
+      "deadlineUtc": "2027-01-08T23:00:00.000Z",
+      "fit": 58,
+      "title": "供應 CABEI 個性化日程和圖書。",
+      "ruleTitle": "“Suministro de Agendas y Libretas Personalizadas para el BCIE”.",
+      "originalTitle": "069/2026 “Suministro de Agendas y Libretas Personalizadas para el BCIE”.",
+      "summary": "CABEI 公開採購「供應 CABEI 個性化日程和圖書。」。CABEI 透過此收購，追求以下目標: 這些專案應該包括關於採購的數量，服務的範圍，數量，個性化水平，以及符合協議的交付時間的詳細資訊。",
+      "capabilities": [
+        "整批供應",
+        "現場安裝"
+      ],
+      "reason": "可由具相關實績的台灣團隊評估合作，但須先核對西語、在地履約及完整資格門檻。",
+      "caveat": "須依 TOR 核對原廠授權、相似實績、人員資格、語言、稅務與跨境交付條件。",
+      "noCompanyReason": "本案偏重在地人力、語言或現場履約，暫不自動列出台灣直接投標候選；建議先尋找中美洲合格主承包或專業夥伴。",
+      "amount": "未載明",
+      "documentSummary": "CABEI 透過此收購，追求以下目標: 這些專案應該包括關於採購的數量，服務的範圍，數量，個性化水平，以及符合協議的交付時間的詳細資訊。 供應商必須在生產和 供應 個性化產品方面展示總體經驗，擁有超過 5 年個性化產品製造和交付經驗，最好在企業紙質或相關部門領域。 預付保證必須在預付之前有效，並在購買訂單的持續時間相同時保持有效 假如預付被存款時，其有效期不得低於預付的全部存款，以滿足 CABEI。 UNA VEZ APROBADO 個性化筆記本 標籤 CRITERIOS 技術 描述 評分 RANGOS DE 評分 公司或專業人士將獲得更高的評分 5 7 年或以上 10 年經驗，優先在企業紙質或相關部門領域。 5 到 7 年 8 1 一般經驗在採購過程，公共和 10% 私人，為 供應 促銷商品或 2 到 5 年 4 機構，突出適應客戶的特定需求的能力。 【待校訂：分段保護翻譯】少於 2 年代 0 3 參考 10 向您提供服務的客戶參考 2 類似的具體經驗 10 百分比 2 參考 5 1 參考 0 • 尺寸: UNA VEZ APROBADO 個性化螺旋日程 標籤 CRITERIOS 技",
+      "qualifications": [
+        "供應商必須在生產和 供應 個性化產品方面展示總體經驗，擁有超過 5 年個性化產品製造和交付經驗，最好在企業紙質或相關部門領域。",
+        "UNA VEZ APROBADO 個性化筆記本 標籤 CRITERIOS 技術 描述 評分 RANGOS DE 評分 公司或專業人士將獲得更高的評分 5 7 年或以上 10 年經驗，優先在企業紙質或相關部門領域。",
+        "5 到 7 年 8 1 一般經驗在採購過程，公共和 10% 私人，為 供應 促銷商品或 2 到 5 年 4 機構，突出適應客戶的特定需求的能力。",
+        "【待校訂：分段保護翻譯】少於 2 年代 0 3 參考 10 向您提供服務的客戶參考 2 類似的具體經驗 10 百分比 2 參考 5 1 參考 0 • 尺寸:",
+        "UNA VEZ APROBADO 個性化螺旋日程 標籤 CRITERIOS 技術描述 評分 RANGOS DE 評分 將向公司或專業人士提供更高的評分，擁有超過 5 7 年或以上 10 多年的經驗，優先從事企業紙質或相關部門。"
+      ],
+      "analysisMode": "offline-translation",
+      "documentUrl": "https://www.bcie.org/api/files/file/UCMFA03937375-Aviso.pdf",
+      "translationFingerprint": "b33d1f0324623dad3421eb8ecb2a99e59201100ba6a7db34c1f26780d0f37e3f",
+      "translationModel": "facebook/m2m100_418M (es→zh) + OpenCC s2twp",
+      "translationVersion": "offline-guard-v1",
+      "translationUpdatedAt": "2026-12-19T05:25:59.559754+00:00",
+      "translationWarnings": [
+        "重要資料檢查未通過，保留原文"
+      ]
+    },
+    {
       "id": "162014",
       "document": "833",
       "process": "068/2026",
@@ -156,6 +197,47 @@
         "重要資料檢查未通過，保留原文"
       ],
       "revisionSourceTitle": "068/2026 Project Officer for CABEI Projects in Belize"
+    },
+    {
+      "id": "166014",
+      "document": "837",
+      "process": "071/2026",
+      "country": "瓜地馬拉",
+      "industry": "永續與環境顧問",
+      "category": "顧問服務",
+      "method": "公開招標",
+      "published": "2026-12-18",
+      "deadlineUtc": "2027-01-13T23:00:00.000Z",
+      "fit": 72,
+      "title": "技術、經濟、環境、法律和社會可預測性研究，用於在瓜地馬拉市、Aurora機場和瓜地馬拉古城之間實施大規模城市通訊系統",
+      "ruleTitle": "Estudio de Prefactibilidad técnica, económica, ambiental, legal y social para la implementación de un sistema de teleférico urbano masivo entre la Ciudad de Guatemala, Aeropuerto de la Aurora y la ciudad de Antigua Guatemala",
+      "originalTitle": "071/2026 Estudio de Prefactibilidad técnica, económica, ambiental, legal y social para la implementación de un sistema de teleférico urbano masivo entre la Ciudad de Guatemala, Aeropuerto de la Aurora y la ciudad de Antigua Guatemala",
+      "summary": "CABEI 公開採購「技術、經濟、環境、法律和社會可預測性研究，用於在瓜地馬拉市、Aurora機場和瓜地馬拉古城之間實施大規模城市通訊系統」。UNA VEZ APROBADO 1.2 顧問服務 1.2.1 CABEI 需要採購諮詢公司的服務，以制定技術、經濟、環境、法律和社會可行性研究，確定電話系統的可行性，併為其結構提供基礎。 實施。 【待校訂：分段保護翻譯】提議 DE LA 契約 和 CABEI 需要採購諮詢公司的服務，以開發技術、經濟、環境、法律和社會預先性研究，以實現城市大規模電信系統。 瓜地馬拉 , 阿羅拉機場和 古城 瓜地馬拉。",
+      "capabilities": [
+        "廢棄物管理",
+        "環境影響評估",
+        "環境工程"
+      ],
+      "reason": "台灣工程顧問與設備供應鏈可切入設計、技術或專案管理，但現地執照、施工與西語團隊仍需區域夥伴。",
+      "caveat": "須核對當地執業資格、強制現勘、工程保險、財務門檻及聯合投標規則。",
+      "amount": "未載明",
+      "documentSummary": "UNA VEZ APROBADO 1.2 顧問服務 1.2.1 CABEI 需要採購諮詢公司的服務，以制定技術、經濟、環境、法律和社會可行性研究，確定電話系統的可行性，併為其結構提供基礎。 實施。 【待校訂：分段保護翻譯】提議 DE LA 契約 和 CABEI 需要採購諮詢公司的服務，以開發技術、經濟、環境、法律和社會預先性研究，以實現城市大規模電信系統。 瓜地馬拉 , 阿羅拉機場和 古城 瓜地馬拉。 如果發現資訊漏洞，顧問必須進行初級資訊提取 • 基本需求估計(當前年份)和短期、中期和長期預測(5, 10, 20年份)。 • 至少10年(10)與多學科團隊積累的經驗，在城市交通專案，移動基礎設施或整合公共交通系統的制定，評估或設計。 至少15年(15)在城市交通或可持續移動的複雜專案協調經驗。 至少8年(8)在設計、評估或實施電纜航空運輸系統的經驗。 1.5 工作團隊經驗 需要 1.5.1 諮詢公司必須在研究的關鍵領域擁有經過驗證的經驗的多學科技術團隊。 每個團隊成員都必須具備相關的專業培訓、專業專業知識和類似專案的先前經驗，最好在拉丁美洲開展。",
+      "qualifications": [
+        "• 至少10年(10)與多學科團隊積累的經驗，在城市交通專案，移動基礎設施或整合公共交通系統的制定，評估或設計。",
+        "1.5 工作團隊經驗 需要 1.5.1 諮詢公司必須在研究的關鍵領域擁有經過驗證的經驗的多學科技術團隊。",
+        "每個團隊成員都必須具備相關的專業培訓、專業專業知識和類似專案的先前經驗，最好在拉丁美洲開展。",
+        "至少15年(15)在城市交通或可持續移動的複雜專案協調經驗。",
+        "至少8年(8)在設計、評估或實施電纜航空運輸系統的經驗。"
+      ],
+      "analysisMode": "offline-translation",
+      "documentUrl": "https://www.bcie.org/api/files/file/UCMFA03937474-Aviso.pdf",
+      "translationFingerprint": "c2b18adec6e79b21e753ab520110093c61a22ba314c84d548c3248c43935f6a3",
+      "translationModel": "facebook/m2m100_418M (es→zh) + OpenCC s2twp",
+      "translationVersion": "offline-guard-v1",
+      "translationUpdatedAt": "2026-12-19T05:26:42.156284+00:00",
+      "translationWarnings": [
+        "重要資料檢查未通過，保留原文"
+      ]
     },
     {
       "id": "159014",
@@ -210,16 +292,6 @@
         "url": "https://www.bcie.org/api/files/file/UCMFA03882671-Aviso.pdf"
       }
     ],
-    "160015": [
-      {
-        "name": "Aviso.pdf",
-        "url": "https://www.bcie.org/api/files/file/UCMFA03893617-Aviso.pdf"
-      },
-      {
-        "name": "069 2026 Términos de Referencia.pdf",
-        "url": "https://www.bcie.org/api/files/file/UCMFA03893616-069%202026%20T%C3%A9rminos%20de%20Referencia.pdf"
-      }
-    ],
     "162014": [
       {
         "name": "Notice.pdf",
@@ -228,6 +300,36 @@
       {
         "name": "068 2026 Terms of Reference.pdf",
         "url": "https://www.bcie.org/api/files/file/UCMFA03922613-068%202026%20Terms%20of%20Reference.pdf"
+      }
+    ],
+    "165014": [
+      {
+        "name": "Aviso.pdf",
+        "url": "https://www.bcie.org/api/files/file/UCMFA03937375-Aviso.pdf"
+      },
+      {
+        "name": "069 Términos de Referencia.pdf",
+        "url": "https://www.bcie.org/api/files/file/UCMFA03937374-069%20Te%CC%81rminos%20de%20Referencia.pdf"
+      },
+      {
+        "name": "Anexo 5 Formato Oferta Técnica.docx",
+        "url": "https://www.bcie.org/api/files/file/UCMFA03937325-Anexo%205%20Formato%20Oferta%20T%C3%A9cnica.docx"
+      }
+    ],
+    "166014": [
+      {
+        "name": "Aviso.pdf",
+        "url": "https://www.bcie.org/api/files/file/UCMFA03937474-Aviso.pdf"
+      },
+      {
+        "name": "071 2026 Términos de Referencia.pdf",
+        "url": "https://www.bcie.org/api/files/file/UCMFA03937472-071%202026%20T%C3%A9rminos%20de%20Referencia.pdf"
+      }
+    ],
+    "300000030645591": [
+      {
+        "name": "069 2026 Términos de Referencia.pdf",
+        "url": "https://www.bcie.org/api/files/file/UCMFA03937719-069%202026%20T%C3%A9rminos%20de%20Referencia.pdf"
       }
     ],
     "300000030633641": [
@@ -257,8 +359,29 @@
   },
   "taiwanCompanySuggestions": {
     "159014": [],
-    "160015": [],
     "162014": [],
+    "165014": [],
+    "166014": [
+      {
+        "name": "崑鼎（ECOVE）",
+        "role": "廢棄物與資源循環營運",
+        "why": "中鼎集團子公司，廢棄物清運、焚化能資源轉換與再生水營運為核心業務，可評估廢棄物整合管理支援。",
+        "url": "https://www.ecove.com/CSR/page.aspx?C=0101&L=CH"
+      },
+      {
+        "name": "中鼎工程（CTCI）",
+        "role": "環境工程統包",
+        "why": "可評估環境技術、機電與工程整合分包；現地施工宜由區域夥伴主導。",
+        "url": "https://www.ctci.com/"
+      },
+      {
+        "name": "中興工程顧問（SINOTECH）",
+        "role": "環境與水利工程顧問",
+        "why": "環工與水利事業單位可支援環境影響評估、水資源與污染整治規劃。",
+        "url": "https://www.sinotech.com.tw/tc/Services.aspx?mid=28"
+      }
+    ],
+    "300000030645591": [],
     "300000030633641": [],
     "300000030518216": [
       {
@@ -566,6 +689,24 @@
     "88277af067539d769d16bc742a1e1ddfb5b2b1978a8ab2c2594a9250b075f3e3": "1.2 目的為 採購 1.2.1 採購公司的服務，以審查和評估 CABEI 現行過程地圖，設計機構過程地圖，並進行在該地圖中確定的過程的模擬。",
     "4b28eb899f629bca621575fada9f93b3c0438a8b3926220878fb3516baee2cd0": "在合夥公司的情況下，每個參與企業必須至少有五年(5)的市場存在，並具有所需的具體經驗。",
     "9f90ddefe0e83b558c8a7f237ec0696d8a301f780edbeb14d42c1819f50fedab": "銀行或金融服務、多邊銀行或國際機構專案經驗 1.5 需要的工作團隊經驗 1.5.1 承包商必須提供具有以下經驗的多學科工作團隊:",
-    "96320977e4d7218eb5709b36a810a9d6c10b24cd42510d8653796a318f47e44a": "BPMN 2.0 或其它等級的處理和模擬經驗，使用專門的模擬工具和 8 V09-2026-2 公共:"
+    "96320977e4d7218eb5709b36a810a9d6c10b24cd42510d8653796a318f47e44a": "BPMN 2.0 或其它等級的處理和模擬經驗，使用專門的模擬工具和 8 V09-2026-2 公共:",
+    "eb5d12b13ec814b50fc985a66e5b5998289caa06c0a00fda671af47c6d180018": "供應 CABEI 個性化日程和圖書。",
+    "001d9a3decec2b41c0ed69253e4bf46b7b04aa26cee14631f6d3b3b374001a24": "CABEI 透過此收購，追求以下目標:",
+    "45fa87b9e53d21c71d704e550d30e2f138e454c26a60ef460110c0d2b82cbd4c": "這些專案應該包括關於採購的數量，服務的範圍，數量，個性化水平，以及符合協議的交付時間的詳細資訊。",
+    "f60e7250abe9216f54fe0d085ee62a9a2cd2792a8f138e494ec5f4051d13b717": "供應商必須在生產和 供應 個性化產品方面展示總體經驗，擁有超過 5 年個性化產品製造和交付經驗，最好在企業紙質或相關部門領域。",
+    "80c0a7970a75cc9345400180d537baca5499a142fc07da1a2e069e02b47845d2": "預付保證必須在預付之前有效，並在購買訂單的持續時間相同時保持有效 假如預付被存款時，其有效期不得低於預付的全部存款，以滿足 CABEI。",
+    "23da6a996d39881778240e13425d4cb786bb328ea942e359f28dea101ef7a8b0": "UNA VEZ APROBADO 個性化筆記本 標籤 CRITERIOS 技術 描述 評分 RANGOS DE 評分 公司或專業人士將獲得更高的評分 5 7 年或以上 10 年經驗，優先在企業紙質或相關部門領域。",
+    "680c1bad6db4b58f8062df3577fe2eee71a1d1c7d9b90cd1eb847a4c303ff104": "5 到 7 年 8 1 一般經驗在採購過程，公共和 10% 私人，為 供應 促銷商品或 2 到 5 年 4 機構，突出適應客戶的特定需求的能力。",
+    "7d28e6b5dee1c0a22072328d75ec8d272b40fd10985938dee08221e7f55645ae": "【待校訂：分段保護翻譯】少於 2 年代 0 3 參考 10 向您提供服務的客戶參考 2 類似的具體經驗 10 百分比 2 參考 5 1 參考 0 • 尺寸:",
+    "988b2244539854a88014e781835787b9cf11d667d18c6d09b6180341a75bf588": "UNA VEZ APROBADO 個性化螺旋日程 標籤 CRITERIOS 技術描述 評分 RANGOS DE 評分 將向公司或專業人士提供更高的評分，擁有超過 5 7 年或以上 10 多年的經驗，優先從事企業紙質或相關部門。",
+    "8f032666636bd318c632b5f91645cdf6a713bcea008bcde2d18eb3a65b6bf650": "技術、經濟、環境、法律和社會可預測性研究，用於在瓜地馬拉市、Aurora機場和瓜地馬拉古城之間實施大規模城市通訊系統",
+    "2f0260a45eb6e82d8c2a34c9a7348f1cff616df1d732a01f82e42a0f7eba3c11": "UNA VEZ APROBADO 1.2 顧問服務 1.2.1 CABEI 需要採購諮詢公司的服務，以制定技術、經濟、環境、法律和社會可行性研究，確定電話系統的可行性，併為其結構提供基礎。 實施。",
+    "25e5efa60883badb8b6b036f20401bfed50417b2845c40ed5d1345027197cf55": "【待校訂：分段保護翻譯】提議 DE LA 契約 和 CABEI 需要採購諮詢公司的服務，以開發技術、經濟、環境、法律和社會預先性研究，以實現城市大規模電信系統。 瓜地馬拉 , 阿羅拉機場和 古城 瓜地馬拉。",
+    "878effcc4422ec39ee658cbd83de0790aae4bb1c16c3982fe5dab64fa374681e": "如果發現資訊漏洞，顧問必須進行初級資訊提取 • 基本需求估計(當前年份)和短期、中期和長期預測(5, 10, 20年份)。",
+    "785bbbab3fad1942cb9c0ab7ef383a54aa5db04a12613ec8d7b695482ff7d95f": "• 至少10年(10)與多學科團隊積累的經驗，在城市交通專案，移動基礎設施或整合公共交通系統的制定，評估或設計。",
+    "386cf7a3a4455fe61484f29b369ed832fbafd319782ba4c53c17828faf7ced9f": "至少15年(15)在城市交通或可持續移動的複雜專案協調經驗。",
+    "7f9fa2ed6192d327061a7ddf30729388db92f49ce1f0e9027dbecb84a1b9952b": "至少8年(8)在設計、評估或實施電纜航空運輸系統的經驗。",
+    "d667cfda4b6b315d0c309b885ba136f9fe742bfce4038936d5a5a82ebfdc0f49": "1.5 工作團隊經驗 需要 1.5.1 諮詢公司必須在研究的關鍵領域擁有經過驗證的經驗的多學科技術團隊。",
+    "d40f87bb8be6250b32b711324a7ab3f95f2cfe6ebb14ada2c5c32b88aac5f669": "每個團隊成員都必須具備相關的專業培訓、專業專業知識和類似專案的先前經驗，最好在拉丁美洲開展。"
   }
 }

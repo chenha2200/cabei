@@ -1,53 +1,7 @@
 {
-  "generatedAt": "2026-12-18T04:02:45.595Z",
+  "generatedAt": "2026-12-19T05:24:44.749Z",
   "source": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion",
   "opportunities": [
-    {
-      "id": "292",
-      "document": "292",
-      "process": "GTM-2026-2230-38875-O",
-      "originalTitle": "Contrato Llave en Mano para el Diseño, Construcción, Equipamiento y Puesta en Marcha del Nuevo Hospital de Cobán, Alta Verapaz (SNIP 336761)",
-      "title": "Alta Verapaz 省 Cobán 新醫院設計、興建、設備配置與啟用統包工程（SNIP 336761）",
-      "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/292-GTM-2026-2230-38875-O",
-      "officialSummary": "Licitación Pública Internacional -Contrato Llave en Mano para el Diseño, Construcción, Equipamiento y Puesta en Marcha del Nuevo Hospital de Cobán, Alta Verapaz (SNIP 336761) -LPI BCIE 2230 01-2026",
-      "executor": "Ministerio de Salud Pública y Asistencia Social (MSPAS)",
-      "sourceLanguage": "es",
-      "country": "瓜地馬拉",
-      "industry": "醫療建築與設備",
-      "category": "工程／服務",
-      "method": "國際公開招標／一階段兩信封",
-      "originalMethod": "Licitación Pública Internacional-1E-2S-Una etapa - dos sobres",
-      "published": "2026-10-30",
-      "deadlineUtc": "2026-12-18T06:00:00.000Z",
-      "deadlineDate": "2026-12-18",
-      "capabilities": [
-        "醫院興建",
-        "醫療設備配置",
-        "機電整合"
-      ],
-      "fit": 65,
-      "reason": "台灣相關技術與工程供應鏈可評估；仍須確認在地履約、實績與聯合投標條款。",
-      "noCompanyReason": "暫無經逐案核對的具名台灣廠商；可先評估供應鏈及當地合作通路。",
-      "amount": "未載明",
-      "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
-      "sourceAmount": "78920000.00",
-      "summary": "CABEI 公開採購「Alta Verapaz 省 Cobán 新醫院設計、興建、設備配置與啟用統包工程（SNIP 336761）」。【待校訂：分段翻譯】國際公共標書 -- -- 上維拉帕斯科萬新醫院設計、建造、裝置和開辦的手持鑰匙合同 SNIP 336761 ) - LPI BCIE 2230 01-2026",
-      "qualifications": [
-        "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
-      ],
-      "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：【待校訂：分段翻譯】國際公共標書 -- -- 上維拉帕斯科萬新醫院設計、建造、裝置和開辦的手持鑰匙合同 SNIP 336761 ) - LPI BCIE 2230 01-2026",
-      "analysisMode": "offline-translation",
-      "documentAccess": "https://www.guatecompras.gt/ NOG: 32285825 https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=32285825&o=5 En la pestaña: Documentos del Proceso de Contratación En el apartado: Bases, especificaciones generales o términos de referencia",
-      "translationFingerprint": "51eede379779411ec8d33964a7c5d39264ba5cd014de706bc5839ce3f3908fd2",
-      "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
-      "translationVersion": "offline-opus-v2",
-      "translationUpdatedAt": "2026-12-12T04:21:19.257113+00:00",
-      "documentAccessZh": "【待校訂：分段翻譯】https://www.guatecompras.gt/ NOG : 32285825 https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=32285825&o=5 欄目:採購過程檔案,欄目:基礎、一般規格或職權範圍",
-      "translationWarnings": [
-        "重要資料檢查未通過，保留原文"
-      ],
-      "revisionSourceTitle": "Contrato Llave en Mano para el Diseño, Construcción, Equipamiento y Puesta en Marcha del Nuevo Hospital de Cobán, Alta Verapaz (SNIP 336761)"
-    },
     {
       "id": "301",
       "document": "301",
@@ -931,16 +885,6 @@
       }
     ],
     "289": [],
-    "292": [
-      {
-        "name": "官方文件取得入口",
-        "url": "https://www.guatecompras.gt/"
-      },
-      {
-        "name": "官方文件取得入口",
-        "url": "https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=32285825&o=5"
-      }
-    ],
     "294": [],
     "299": [
       {
@@ -1068,32 +1012,6 @@
         "role": "基礎設施工程顧問",
         "why": "可評估交通基礎設施設計、環境及專案管理工作，並與當地執業團隊合作。",
         "url": "https://www2.maaconsultants.com/en/about/detail.php?dpid=2"
-      }
-    ],
-    "292": [
-      {
-        "name": "潤弘精密工程",
-        "role": "醫療建築統包",
-        "why": "營建統包整合設計、施工與機電，醫療大樓為其承攬類型之一，可評估統包工程分工。",
-        "url": "https://www.rtc.com.tw/company/?e-page-275d712f=2"
-      },
-      {
-        "name": "互助營造",
-        "role": "醫院建築施工",
-        "why": "公共建築與醫院工程實績，統包承攬含土建機電與設備；海外執照與現地團隊須逐案核對。",
-        "url": "https://www.futsu.com.tw/"
-      },
-      {
-        "name": "明基三豐醫療器材",
-        "role": "手術室與醫療設備",
-        "why": "手術燈、手術檯、吊塔與手術室整合方案為其產品線，可評估設備配置部分。",
-        "url": "https://benqmedicaltech.com/"
-      },
-      {
-        "name": "中興工程顧問（SINOTECH）",
-        "role": "建築工程顧問",
-        "why": "土木及建築事業單位可支援醫療建築設計審查、監造與專案管理。",
-        "url": "https://www.sinotech.com.tw/tc/Services.aspx?mid=28"
       }
     ],
     "294": [
