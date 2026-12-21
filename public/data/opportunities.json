@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T05:24:43.930Z",
+  "generatedAt": "2026-12-21T05:51:52.782Z",
   "source": "https://www.bcie.org/adquisiciones-institucionales/en-curso",
   "opportunities": [
     {
@@ -326,12 +326,6 @@
         "url": "https://www.bcie.org/api/files/file/UCMFA03937472-071%202026%20T%C3%A9rminos%20de%20Referencia.pdf"
       }
     ],
-    "300000030645591": [
-      {
-        "name": "069 2026 Términos de Referencia.pdf",
-        "url": "https://www.bcie.org/api/files/file/UCMFA03937719-069%202026%20T%C3%A9rminos%20de%20Referencia.pdf"
-      }
-    ],
     "300000030633641": [
       {
         "name": "Anexo 4 - Formato de Oferta Técnica.docx",
@@ -344,6 +338,12 @@
       {
         "name": "Aviso.pdf",
         "url": "https://www.bcie.org/api/files/file/UCMFA03934961-Aviso.pdf"
+      }
+    ],
+    "300000030645591": [
+      {
+        "name": "069 2026 Términos de Referencia.pdf",
+        "url": "https://www.bcie.org/api/files/file/UCMFA03937719-069%202026%20T%C3%A9rminos%20de%20Referencia.pdf"
       }
     ],
     "300000030518216": [
@@ -381,8 +381,8 @@
         "url": "https://www.sinotech.com.tw/tc/Services.aspx?mid=28"
       }
     ],
-    "300000030645591": [],
     "300000030633641": [],
+    "300000030645591": [],
     "300000030518216": [
       {
         "name": "崑鼎（ECOVE）",

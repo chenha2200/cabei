@@ -1,53 +1,7 @@
 {
-  "generatedAt": "2026-12-19T05:24:44.749Z",
+  "generatedAt": "2026-12-21T05:51:54.251Z",
   "source": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion",
   "opportunities": [
-    {
-      "id": "301",
-      "document": "301",
-      "process": "ARG-2025-2301-20422-B",
-      "originalTitle": "Detectores de gases, Equipos de respiración ERA, Equipos Nivel A, Equipos Nivel B y Cámaras térmicas",
-      "title": "氣體偵測器、ERA 呼吸防護裝備、A／B 級防護裝備與熱影像攝影機",
-      "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/301-ARG-2025-2301-20422-B",
-      "officialSummary": "Adquisición de Equipo de protección respiratoria autónoma de circuito abierto, diseñado para operaciones de combate de incendios y rescate en atmósferas IDLH, compuesto por un arnés ergonómico de alta resistencia térmica, máscara panorámica de 180°, cilindro de fibra de carbono de 4500 PSI (45 min) y tecnología de monitorización digital integrada, cumpliendo con estándares internacionales de NFPA e IRAM vigentes, en el marco del Programa 2301 Seguridad Ciudadana para la Provincia del Chaco.",
-      "executor": "Entidad de Enlace del Ministerio de Hacienda y Finanzas de la Provincia de Chaco",
-      "sourceLanguage": "es",
-      "country": "阿根廷",
-      "industry": "安全防護裝備",
-      "category": "貨品",
-      "method": "國內公開招標／一階段一信封",
-      "originalMethod": "Licitación Pública Nacional-1E-1S-Una etapa - un sobre",
-      "published": "2026-11-16",
-      "deadlineUtc": "2026-12-21T03:00:00.000Z",
-      "deadlineDate": "2026-12-21",
-      "capabilities": [
-        "氣體偵測",
-        "呼吸防護",
-        "熱影像"
-      ],
-      "fit": 63,
-      "reason": "台灣相關技術與工程供應鏈可評估；仍須確認在地履約、實績與聯合投標條款。",
-      "noCompanyReason": "暫無經逐案核對的具名台灣廠商；可先評估供應鏈及當地合作通路。",
-      "amount": "未載明",
-      "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
-      "sourceAmount": "300000.00",
-      "summary": "CABEI 公開採購「氣體偵測器、ERA 呼吸防護裝備、A／B 級防護裝備與熱影像攝影機」。【待校訂：分段翻譯】購置用於消防和大氣救援作業的開路自主呼吸保護裝置 IDLH 由高熱抗力的人類工程學原理構成, 180 °, 碳纖維氣瓶 4500 PSI ( 45 (分鐘)和 * 在查科省2301公民安全方案框架內,採用綜合數字監測技術,遵守現行國際NFPA和IRAM標準。",
-      "qualifications": [
-        "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
-      ],
-      "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：【待校訂：分段翻譯】購置用於消防和大氣救援作業的開路自主呼吸保護裝置 IDLH 由高熱抗力的人類工程學原理構成, 180 °, 碳纖維氣瓶 4500 PSI ( 45 (分鐘)和 * 在查科省2301公民安全方案框架內,採用綜合數字監測技術,遵守現行國際NFPA和IRAM標準。",
-      "analysisMode": "offline-translation",
-      "documentAccess": "https://compras.chaco.gob.ar/organismos https://compras.chaco.gob.ar/organismos Organismo: Ministerio de Seguridad",
-      "translationFingerprint": "9e45928596fcecd3cd84906ffa4987c57a56075aec90f8438d69b40c372a7756",
-      "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
-      "translationVersion": "offline-opus-v2",
-      "translationUpdatedAt": "2026-12-12T04:21:19.257383+00:00",
-      "documentAccessZh": "https://compras.chaco.gob.ar/organismos https://compras.chaco.gob.ar/organismos機構:安全部",
-      "translationWarnings": [
-        "重要資料檢查未通過，保留原文"
-      ],
-      "revisionSourceTitle": "Detectores de gases, Equipos de respiración ERA, Equipos Nivel A, Equipos Nivel B y Cámaras térmicas"
-    },
     {
       "id": "313",
       "document": "313",
@@ -898,12 +852,6 @@
         "url": "https://procurement.gov.bz/met-bisp-construction-and-equipment-of-a-911-facility-and-police-sub-station-n-o-cabei-wks-002-2147-2026-firm-met-bisp/"
       }
     ],
-    "301": [
-      {
-        "name": "官方文件取得入口",
-        "url": "https://compras.chaco.gob.ar/organismos"
-      }
-    ],
     "302": [],
     "306": [],
     "307": [
@@ -1084,26 +1032,6 @@
         "role": "營建統包／預鑄工法",
         "why": "甲級營造廠，設計施工統包與預鑄工法可評估工期導向的建築工程；現地施工須與區域夥伴合作。",
         "url": "https://www.rtc.com.tw/company/?e-page-275d712f=2"
-      }
-    ],
-    "301": [
-      {
-        "name": "精鼎有限公司",
-        "role": "氣體偵測／呼吸防護／熱像儀",
-        "why": "代理氣體偵測系統、自給式空氣呼吸器（SCBA）、防護裝備與熱像儀，產品線與本類案件高度對應；須確認原廠授權與出口條件。",
-        "url": "https://www.twphc.com/catalog-detail/Microtector-III-G888C/"
-      },
-      {
-        "name": "弘軒科技",
-        "role": "熱影像量測設備",
-        "why": "熱影像攝影與溫度量測系統可評估熱像設備供應部分。",
-        "url": "http://www.gti.tw/"
-      },
-      {
-        "name": "大同世界科技",
-        "role": "智慧安防整合",
-        "why": "智慧安防與系統整合服務可搭配設備供應與安裝支援。",
-        "url": "https://www.etatung.com/"
       }
     ],
     "302": [
