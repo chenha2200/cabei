@@ -1,135 +1,7 @@
 {
-  "generatedAt": "2026-12-21T05:51:54.251Z",
+  "generatedAt": "2026-12-22T06:50:33.013Z",
   "source": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion",
   "opportunities": [
-    {
-      "id": "313",
-      "document": "313",
-      "process": "HND-2026-2336-39672-CI",
-      "originalTitle": "Especialista financiero",
-      "title": "財務專家",
-      "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/313-HND-2026-2336-39672-CI",
-      "officialSummary": "Planificar y ejecutar la gestión financiera del Programa, con altos estándares de efectividad, transparencia y rigor técnico garantizando el cumplimiento de los presupuestos, la correcta asignación de los recursos y la adherencia a las políticas y procedimientos establecidos por el BCIE, como organismo financiador, así como a las regulaciones nacionales aplicables en la legislación hondureña en materia de administración financiera pública.",
-      "executor": "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF)",
-      "sourceLanguage": "es",
-      "country": "宏都拉斯",
-      "industry": "個人顧問",
-      "category": "個人顧問",
-      "method": "資格比較",
-      "originalMethod": "Comparación de Calificaciones-N/A-No Aplica",
-      "published": "2026-12-08",
-      "deadlineUtc": "2026-12-21T06:00:00.000Z",
-      "deadlineDate": "2026-12-21",
-      "capabilities": [
-        "專案顧問"
-      ],
-      "fit": 20,
-      "reason": "本案採購個人顧問，不應以台灣企業名單替代個人資格審查。",
-      "noCompanyReason": "個人顧問或行政職務，需由符合官方條件的個人申請；公司不是直接投標候選。",
-      "amount": "未載明",
-      "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
-      "sourceAmount": "210000.00",
-      "summary": "CABEI 公開採購「財務專家」。以高標準的效力、透明度和技術嚴謹性,規劃和實施方案的財務管理,確保遵守預算、正確分配資源和遵守BCIE制定的政策和程式,例如: 金融機構,以及宏都拉斯公共財政管理立法中適用的國家條例。",
-      "qualifications": [
-        "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
-      ],
-      "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：以高標準的效力、透明度和技術嚴謹性,規劃和實施方案的財務管理,確保遵守預算、正確分配資源和遵守BCIE制定的政策和程式,例如: 金融機構,以及宏都拉斯公共財政管理立法中適用的國家條例。",
-      "analysisMode": "offline-translation",
-      "documentAccess": "http://sicc.honducompras.gob.hn/HC/procesos/ProcesoHistorico.aspx?Id0=NQAAADgAAAAwAAAA-lNy67j0DF9E%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=MgAAADAAAAAyAAAANgAAAC0AAAAyAAAAMwAAADMAAAA2AAAALQAAADMAAAA5AAAANgAAADcAAAAyAAAALQAAAEMAAABJAAAA-BDwIGOmrlbY%3d Instituto de Conservación Forestal, Oficina Coordinadora de Proyectos, ubicada en la Colonia Brisas de Olancho, Comayagüela, M.D.C.",
-      "translationFingerprint": "3049115880fd4eb4bf27c9b0f7814199067e80e8807664ed4d5d7c41d70338fd",
-      "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
-      "translationVersion": "offline-opus-v2",
-      "translationUpdatedAt": "2026-12-12T04:21:19.257636+00:00",
-      "documentAccessZh": "http://sicc.honducompras.gob.hn/HC/procesos/ProcesoHistorico.aspx?Id0=NQAAADgAAAAwAAAA-lNy67j0DF9E%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=MgAAADAAAAAyAAAANgAAAC0AAAAyAAAAMwAAADMAAAA2AAAALQAAADMAAAA5AAAANgAAADcAAAAyAAAALQAAAEMAAABJAAAA-BDwIGOmrlbY%3d森林保護研究所,辦事處 專案協調員,設在科洛尼亞·布里薩斯·德奧蘭喬,科馬亞圭拉,M.D.C.",
-      "translationWarnings": [],
-      "revisionSourceTitle": "Especialista financiero"
-    },
-    {
-      "id": "294",
-      "document": "294",
-      "process": "ARG-2025-2301- B",
-      "originalTitle": "Supervisión de las Obras: Servicio Penitenciario Pcia. De Resistencia - Nuevo Predio Instituto de Formación Superior Resistencia",
-      "title": "Resistencia 監獄管理局高等培訓學院新校區工程監造服務",
-      "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/294-ARG-2025-2301-%20B",
-      "officialSummary": "Objetivos generales de la consultoría a realizar: garantizar la adecuada implementación de la obra \"Ampliación del Centro Penitenciario N° 1 Resistencia\" y \" Ampliación Instituto Superior de Educación Policial y Seguridad Pública \", realizando la supervisión técnica en lo relativo al alcance, cronograma de avance físico, calidad de materiales y cumplimiento de las especificaciones técnicas.",
-      "executor": "Entidad de Enlace del Ministerio de Hacienda y Finanzas de la Provincia de Chaco",
-      "sourceLanguage": "es",
-      "country": "阿根廷",
-      "industry": "教育技職",
-      "category": "顧問服務",
-      "method": "Concurso Público Internacional-SBCC-Selección Basada en Calidad y Costo",
-      "originalMethod": "Concurso Público Internacional-SBCC-Selección Basada en Calidad y Costo",
-      "published": "2026-11-03",
-      "deadlineUtc": "2026-12-22T03:00:00.000Z",
-      "deadlineDate": "2026-12-22",
-      "capabilities": [
-        "教育設施興建",
-        "工程監造",
-        "教學設備配置"
-      ],
-      "fit": 65,
-      "reason": "台灣相關技術與工程供應鏈可評估；仍須確認在地履約、實績與聯合投標條款。",
-      "noCompanyReason": "暫無經逐案核對的具名台灣廠商；可先評估供應鏈及當地合作通路。",
-      "amount": "未載明",
-      "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
-      "sourceAmount": "190000.00",
-      "summary": "CABEI 公開採購「Resistencia 監獄管理局高等培訓學院新校區工程監造服務」。諮詢的總體目標:確保適當開展 \" 擴大監獄中心(N° 1 Resistencia) \" 和 \" 警務和國家安全高階研究所 \" 的工作,對範圍進行技術監督; 物質進步、材料質量和遵守技術規格的時間表。",
-      "qualifications": [
-        "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
-      ],
-      "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：諮詢的總體目標:確保適當開展 \" 擴大監獄中心(N° 1 Resistencia) \" 和 \" 警務和國家安全高階研究所 \" 的工作,對範圍進行技術監督; 物質進步、材料質量和遵守技術規格的時間表。",
-      "analysisMode": "offline-translation",
-      "documentAccess": "compras.chaco.gob.ar/organismos compras.chaco.gob.ar/organismos",
-      "translationFingerprint": "8233f1f47b1ed016d45cbbda93b4ce29b128fb43ac2928272b221e2d01b17ddc",
-      "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
-      "translationVersion": "offline-opus-v2",
-      "translationUpdatedAt": "2026-12-12T04:21:19.258119+00:00",
-      "documentAccessZh": "採購.chaco.gob.ar/ 生物採購.chako.gob!ar/組織",
-      "translationWarnings": [],
-      "revisionSourceTitle": "Supervisión de las Obras: Servicio Penitenciario Pcia. De Resistencia - Nuevo Predio Instituto de Formación Superior Resistencia"
-    },
-    {
-      "id": "312",
-      "document": "312",
-      "process": "HND-2026-2336-39671-CI",
-      "originalTitle": "Coordinador de UE",
-      "title": "執行單位（UE）協調員",
-      "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/312-HND-2026-2336-39671-CI",
-      "officialSummary": "Contratar los servicios de consultoría individual de un(a) Coordinador(a) General del Programa, quien deberá laborar a tiempo completo y con dedicación exclusiva a las actividades requeridas para el logro de los objetivos establecidos en el Contrato de Préstamo No. 2336. Será el responsable de la implementación, planificación, dirección y control ejecutivo del Programa, velando por la ejecución oportuna de todas las actividades vinculadas a la operación y sus componentes, dentro de lo establecido en el contrato de préstamo, las normas del BCIE y la legislación nacional.",
-      "executor": "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF)",
-      "sourceLanguage": "es",
-      "country": "宏都拉斯",
-      "industry": "個人顧問",
-      "category": "個人顧問",
-      "method": "資格比較",
-      "originalMethod": "Comparación de Calificaciones-N/A-No Aplica",
-      "published": "2026-12-08",
-      "deadlineUtc": "2026-12-22T06:00:00.000Z",
-      "deadlineDate": "2026-12-22",
-      "capabilities": [
-        "專案顧問"
-      ],
-      "fit": 20,
-      "reason": "本案採購個人顧問，不應以台灣企業名單替代個人資格審查。",
-      "noCompanyReason": "個人顧問或行政職務，需由符合官方條件的個人申請；公司不是直接投標候選。",
-      "amount": "未載明",
-      "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
-      "sourceAmount": "270000.00",
-      "summary": "CABEI 公開採購「執行單位（UE）協調員」。僱用一名總方案協調員的個人諮詢服務,該協調員必須全時從事為實現第2336.號貸款合同規定的目標所需的活動 在貸款合同、BCIE規則和國家立法的範圍內,執行、規劃、指導和行政控制方案,確保及時開展與業務及其組成部分有關的所有活動。",
-      "qualifications": [
-        "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
-      ],
-      "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：僱用一名總方案協調員的個人諮詢服務,該協調員必須全時從事為實現第2336.號貸款合同規定的目標所需的活動 在貸款合同、BCIE規則和國家立法的範圍內,執行、規劃、指導和行政控制方案,確保及時開展與業務及其組成部分有關的所有活動。",
-      "analysisMode": "offline-translation",
-      "documentAccess": "http://sicc.honducompras.gob.hn/HC/procesos/ProcesoHistorico.aspx?Id0=NQAAADgAAAAwAAAA-lNy67j0DF9E%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=MgAAADAAAAAyAAAANgAAAC0AAAAyAAAAMwAAADMAAAA2AAAALQAAADMAAAA5AAAANgAAADcAAAAxAAAALQAAAEMAAABJAAAA-4PgC6aoG5V0%3d Instituto de Conservación Forestal, Oficina Coordinadora de Proyectos, ubicada en la colonia Brisas de Olancho, Comayagüela, M.D.C.",
-      "translationFingerprint": "4106755b96368b2dcfe26df49e94c149b66a884cd3ed75e890d27763e3958a05",
-      "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
-      "translationVersion": "offline-opus-v2",
-      "translationUpdatedAt": "2026-12-12T04:21:19.258353+00:00",
-      "documentAccessZh": "http://sicc.honducompras.gob.hn/HC/procesos/ProcesoHistorico.aspx?Id0=NQAAADgAAAAwAAAA-lNy67j0DF9E%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=MgAAADAAAAAyAAAANgAAAC0AAAAyAAAAMwAAADMAAAA2AAAALQAAADMAAAA5AAAANgAAADcAAAAxAAAALQAAAEMAAABJAAAA-4PgC6aoG5V0%3d森林保護研究所,辦事處 專案協調員,設在M.D.C.Comayagüela的Brisas de Olancho殖民地。",
-      "translationWarnings": [],
-      "revisionSourceTitle": "Coordinador de UE"
-    },
     {
       "id": "300",
       "document": "300",
@@ -350,6 +222,89 @@
       "revisionSourceTitle": "Supervision Services for the Construction Works for the Corozal Police Station"
     },
     {
+      "id": "312",
+      "document": "312",
+      "process": "HND-2026-2336-39671-CI",
+      "originalTitle": "Coordinador de UE",
+      "title": "執行單位（UE）協調員",
+      "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/312-HND-2026-2336-39671-CI",
+      "officialSummary": "Contratar los servicios de consultoría individual de un(a) Coordinador(a) General del Programa, quien deberá laborar a tiempo completo y con dedicación exclusiva a las actividades requeridas para el logro de los objetivos establecidos en el Contrato de Préstamo No. 2336. Será el responsable de la implementación, planificación, dirección y control ejecutivo del Programa, velando por la ejecución oportuna de todas las actividades vinculadas a la operación y sus componentes, dentro de lo establecido en el contrato de préstamo, las normas del BCIE y la legislación nacional.",
+      "executor": "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF)",
+      "sourceLanguage": "es",
+      "country": "宏都拉斯",
+      "industry": "個人顧問",
+      "category": "個人顧問",
+      "method": "資格比較",
+      "originalMethod": "Comparación de Calificaciones-N/A-No Aplica",
+      "published": "2026-12-08",
+      "deadlineUtc": "2027-01-13T06:00:00.000Z",
+      "deadlineDate": "2027-01-13",
+      "capabilities": [
+        "專案顧問"
+      ],
+      "fit": 20,
+      "reason": "本案採購個人顧問，不應以台灣企業名單替代個人資格審查。",
+      "noCompanyReason": "個人顧問或行政職務，需由符合官方條件的個人申請；公司不是直接投標候選。",
+      "amount": "未載明",
+      "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
+      "sourceAmount": "270000.00",
+      "summary": "CABEI 公開採購「執行單位（UE）協調員」。僱用一名總方案協調員的個人諮詢服務,該協調員必須全時從事為實現第2336.號貸款合同規定的目標所需的活動 在貸款合同、BCIE規則和國家立法的範圍內,執行、規劃、指導和行政控制方案,確保及時開展與業務及其組成部分有關的所有活動。",
+      "qualifications": [
+        "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
+      ],
+      "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：僱用一名總方案協調員的個人諮詢服務,該協調員必須全時從事為實現第2336.號貸款合同規定的目標所需的活動 在貸款合同、BCIE規則和國家立法的範圍內,執行、規劃、指導和行政控制方案,確保及時開展與業務及其組成部分有關的所有活動。",
+      "analysisMode": "offline-translation",
+      "documentAccess": "http://sicc.honducompras.gob.hn/HC/procesos/ProcesoHistorico.aspx?Id0=NQAAADgAAAAwAAAA-lNy67j0DF9E%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=MgAAADAAAAAyAAAANgAAAC0AAAAyAAAAMwAAADMAAAA2AAAALQAAADMAAAA5AAAANgAAADcAAAAxAAAALQAAAEMAAABJAAAA-4PgC6aoG5V0%3d Instituto de Conservación Forestal, Oficina Coordinadora de Proyectos, ubicada en la colonia Brisas de Olancho, Comayagüela, M.D.C.",
+      "translationFingerprint": "4106755b96368b2dcfe26df49e94c149b66a884cd3ed75e890d27763e3958a05",
+      "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
+      "translationVersion": "offline-opus-v2",
+      "translationUpdatedAt": "2026-12-12T04:21:19.258353+00:00",
+      "documentAccessZh": "http://sicc.honducompras.gob.hn/HC/procesos/ProcesoHistorico.aspx?Id0=NQAAADgAAAAwAAAA-lNy67j0DF9E%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=MgAAADAAAAAyAAAANgAAAC0AAAAyAAAAMwAAADMAAAA2AAAALQAAADMAAAA5AAAANgAAADcAAAAxAAAALQAAAEMAAABJAAAA-4PgC6aoG5V0%3d森林保護研究所,辦事處 專案協調員,設在M.D.C.Comayagüela的Brisas de Olancho殖民地。",
+      "translationWarnings": [],
+      "revisionSourceTitle": "Coordinador de UE"
+    },
+    {
+      "id": "326",
+      "document": "326",
+      "process": "HND-2026-2336-39681-CI",
+      "originalTitle": "Técnico en gestión y monitero de la cuenca",
+      "title": "流域管理和監測技術員",
+      "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/326-HND-2026-2336-39681-CI",
+      "officialSummary": "Brindar apoyo técnico y operativo a la Unidad Ejecutora del Programa (UEP) en el monitoreo y seguimiento de las acciones del Programa de Recuperación Sostenible del Lago de Yojoa en el territorio de la cuenca, verificando el avance físico de las intervenciones, el cumplimiento de las medidas ambientales, sociales y de seguridad y salud ocupacional (SSO), incluido el seguimiento al Plan SIEMAS del Programa (Anexo IV), y la articulación con actores locales, para asegurar el cumplimiento de los objetivos del Programa y la generación oportuna de informes de seguimiento, en el marco del Contrato de Préstamo No. 2336.",
+      "executor": "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF)",
+      "sourceLanguage": "es",
+      "country": "宏都拉斯",
+      "industry": "個人顧問",
+      "category": "個人顧問",
+      "method": "資格比較",
+      "originalMethod": "Comparación de Calificaciones-N/A-No Aplica",
+      "published": "2026-12-21",
+      "deadlineUtc": "2027-01-15T06:00:00.000Z",
+      "deadlineDate": "2027-01-15",
+      "capabilities": [
+        "專案顧問"
+      ],
+      "fit": 20,
+      "reason": "本案採購個人顧問，不應以台灣企業名單替代個人資格審查。",
+      "noCompanyReason": "個人顧問或行政職務，需由符合官方條件的個人申請；公司不是直接投標候選。",
+      "amount": "未載明",
+      "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
+      "sourceAmount": "72000.00",
+      "summary": "CABEI 公開採購「流域管理和監測技術員」。向方案執行股(UEP)提供技術和業務支助,以監測和監測在流域領土內的Yojoa湖可持續恢復方案的行動,核查干預措施的實際進展和措施的遵守情況 以及職業健康和安全(SSO),包括該方案的SIEMAS計劃(附件IV )的後續行動和與當地行動者的協調,以確保實現該方案的各專案標,並在該方案的框架內及時編寫後續報告。 第2336.號貸款合同",
+      "qualifications": [
+        "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
+      ],
+      "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：向方案執行股(UEP)提供技術和業務支助,以監測和監測在流域領土內的Yojoa湖可持續恢復方案的行動,核查干預措施的實際進展和措施的遵守情況 以及職業健康和安全(SSO),包括該方案的SIEMAS計劃(附件IV )的後續行動和與當地行動者的協調,以確保實現該方案的各專案標,並在該方案的框架內及時編寫後續報告。 第2336.號貸款合同",
+      "analysisMode": "offline-translation",
+      "documentAccess": "http://sicc.honducompras.gob.hn/HC/procesos/ProcesoHistorico.aspx?Id0=NQAAADgAAAAwAAAA-lNy67j0DF9E%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=SAAAAE4AAABEAAAALQAAADIAAAAwAAAAMgAAADYAAAAtAAAAMgAAADMAAAAzAAAANgAAAC0AAAAzAAAAOQAAADYAAAA4AAAAMQAAAC0AAABDAAAASQAAAA%3d%3d-%2fuYusdBJWSE%3d Oficina Coordinadora de Proyectos (OCP) del Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF), ubicada en la colonia Brisas de Olancho, Comayagüela, M.D.C.",
+      "translationFingerprint": "25c91d76006a1feb1bf3a4cbbc2d23e50cac81213d0c96e087555ca307cc1309",
+      "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
+      "translationVersion": "offline-opus-v2",
+      "translationUpdatedAt": "2026-12-22T06:50:44.016036+00:00",
+      "documentAccessZh": "http://sicc.honducompras.gob.hn/HC/procesos/ProcesoHistorico.aspx?Id0=NQAAADgAAAAwAAAA-lNy67j0DF9E%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=SAAAAE4AAABEAAAALQAAADIAAAAwAAAAMgAAADYAAAAtAAAAMgAAADMAAAAzAAAANgAAAC0AAAAzAAAAOQAAADYAAAA4AAAAMQAAAC0AAABDAAAASQAAAA%3d%3d-%2fuYusdBJWSE%3d 辦公室 【待校訂：分段翻譯】專案協調員 OCP 國家森林保護和發展、保護區和野生生物研究所 ICF C. 住房、住房、住房和住房",
+      "translationWarnings": []
+    },
+    {
       "id": "324",
       "document": "324",
       "process": "NIC-2025-2338-16055-CF",
@@ -433,6 +388,93 @@
       "documentAccessZh": "【待校訂：分段翻譯】網址:comprasal.gob.sv UCP 的 MOPT ,位於千米內。 5 1⁄2 聖塔特克拉,聖薩爾瓦多萊丘扎普朗特爾",
       "translationWarnings": [],
       "revisionSourceTitle": "Construcción de paso a desnivel en intersección del Bulevar Constitución (SAL37N A) y calle La Gloria, distrito de Mejicanos, departamento de San Salvador"
+    },
+    {
+      "id": "328",
+      "document": "328",
+      "process": "SLV-2026-2256-37138-CF",
+      "originalTitle": "CONTRATACIÓN DE FIRMA AUDITORA EXTERNA PARA REALIZAR LA AUDITORÍA FINANCIERA Y OPERATIVA DEL PROGRAMA MI NUEVA ESCUELA FINANCIADO MEDIANTE PRÉSTAMO BCIE 2256 PARA LOS AÑOS 2026 Y 2027 – SEGUNDO PROCESO",
+      "title": "【待校訂：分段翻譯】訂立合同 DE FIRMA AUDITORA EXTERNA PARA REALIZAR LA 審計 FINANCIERA 與 OPERATIVA DEL PROGRAMA MI NUEVA ESCUELA FINANCIADO MEDIANTE 窩 BCIE",
+      "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/328-SLV-2026-2256-37138-CF",
+      "officialSummary": "CONTRATAR A UNA FIRMA AUDITORA EXTERNA PARA REALIZAR LA AUDITORÍA FINANCIERA Y OPERATIVA DEL PROGRAMA MI NUEVA ESCUELA FINANCIADO MEDIANTE PRÉSTAMO BCIE 2256 PARA LOS AÑOS 2026 Y 2027",
+      "executor": "Ministerio de Educación, Ciencia y Tecnología (MINEDUCYT)",
+      "sourceLanguage": "es",
+      "country": "薩爾瓦多",
+      "industry": "教育技職",
+      "category": "顧問服務",
+      "method": "資格比較",
+      "originalMethod": "Comparación de Calificaciones-CC-Comparación de Calificaciones",
+      "published": "2026-12-21",
+      "deadlineUtc": "2027-01-19T06:00:00.000Z",
+      "deadlineDate": "2027-01-19",
+      "capabilities": [
+        "技職教育",
+        "職業訓練",
+        "教學設備",
+        "課程與師資培訓"
+      ],
+      "fit": 68,
+      "reason": "可評估台灣設備或產品供應；未核實具本案認證及跨境交付能力的公司，不列具名推薦。",
+      "noCompanyReason": "暫無經逐案核對的具名台灣廠商；可先評估供應鏈及當地合作通路。",
+      "amount": "未載明",
+      "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
+      "sourceAmount": "101700.00",
+      "summary": "CABEI 公開採購「【待校訂：分段翻譯】訂立合同 DE FIRMA AUDITORA EXTERNA PARA REALIZAR LA 審計 FINANCIERA 與 OPERATIVA DEL PROGRAMA MI NUEVA ESCUELA FINANCIADO MEDIANTE 窩 BCIE 2256 PARA LOS 歲數 2026 與 2027 – SEGUNDO PROCESO」。【待校訂：分段翻譯】CONTRATAR 至 UNA FIRMA AUDITORA EXTERNA PARA REALIZAR LA 審計 FINANCIERA 與 OPERATIVA DEL PROGRAMA MI NUEVA ESCUEL",
+      "qualifications": [
+        "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
+      ],
+      "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：【待校訂：分段翻譯】CONTRATAR 至 UNA FIRMA AUDITORA EXTERNA PARA REALIZAR LA 審計 FINANCIERA 與 OPERATIVA DEL PROGRAMA MI NUEVA ESCUELA FINANCIADO MEDIANTE 窩 BCIE 2256 PARA LOS 歲數 2026 與 2027",
+      "analysisMode": "offline-translation",
+      "documentAccess": "https://www.bcie.org Dirección de Compras Públicas -DCP-, ubicada en Alameda Juan Pablo II y Calle Guadalupe, Plan maestro, Centro de Gobierno, Edificio A-1, Segundo Nivel, San Salvador, El Salvador",
+      "translationFingerprint": "631d041c12176e2373126531db85c90b040e915bf2e012b0a6a77c19eea71d2e",
+      "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
+      "translationVersion": "offline-opus-v2",
+      "translationUpdatedAt": "2026-12-22T06:51:05.810202+00:00",
+      "documentAccessZh": "https://www.bcie.org 公共採購局-DCP,位於阿拉梅達胡安·巴勃羅 II和卡列·瓜達盧佩,總計劃,政府中心,A-1大樓,二級,薩爾瓦多聖薩爾瓦多",
+      "translationWarnings": [
+        "重要資料檢查未通過，保留原文"
+      ]
+    },
+    {
+      "id": "325",
+      "document": "325",
+      "process": "HND-2026-2336-39673-CI",
+      "originalTitle": "Especialista Adquisiciones",
+      "title": "採購專家",
+      "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/325-HND-2026-2336-39673-CI",
+      "officialSummary": "Planificar, ejecutar y dar seguimiento a las adquisiciones y contrataciones del Programa de Recuperación Sostenible del Lago de Yojoa (Contrato de Préstamo No. 2336), garantizando el fiel cumplimiento de la Política de Adquisiciones del BCIE, las regulaciones nacionales aplicables en Honduras, y los procedimientos establecidos en el Manual Operativo del Programa, para todos los bienes, obras, servicios y consultorías financiados con los recursos del Préstamo.",
+      "executor": "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF)",
+      "sourceLanguage": "es",
+      "country": "宏都拉斯",
+      "industry": "個人顧問",
+      "category": "個人顧問",
+      "method": "資格比較",
+      "originalMethod": "Comparación de Calificaciones-N/A-No Aplica",
+      "published": "2026-12-21",
+      "deadlineUtc": "2027-01-19T06:00:00.000Z",
+      "deadlineDate": "2027-01-19",
+      "capabilities": [
+        "專案顧問"
+      ],
+      "fit": 20,
+      "reason": "本案採購個人顧問，不應以台灣企業名單替代個人資格審查。",
+      "noCompanyReason": "個人顧問或行政職務，需由符合官方條件的個人申請；公司不是直接投標候選。",
+      "amount": "未載明",
+      "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
+      "sourceAmount": "168000.00",
+      "summary": "CABEI 公開採購「採購專家」。規劃、執行和監測Yojoa湖可持續恢復方案的購置和採購(2336號貸款合同),確保忠實遵守BCIE採購政策、適用於宏都拉斯的國家條例,以及 《方案業務手冊》為貸款資源資助的所有貨物、工程、服務和諮詢規定的程式。",
+      "qualifications": [
+        "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
+      ],
+      "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：規劃、執行和監測Yojoa湖可持續恢復方案的購置和採購(2336號貸款合同),確保忠實遵守BCIE採購政策、適用於宏都拉斯的國家條例,以及 《方案業務手冊》為貸款資源資助的所有貨物、工程、服務和諮詢規定的程式。",
+      "analysisMode": "offline-translation",
+      "documentAccess": "http://sicc.honducompras.gob.hn/HC/procesos/ProcesoHistorico.aspx?Id0=NQAAADgAAAAwAAAA-lNy67j0DF9E%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=SAAAAE4AAABEAAAALQAAADIAAAAwAAAAMgAAADYAAAAtAAAAMgAAADMAAAAzAAAANgAAAC0AAAAzAAAAOQAAADYAAAA3AAAAMwAAAC0AAABDAAAASQAAAA%3d%3d-F30hyN73vOA%3d Oficina Coordinadora de Proyectos (OCP) del Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF), ubicada en la colonia Brisas de Olancho, Comayagüela, M.D.C.",
+      "translationFingerprint": "be8167bf8606c51a3d3c602ef7a92b83d3b2e8168b970a8ae0cc822890496c27",
+      "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
+      "translationVersion": "offline-opus-v2",
+      "translationUpdatedAt": "2026-12-22T06:51:10.829988+00:00",
+      "documentAccessZh": "http://sicc.honducompras.gob.hn/HC/procesos/ProcesoHistorico.aspx?Id0=NQAAADgAAAAwAAAA-lNy67j0DF9E%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=SAAAAE4AAABEAAAALQAAADIAAAAwAAAAMgAAADYAAAAtAAAAMgAAADMAAAAzAAAANgAAAC0AAAAzAAAAOQAAADYAAAA3AAAAMwAAAC0AAABDAAAASQAAAA%3d%3d-F30hyN73vOA%3d 協調辦公室 【待校訂：分段翻譯】專案(專案) OCP 國家森林保護和發展、保護區和野生生物研究所 ICF C. 住房、住房、住房和住房",
+      "translationWarnings": []
     },
     {
       "id": "321",
@@ -609,6 +651,51 @@
       "translationUpdatedAt": "2026-12-15T19:40:08.240234+00:00",
       "documentAccessZh": "【待校訂：分段翻譯】電子地址: https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=31041493&o=5 電子地址: https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=31041493&o=5 實際地址: 7 a. 道路 10-35 區 1, 瓜地馬拉城 14 12月31日終了年度 2026 從10:00到15:00小時,3er.辦公室級別3-12",
       "translationWarnings": []
+    },
+    {
+      "id": "327",
+      "document": "327",
+      "process": "HND-2026-2333-29409-O",
+      "originalTitle": "Ampliación y Mejoramiento de la Carretera El Progreso-Tela",
+      "title": "擴大和改善El Progreso-Tela公路",
+      "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/327-HND-2026-2333-29409-O",
+      "officialSummary": "Contratar una Empresa para ejecutar las obras Construcción para la Ampliación y Mejoramiento de la Carretera – El Progreso - Tela, Lote 1: El Progreso – Santiago: 3 +100 a 38+600 CA 13 (antes del Puente Santiago), Lote 2: Santiago – Tela: 38+600 (Puente Santiago) a 68+348 CA 13 (Los Almendros)",
+      "executor": "Secretaría de Infraestructura y Transporte (SIT)",
+      "sourceLanguage": "es",
+      "country": "宏都拉斯",
+      "industry": "交通與軌道工程",
+      "category": "工程／服務",
+      "method": "國際公開招標／一階段一信封",
+      "originalMethod": "Licitación Pública Internacional-1E-1S-Una etapa - un sobre",
+      "published": "2026-12-21",
+      "deadlineUtc": "2027-01-29T06:00:00.000Z",
+      "deadlineDate": "2027-01-29",
+      "capabilities": [
+        "公路工程",
+        "軌道工程",
+        "設計與監造"
+      ],
+      "fit": 65,
+      "reason": "台灣相關技術與工程供應鏈可評估；仍須確認在地履約、實績與聯合投標條款。",
+      "noCompanyReason": "暫無經逐案核對的具名台灣廠商；可先評估供應鏈及當地合作通路。",
+      "amount": "未載明",
+      "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
+      "sourceAmount": "178150384.90",
+      "summary": "CABEI 公開採購「擴大和改善El Progreso-Tela公路」。【待校訂：分段翻譯】僱用一家公司執行擴建和改善公路工程工程 -- -- El Progreso -- -- Tela, Lot 1: 埃爾普羅普雷索—聖地亞哥: 3 + 100 至 38 + 600 CA 13 (聖地亞哥橋前) 2: 聖地亞哥-特拉: 38 + 600 (聖地亞哥橋)a 68 + 348 CA 13 (杏仁)",
+      "qualifications": [
+        "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
+      ],
+      "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：【待校訂：分段翻譯】僱用一家公司執行擴建和改善公路工程工程 -- -- El Progreso -- -- Tela, Lot 1: 埃爾普羅普雷索—聖地亞哥: 3 + 100 至 38 + 600 CA 13 (聖地亞哥橋前) 2: 聖地亞哥-特拉: 38 + 600 (聖地亞哥橋)a 68 + 348 CA 13 (杏仁)",
+      "analysisMode": "offline-translation",
+      "documentAccess": "http://sicc.honducompras.gob.hn/HC/procesos/ProcesoHistorico.aspx?Id0=MQAAADIAAAAxAAAAMQAAAA%3d%3d-%2b0e3mO0qvNI%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=TAAAAFAAAABJAAAALQAAAFMAAABJAAAAVAAAAC0AAABCAAAAQwAAAEkAAABFAAAALQAAADAAAAAwAAAAMgAAAC0AAAAyAAAAMAAAADIAAAA2AAAA-N4DkrahEf4U%3d http://sicc.honducompras.gob.hn/HC/procesos/ProcesoHistorico.aspx?Id0=MQAAADIAAAAxAAAAMQAAAA%3d%3d-%2b0e3mO0qvNI%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=TAAAAFAAAABJAAAALQAAAFMAAABJAAAAVAAAAC0AAABCAAAAQwAAAEkAAABFAAAALQAAADAAAAAwAAAAMgAAAC0AAAAyAAAAMAAAADIAAAA2AAAA-N4DkrahEf4U%3d",
+      "translationFingerprint": "aa1f5f3f9b1719fc06bfb7ab52831e6eac93c5b3bb733cbe111ecb1ca7ad6bf7",
+      "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
+      "translationVersion": "offline-opus-v2",
+      "translationUpdatedAt": "2026-12-22T06:51:23.376031+00:00",
+      "documentAccessZh": "http://sicc.honducompras.gob.hn/HC/procesos/ProcesoHistorico.aspx?Id0=MQAAADIAAAAxAAAAMQAAAA%3d%3d-%2b0e3mO0qvNI%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=TAAAAFAAAABJAAAALQAAAFMAAABJAAAAVAAAAC0AAABCAAAAQwAAAEkAAABFAAAALQAAADAAAAAwAAAAMgAAAC0AAAAyAAAAMAAAADIAAAA2AAAA-N4DkrahEf4U%3d http://sicc.honducompras.gob.hn/HC/procesos/ProcesoHistorico.aspx?Id0=MQAAADIAAAAxAAAAMQAAAA%3d%3d-%2b0e3mO0qvNI%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=TAAAAFAAAABJAAAALQAAAFMAAABJAAAAVAAAAC0AAABCAAAAQwAAAEkAAABFAAAALQAAADAAAAAwAAAAMgAAAC0AAAAyAAAAMAAAADIAAAA2AAAA-N4DkrahEf4U%3d",
+      "translationWarnings": [
+        "重要資料檢查未通過，保留原文"
+      ]
     },
     {
       "id": "302",
@@ -839,7 +926,6 @@
       }
     ],
     "289": [],
-    "294": [],
     "299": [
       {
         "name": "官方文件取得入口",
@@ -871,12 +957,6 @@
       {
         "name": "官方文件取得入口",
         "url": "http://sicc.honducompras.gob.hn/HC/procesos/ProcesoHistorico.aspx?Id0=NQAAADgAAAAwAAAA-lNy67j0DF9E%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=MgAAADAAAAAyAAAANgAAAC0AAAAyAAAAMwAAADMAAAA2AAAALQAAADMAAAA5AAAANgAAADcAAAAxAAAALQAAAEMAAABJAAAA-4PgC6aoG5V0%3d"
-      }
-    ],
-    "313": [
-      {
-        "name": "官方文件取得入口",
-        "url": "http://sicc.honducompras.gob.hn/HC/procesos/ProcesoHistorico.aspx?Id0=NQAAADgAAAAwAAAA-lNy67j0DF9E%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=MgAAADAAAAAyAAAANgAAAC0AAAAyAAAAMwAAADMAAAA2AAAALQAAADMAAAA5AAAANgAAADcAAAAyAAAALQAAAEMAAABJAAAA-BDwIGOmrlbY%3d"
       }
     ],
     "317": [
@@ -919,7 +999,31 @@
         "url": "https://www.comprasal.gob.sv/"
       }
     ],
-    "324": []
+    "324": [],
+    "325": [
+      {
+        "name": "官方文件取得入口",
+        "url": "http://sicc.honducompras.gob.hn/HC/procesos/ProcesoHistorico.aspx?Id0=NQAAADgAAAAwAAAA-lNy67j0DF9E%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=SAAAAE4AAABEAAAALQAAADIAAAAwAAAAMgAAADYAAAAtAAAAMgAAADMAAAAzAAAANgAAAC0AAAAzAAAAOQAAADYAAAA3AAAAMwAAAC0AAABDAAAASQAAAA%3d%3d-F30hyN73vOA%3d"
+      }
+    ],
+    "326": [
+      {
+        "name": "官方文件取得入口",
+        "url": "http://sicc.honducompras.gob.hn/HC/procesos/ProcesoHistorico.aspx?Id0=NQAAADgAAAAwAAAA-lNy67j0DF9E%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=SAAAAE4AAABEAAAALQAAADIAAAAwAAAAMgAAADYAAAAtAAAAMgAAADMAAAAzAAAANgAAAC0AAAAzAAAAOQAAADYAAAA4AAAAMQAAAC0AAABDAAAASQAAAA%3d%3d-%2fuYusdBJWSE%3d"
+      }
+    ],
+    "327": [
+      {
+        "name": "官方文件取得入口",
+        "url": "http://sicc.honducompras.gob.hn/HC/procesos/ProcesoHistorico.aspx?Id0=MQAAADIAAAAxAAAAMQAAAA%3d%3d-%2b0e3mO0qvNI%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=TAAAAFAAAABJAAAALQAAAFMAAABJAAAAVAAAAC0AAABCAAAAQwAAAEkAAABFAAAALQAAADAAAAAwAAAAMgAAAC0AAAAyAAAAMAAAADIAAAA2AAAA-N4DkrahEf4U%3d"
+      }
+    ],
+    "328": [
+      {
+        "name": "官方文件取得入口",
+        "url": "https://www.bcie.org"
+      }
+    ]
   },
   "taiwanCompanySuggestions": {
     "288": [
@@ -960,32 +1064,6 @@
         "role": "基礎設施工程顧問",
         "why": "可評估交通基礎設施設計、環境及專案管理工作，並與當地執業團隊合作。",
         "url": "https://www2.maaconsultants.com/en/about/detail.php?dpid=2"
-      }
-    ],
-    "294": [
-      {
-        "name": "亞新工程顧問（MAA Group）",
-        "role": "建築與基礎設施顧問",
-        "why": "可評估建築設計、監造、環境及專案管理工作，並與當地執業團隊合作。",
-        "url": "https://www2.maaconsultants.com/en/about/detail.php?dpid=2"
-      },
-      {
-        "name": "中興工程顧問（SINOTECH）",
-        "role": "土木建築工程顧問",
-        "why": "土木及建築事業單位涵蓋建築規劃、結構與專案管理，可支援設計審查與監造。",
-        "url": "https://www.sinotech.com.tw/tc/Services.aspx?mid=28"
-      },
-      {
-        "name": "互助營造",
-        "role": "建築統包施工",
-        "why": "建築工程統包（含土建機電、設備及景觀）與公共建築、醫院、學校實績；海外施工須評估當地合作與執照。",
-        "url": "https://www.futsu.com.tw/"
-      },
-      {
-        "name": "潤弘精密工程",
-        "role": "營建統包／預鑄工法",
-        "why": "甲級營造廠，設計施工統包與預鑄工法可評估工期導向的建築工程；現地施工須與區域夥伴合作。",
-        "url": "https://www.rtc.com.tw/company/?e-page-275d712f=2"
       }
     ],
     "299": [
@@ -1103,7 +1181,6 @@
     "309": [],
     "310": [],
     "312": [],
-    "313": [],
     "317": [
       {
         "name": "台灣世曦工程顧問（CECI）",
@@ -1198,7 +1275,30 @@
     ],
     "322": [],
     "323": [],
-    "324": []
+    "324": [],
+    "325": [],
+    "326": [],
+    "327": [
+      {
+        "name": "台灣世曦工程顧問（CECI）",
+        "role": "公路／鐵路工程顧問",
+        "why": "公路、橋梁、鐵路與捷運的規劃、設計、監造及專案管理為其核心業務，可評估設計審查或 PMO 角色。",
+        "url": "https://www.ceci.com.tw/"
+      },
+      {
+        "name": "中興工程顧問（SINOTECH）",
+        "role": "交通與軌道工程顧問",
+        "why": "設有軌道事業責任中心，公路、鐵路、捷運與高鐵經驗可支援設計與監造；現地執業須與當地團隊合作。",
+        "url": "https://www.sinotech.com.tw/tc/Services.aspx?mid=28"
+      },
+      {
+        "name": "亞新工程顧問（MAA Group）",
+        "role": "基礎設施工程顧問",
+        "why": "可評估交通基礎設施設計、環境及專案管理工作，並與當地執業團隊合作。",
+        "url": "https://www2.maaconsultants.com/en/about/detail.php?dpid=2"
+      }
+    ],
+    "328": []
   },
   "translationCache": {
     "d7c6c88d61deb7c7fa5ea8c96cd982d156f402aab84768a3402841a1eafae561": "【待校訂：分段翻譯】徵聘1名行政助理 CABEI (徵聘一人,在行政股和他的能力範圍內,協助執行股行政主管) 48 月",
@@ -1405,6 +1505,17 @@
     "8a729c227ec71848fa06df86ad3b0ae7e64d32d61bbbbacf64733c07db21d960": "https://www.mined.gob.sv/2026/12/16/cc-20-2026-mineducyt-bcie/ https://www.comprasal.gob.sv/ 公共採購局-DCP,位於Alameda Juan Pablo II和Calle Guadalupe,總計劃,政府中心,A-1大樓,二級,薩爾瓦多聖薩爾瓦多",
     "c0231fd6fdc50cc6a77e52a566ec0633ff6acd195e345cdd7dc197d81f12d354": "採購用於財務報表和方案合規的多年度外部審計服務。",
     "c44bdf32fa5bc39d00e14ef0ede97fcd78383dffc2449d0e72bbdb94bd216a98": "2. 這次外部審計的目的是徵求審計人對財務報表是否按照可接受的財務報告框架的要求在所有重要方面編制的意見,並提供與財務報表有關的資料。 在《國際審計準則》範圍內對內部控制系統進行評估。",
-    "6d91328fde82a464a49329f9215a6ce25018a3e570462789d9e3b4fd8872ad1f": "合同方向有關各方提供與這一程序有關的所有檔案:編寫建議書所需的職權範圍、評價標準、建議書格式、示範合同。 【待校訂：分段翻譯】a. 可在以下網站下載:www.nicaraguacompra.gob.nib.b. adquisiciones.pisash@enacal.com.ni 複製到 compras_a5@enacal.com.ni"
+    "6d91328fde82a464a49329f9215a6ce25018a3e570462789d9e3b4fd8872ad1f": "合同方向有關各方提供與這一程序有關的所有檔案:編寫建議書所需的職權範圍、評價標準、建議書格式、示範合同。 【待校訂：分段翻譯】a. 可在以下網站下載:www.nicaraguacompra.gob.nib.b. adquisiciones.pisash@enacal.com.ni 複製到 compras_a5@enacal.com.ni",
+    "e702f66b91790a97cdf2e88bcf95f4862e06191d29c102d7611968e78be13b77": "流域管理和監測技術員",
+    "4af7a906cad4eed66a2e0df49e47904a893a294bfa364e74d5b19c6af87b6f9f": "向方案執行股(UEP)提供技術和業務支助,以監測和監測在流域領土內的Yojoa湖可持續恢復方案的行動,核查干預措施的實際進展和措施的遵守情況 以及職業健康和安全(SSO),包括該方案的SIEMAS計劃(附件IV )的後續行動和與當地行動者的協調,以確保實現該方案的各專案標,並在該方案的框架內及時編寫後續報告。 第2336.號貸款合同",
+    "a0264ca6a9e214b253ea0fa42626a36663ba76f8aff08b4cd4f1749dd719ee91": "http://sicc.honducompras.gob.hn/HC/procesos/ProcesoHistorico.aspx?Id0=NQAAADgAAAAwAAAA-lNy67j0DF9E%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=SAAAAE4AAABEAAAALQAAADIAAAAwAAAAMgAAADYAAAAtAAAAMgAAADMAAAAzAAAANgAAAC0AAAAzAAAAOQAAADYAAAA4AAAAMQAAAC0AAABDAAAASQAAAA%3d%3d-%2fuYusdBJWSE%3d 辦公室 【待校訂：分段翻譯】專案協調員 OCP 國家森林保護和發展、保護區和野生生物研究所 ICF C. 住房、住房、住房和住房",
+    "2e62fb0a4ea593b6ce4aa61771676069f12942013ec289a64b51d6c26917842f": "【待校訂：分段翻譯】訂立合同 DE FIRMA AUDITORA EXTERNA PARA REALIZAR LA 審計 FINANCIERA 與 OPERATIVA DEL PROGRAMA MI NUEVA ESCUELA FINANCIADO MEDIANTE 窩 BCIE 2256 PARA LOS 歲數 2026 與 2027  –  SEGUNDO PROCESO",
+    "5e6e25e5c04a6b326d81edf6e9374946aa870b193adacad1b920e49ba3665428": "【待校訂：分段翻譯】CONTRATAR 至 UNA FIRMA AUDITORA EXTERNA PARA REALIZAR LA 審計 FINANCIERA 與 OPERATIVA DEL PROGRAMA MI NUEVA ESCUELA FINANCIADO MEDIANTE 窩 BCIE 2256 PARA LOS 歲數 2026 與 2027",
+    "53abecbe3a8acefb227289e8644b60e7a1c427a6150f16264a27419c87f0911b": "https://www.bcie.org 公共採購局-DCP,位於阿拉梅達胡安·巴勃羅 II和卡列·瓜達盧佩,總計劃,政府中心,A-1大樓,二級,薩爾瓦多聖薩爾瓦多",
+    "bf01b6b9c8caed346685a88369331aa3edafbc703c6db4654c3077996c6a612a": "採購專家",
+    "9cb56af676af99cbf0e61788a21bb525b5a60e3d691abbaff562f8c1568978c7": "規劃、執行和監測Yojoa湖可持續恢復方案的購置和採購(2336號貸款合同),確保忠實遵守BCIE採購政策、適用於宏都拉斯的國家條例,以及 《方案業務手冊》為貸款資源資助的所有貨物、工程、服務和諮詢規定的程式。",
+    "fcc0b8b87c6b5f81c6f513cc5053045d5a951ae6360be5e11202fd5236c21a66": "http://sicc.honducompras.gob.hn/HC/procesos/ProcesoHistorico.aspx?Id0=NQAAADgAAAAwAAAA-lNy67j0DF9E%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=SAAAAE4AAABEAAAALQAAADIAAAAwAAAAMgAAADYAAAAtAAAAMgAAADMAAAAzAAAANgAAAC0AAAAzAAAAOQAAADYAAAA3AAAAMwAAAC0AAABDAAAASQAAAA%3d%3d-F30hyN73vOA%3d 協調辦公室 【待校訂：分段翻譯】專案(專案) OCP 國家森林保護和發展、保護區和野生生物研究所 ICF C. 住房、住房、住房和住房",
+    "14b461d2ed578205f87d3f5ab15f3a8b81bfc0f7c704271c57648218da3fcb90": "擴大和改善El Progreso-Tela公路",
+    "3e8d09779cdf57b758d5d26cb334548ab14b1feb80af16cba0bd711795379697": "【待校訂：分段翻譯】僱用一家公司執行擴建和改善公路工程工程 -- -- El Progreso -- -- Tela, Lot 1: 埃爾普羅普雷索—聖地亞哥: 3  + 100 至 38 + 600 CA 13 (聖地亞哥橋前) 2: 聖地亞哥-特拉: 38 + 600 (聖地亞哥橋)a 68 + 348 CA 13 (杏仁)"
   }
 }

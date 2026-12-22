@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T05:51:52.782Z",
+  "generatedAt": "2026-12-22T06:50:31.234Z",
   "source": "https://www.bcie.org/adquisiciones-institucionales/en-curso",
   "opportunities": [
     {
@@ -326,20 +326,6 @@
         "url": "https://www.bcie.org/api/files/file/UCMFA03937472-071%202026%20T%C3%A9rminos%20de%20Referencia.pdf"
       }
     ],
-    "300000030633641": [
-      {
-        "name": "Anexo 4 - Formato de Oferta Técnica.docx",
-        "url": "https://www.bcie.org/api/files/file/UCMFA03934966-Anexo%204%20-%20Formato%20de%20Oferta%20T%C3%A9cnica.docx"
-      },
-      {
-        "name": "070 2026 Términos de Referencia.pdf",
-        "url": "https://www.bcie.org/api/files/file/UCMFA03934962-070%202026%20T%C3%A9rminos%20de%20Referencia.pdf"
-      },
-      {
-        "name": "Aviso.pdf",
-        "url": "https://www.bcie.org/api/files/file/UCMFA03934961-Aviso.pdf"
-      }
-    ],
     "300000030645591": [
       {
         "name": "069 2026 Términos de Referencia.pdf",
@@ -354,6 +340,20 @@
       {
         "name": "068 2026 Términos de Referencia.pdf",
         "url": "https://www.bcie.org/api/files/file/UCMFA03917315-068%202026%20T%C3%A9rminos%20de%20Referencia.pdf"
+      }
+    ],
+    "300000030633641": [
+      {
+        "name": "Anexo 4 - Formato de Oferta Técnica.docx",
+        "url": "https://www.bcie.org/api/files/file/UCMFA03934966-Anexo%204%20-%20Formato%20de%20Oferta%20T%C3%A9cnica.docx"
+      },
+      {
+        "name": "070 2026 Términos de Referencia.pdf",
+        "url": "https://www.bcie.org/api/files/file/UCMFA03934962-070%202026%20T%C3%A9rminos%20de%20Referencia.pdf"
+      },
+      {
+        "name": "Aviso.pdf",
+        "url": "https://www.bcie.org/api/files/file/UCMFA03934961-Aviso.pdf"
       }
     ]
   },
@@ -381,7 +381,6 @@
         "url": "https://www.sinotech.com.tw/tc/Services.aspx?mid=28"
       }
     ],
-    "300000030633641": [],
     "300000030645591": [],
     "300000030518216": [
       {
@@ -402,7 +401,8 @@
         "why": "環工與水利事業單位可支援環境影響評估、水資源與污染整治規劃。",
         "url": "https://www.sinotech.com.tw/tc/Services.aspx?mid=28"
       }
-    ]
+    ],
+    "300000030633641": []
   },
   "translationCache": {
     "51d9f5a7107c46af5ce8b18c49cb28b7dcd5f8a9de745800590be17c10df89f3": "CABEI Zero Waste to Landfill 認證的診斷和準備諮詢機構在其在宏都拉斯，薩爾瓦多，瓜地馬拉，哥斯大黎加和尼加拉瓜的設施",
