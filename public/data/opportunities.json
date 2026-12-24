@@ -1,48 +1,7 @@
 {
-  "generatedAt": "2026-12-23T06:12:24.459Z",
+  "generatedAt": "2026-12-24T06:19:14.608Z",
   "source": "https://www.bcie.org/adquisiciones-institucionales/en-curso",
   "opportunities": [
-    {
-      "id": "300000030518216",
-      "document": "828,1",
-      "process": "068/2026",
-      "country": "區域／未載明",
-      "industry": "永續與環境顧問",
-      "category": "顧問服務",
-      "method": "公開招標",
-      "published": "2026-12-07",
-      "deadlineUtc": "2026-12-28T23:00:00.000Z",
-      "fit": 72,
-      "title": "Mendoza 省都市固體廢棄物整合管理支援服務",
-      "ruleTitle": "Apoyo a la Gestión Integral de Residuos Sólidos Urbanos de la provincia de Mendoza",
-      "originalTitle": "068/2026 Apoyo a la Gestión Integral de Residuos Sólidos Urbanos de la provincia de Mendoza",
-      "summary": "CABEI 公開採購「Mendoza 省都市固體廢棄物整合管理支援服務」。【待校訂：分段保護翻譯】35 V09-2026-2 機構資訊和 CABEI ( ) CABEI 它是一家多邊發展金融機構，旨在促進中美洲地區的經濟和經濟和社會均衡發展，包括各國。 創始人和非創始人區域國家，照顧並與所有合作夥伴的利益相匹配。 1.3 諮詢服務 該諮詢服務將在密切協調中與孟多薩省政府指定的執行機構以及與與城市固體廢物管理相關的相關機構和機構進行協作，並與該機構進行協作。 CABEI(CABEI)和技術團隊分配跟蹤合作。",
-      "capabilities": [
-        "環境影響評估",
-        "ESG",
-        "環境工程"
-      ],
-      "reason": "台灣工程顧問與設備供應鏈可切入設計、技術或專案管理，但現地執照、施工與西語團隊仍需區域夥伴。",
-      "caveat": "須核對當地執業資格、強制現勘、工程保險、財務門檻及聯合投標規則。",
-      "amount": "未載明",
-      "documentSummary": "【待校訂：分段保護翻譯】35 V09-2026-2 機構資訊和 CABEI ( ) CABEI 它是一家多邊發展金融機構，旨在促進中美洲地區的經濟和經濟和社會均衡發展，包括各國。 創始人和非創始人區域國家，照顧並與所有合作夥伴的利益相匹配。 1.3 諮詢服務 該諮詢服務將在密切協調中與孟多薩省政府指定的執行機構以及與與城市固體廢物管理相關的相關機構和機構進行協作，並與該機構進行協作。 CABEI(CABEI)和技術團隊分配跟蹤合作。 CABEI在1960作為中美洲的融入和發展的財務手臂出現，是Sui Generis組織，因為它在其業務中具有競爭或可能發展的領域的範圍，以及其物件和基礎原則。 與此同時，Mendoza在制定和執行與外部融資專案方面積累了重要經驗。 • 制定短期、中期和長期投資計劃，包括元件預算和主要專案；實施戰略和戰略時間表。 作為這一過程的一部分，建議您熟悉現有檔案和國際基金會制定的技術規格和最終融資提議所需的其他輸入的要求。 法律、機構和能力分析框架，包括當前和潛在運營商的識別、技術、財務和機構能力以及服務運營和關稅永續性評估。 諮詢公司將負責優先投資組合的技術、經濟",
-      "qualifications": [
-        "與此同時，Mendoza在制定和執行與外部融資專案方面積累了重要經驗。",
-        "作為這一過程的一部分，建議您熟悉現有檔案和國際基金會制定的技術規格和最終融資提議所需的其他輸入的要求。",
-        "法律、機構和能力分析框架，包括當前和潛在運營商的識別、技術、財務和機構能力以及服務運營和關稅永續性評估。",
-        "諮詢公司將負責優先投資組合的技術、經濟、財務、環境、社會、機構和法律結構，確保其與省級優先事項一致，並將其與潛在的國內和國際融資來源的要求相匹配。"
-      ],
-      "analysisMode": "offline-translation",
-      "documentUrl": "https://www.bcie.org/api/files/file/UCMFA03917317-Enmienda%20I.pdf",
-      "translationFingerprint": "f50a0f9d4b5c0b0cef85485a34f539927fd46ffef9986f3dff5f97d3c4646c87",
-      "translationModel": "facebook/m2m100_418M (es→zh) + OpenCC s2twp",
-      "translationVersion": "offline-guard-v1",
-      "translationUpdatedAt": "2026-12-12T04:21:03.863193+00:00",
-      "translationWarnings": [
-        "重要資料檢查未通過，保留原文"
-      ],
-      "revisionSourceTitle": "068/2026 Apoyo a la Gestión Integral de Residuos Sólidos Urbanos de la provincia de Mendoza"
-    },
     {
       "id": "300000030645591",
       "document": "830,1",
@@ -240,6 +199,47 @@
       ]
     },
     {
+      "id": "300000030518216",
+      "document": "828,1",
+      "process": "068/2026",
+      "country": "區域／未載明",
+      "industry": "永續與環境顧問",
+      "category": "顧問服務",
+      "method": "公開招標",
+      "published": "2026-12-07",
+      "deadlineUtc": "2027-01-13T23:00:00.000Z",
+      "fit": 72,
+      "title": "Mendoza 省都市固體廢棄物整合管理支援服務",
+      "ruleTitle": "Apoyo a la Gestión Integral de Residuos Sólidos Urbanos de la provincia de Mendoza",
+      "originalTitle": "068/2026 Apoyo a la Gestión Integral de Residuos Sólidos Urbanos de la provincia de Mendoza",
+      "summary": "CABEI 公開採購「Mendoza 省都市固體廢棄物整合管理支援服務」。【待校訂：分段保護翻譯】35 V09-2026-2 機構資訊和 CABEI ( ) CABEI 它是一家多邊發展金融機構，旨在促進中美洲地區的經濟和經濟和社會均衡發展，包括各國。 創始人和非創始人區域國家，照顧並與所有合作夥伴的利益相匹配。 1.3 諮詢服務 該諮詢服務將在密切協調中與孟多薩省政府指定的執行機構以及與與城市固體廢物管理相關的相關機構和機構進行協作，並與該機構進行協作。 CABEI(CABEI)和技術團隊分配跟蹤合作。",
+      "capabilities": [
+        "環境影響評估",
+        "ESG",
+        "環境工程"
+      ],
+      "reason": "台灣工程顧問與設備供應鏈可切入設計、技術或專案管理，但現地執照、施工與西語團隊仍需區域夥伴。",
+      "caveat": "須核對當地執業資格、強制現勘、工程保險、財務門檻及聯合投標規則。",
+      "amount": "未載明",
+      "documentSummary": "【待校訂：分段保護翻譯】35 V09-2026-2 機構資訊和 CABEI ( ) CABEI 它是一家多邊發展金融機構，旨在促進中美洲地區的經濟和經濟和社會均衡發展，包括各國。 創始人和非創始人區域國家，照顧並與所有合作夥伴的利益相匹配。 1.3 諮詢服務 該諮詢服務將在密切協調中與孟多薩省政府指定的執行機構以及與與城市固體廢物管理相關的相關機構和機構進行協作，並與該機構進行協作。 CABEI(CABEI)和技術團隊分配跟蹤合作。 CABEI在1960作為中美洲的融入和發展的財務手臂出現，是Sui Generis組織，因為它在其業務中具有競爭或可能發展的領域的範圍，以及其物件和基礎原則。 與此同時，Mendoza在制定和執行與外部融資專案方面積累了重要經驗。 • 制定短期、中期和長期投資計劃，包括元件預算和主要專案；實施戰略和戰略時間表。 作為這一過程的一部分，建議您熟悉現有檔案和國際基金會制定的技術規格和最終融資提議所需的其他輸入的要求。 法律、機構和能力分析框架，包括當前和潛在運營商的識別、技術、財務和機構能力以及服務運營和關稅永續性評估。 諮詢公司將負責優先投資組合的技術、經濟",
+      "qualifications": [
+        "與此同時，Mendoza在制定和執行與外部融資專案方面積累了重要經驗。",
+        "作為這一過程的一部分，建議您熟悉現有檔案和國際基金會制定的技術規格和最終融資提議所需的其他輸入的要求。",
+        "法律、機構和能力分析框架，包括當前和潛在運營商的識別、技術、財務和機構能力以及服務運營和關稅永續性評估。",
+        "諮詢公司將負責優先投資組合的技術、經濟、財務、環境、社會、機構和法律結構，確保其與省級優先事項一致，並將其與潛在的國內和國際融資來源的要求相匹配。"
+      ],
+      "analysisMode": "offline-translation",
+      "documentUrl": "https://www.bcie.org/api/files/file/UCMFA03917317-Enmienda%20I.pdf",
+      "translationFingerprint": "f50a0f9d4b5c0b0cef85485a34f539927fd46ffef9986f3dff5f97d3c4646c87",
+      "translationModel": "facebook/m2m100_418M (es→zh) + OpenCC s2twp",
+      "translationVersion": "offline-guard-v1",
+      "translationUpdatedAt": "2026-12-12T04:21:03.863193+00:00",
+      "translationWarnings": [
+        "重要資料檢查未通過，保留原文"
+      ],
+      "revisionSourceTitle": "068/2026 Apoyo a la Gestión Integral de Residuos Sólidos Urbanos de la provincia de Mendoza"
+    },
+    {
       "id": "159014",
       "document": "827",
       "process": "065/2026",
@@ -332,6 +332,16 @@
         "url": "https://www.bcie.org/api/files/file/UCMFA03937719-069%202026%20T%C3%A9rminos%20de%20Referencia.pdf"
       }
     ],
+    "300000030518216": [
+      {
+        "name": "Enmienda I.pdf",
+        "url": "https://www.bcie.org/api/files/file/UCMFA03917317-Enmienda%20I.pdf"
+      },
+      {
+        "name": "068 2026 Términos de Referencia.pdf",
+        "url": "https://www.bcie.org/api/files/file/UCMFA03917315-068%202026%20T%C3%A9rminos%20de%20Referencia.pdf"
+      }
+    ],
     "300000030633641": [
       {
         "name": "Anexo 4 - Formato de Oferta Técnica.docx",
@@ -344,16 +354,6 @@
       {
         "name": "Aviso.pdf",
         "url": "https://www.bcie.org/api/files/file/UCMFA03934961-Aviso.pdf"
-      }
-    ],
-    "300000030518216": [
-      {
-        "name": "Enmienda I.pdf",
-        "url": "https://www.bcie.org/api/files/file/UCMFA03917317-Enmienda%20I.pdf"
-      },
-      {
-        "name": "068 2026 Términos de Referencia.pdf",
-        "url": "https://www.bcie.org/api/files/file/UCMFA03917315-068%202026%20T%C3%A9rminos%20de%20Referencia.pdf"
       }
     ]
   },
@@ -382,7 +382,6 @@
       }
     ],
     "300000030645591": [],
-    "300000030633641": [],
     "300000030518216": [
       {
         "name": "崑鼎（ECOVE）",
@@ -402,7 +401,8 @@
         "why": "環工與水利事業單位可支援環境影響評估、水資源與污染整治規劃。",
         "url": "https://www.sinotech.com.tw/tc/Services.aspx?mid=28"
       }
-    ]
+    ],
+    "300000030633641": []
   },
   "translationCache": {
     "51d9f5a7107c46af5ce8b18c49cb28b7dcd5f8a9de745800590be17c10df89f3": "CABEI Zero Waste to Landfill 認證的診斷和準備諮詢機構在其在宏都拉斯，薩爾瓦多，瓜地馬拉，哥斯大黎加和尼加拉瓜的設施",

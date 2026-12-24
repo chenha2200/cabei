@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T06:50:33.013Z",
+  "generatedAt": "2026-12-24T06:19:15.313Z",
   "source": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion",
   "opportunities": [
     {
@@ -872,6 +872,47 @@
       "revisionSourceTitle": "Diseño Final del Mejoramiento de la Carretera Santa Rosa de Copán-Cucuyagua"
     },
     {
+      "id": "329",
+      "document": "329",
+      "process": "ARG-2025-2301-16332-O",
+      "originalTitle": "Ampliación del Complejo Penitenciario I en la Ciudad de Resistencia - Plazo de obra 12 meses - Modalidad llave en mano",
+      "title": "延長抵抗城市的I監獄綜合體 -- -- 工作時間 12 月 -- -- 交鑰匙模式",
+      "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/329-ARG-2025-2301-16332-O",
+      "officialSummary": "Objetivos generales de la obra a contratar: Ampliar y modernizar las instalaciones del Complejo Penitenciario I en la Ciudad de Resistencia, con el fin de incrementar su capacidad de albergue, mejorar las condiciones de habitabilidad, seguridad y funcionalidad, en cumplimiento con los estándares normativos y de derechos humanos. La obra busca optimizar los servicios penitenciarios, garantizando espacios adecuados para la rehabilitación y reinserción social de las personas privadas de libertad, así como fortalecer las condiciones laborales del personal penitenciario.",
+      "executor": "Entidad de Enlace del Ministerio de Hacienda y Finanzas de la Provincia de Chaco",
+      "sourceLanguage": "es",
+      "country": "阿根廷",
+      "industry": "個人／專業顧問",
+      "category": "工程／服務",
+      "method": "國際公開招標／一階段一信封",
+      "originalMethod": "Licitación Pública Internacional-1E-1S-Una etapa - un sobre",
+      "published": "2026-12-22",
+      "deadlineUtc": "2027-02-22T03:00:00.000Z",
+      "deadlineDate": "2027-02-22",
+      "capabilities": [
+        "專案顧問"
+      ],
+      "fit": 28,
+      "reason": "可評估台灣設備或產品供應；未核實具本案認證及跨境交付能力的公司，不列具名推薦。",
+      "noCompanyReason": "暫無經逐案核對的具名台灣廠商；可先評估供應鏈及當地合作通路。",
+      "amount": "未載明",
+      "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
+      "sourceAmount": "7875660.11",
+      "summary": "CABEI 公開採購「延長抵抗城市的I監獄綜合體 -- -- 工作時間 12 月 -- -- 交鑰匙模式」。擬承包工作的總體目標:擴大抵抗城市第一監獄設施並使其現代化,以便按照標準提高其收容能力,改善可居住性、安全和功能條件 這項工作力求最佳化監獄服務,保證為被剝奪自由者的康復和重新融入社會提供足夠的空間,以及加強監獄工作人員的工作條件。",
+      "qualifications": [
+        "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
+      ],
+      "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：擬承包工作的總體目標:擴大抵抗城市第一監獄設施並使其現代化,以便按照標準提高其收容能力,改善可居住性、安全和功能條件 這項工作力求最佳化監獄服務,保證為被剝奪自由者的康復和重新融入社會提供足夠的空間,以及加強監獄工作人員的工作條件。",
+      "analysisMode": "offline-translation",
+      "documentAccess": "El Documento Base de la Licitación se encuentra disponible para su descarga en el sitio web https://infraestructura.chaco.gob.ar/seccion-licitaciones . Las publicaciones están ordenadas por fecha, por lo que deberá ubicarse la correspondiente al 22/12/2026. Asimismo, el pliego podrá solicitarse por correo electrónico a la dirección dirlicitaciones@chaco.gob.ar. Casa de Gobierno Provincial, Calle Marcelo Torcuato de Alvear 145, Piso 2º, Dirección de Licitaciones y Contrataciones, Ciudad de Resistencia, Provincia del Chaco, República Argentina. Días hábiles de 8:00 a 12:00 hs",
+      "translationFingerprint": "32a37652446c716526986637659995bfc066b97f61238ac2c35dbf73f857394f",
+      "translationModel": "OPUS-MT es-en/en-zh pinned-hans-v2 (es→zh) + OpenCC s2twp",
+      "translationVersion": "offline-opus-v2",
+      "translationUpdatedAt": "2026-12-24T06:19:29.184339+00:00",
+      "documentAccessZh": "基本的投標檔案可在https://infraestructura.chaco.gob.ar/seccion-licitaciones網站上下載。出版物按日期訂購,因此22/12/2026.的相應檔案必須找到。 【待校訂：分段翻譯】電子郵件地址 dirlicitaciones@chaco.gob.ar Calle Marcelo Torcuato de Alvear省政府大樓 145, 樓層 2 o,阿根廷共和國查科省抵抗城市的投標人和合同地址。 8:00 至 12:00 小時",
+      "translationWarnings": []
+    },
+    {
       "id": "288",
       "document": "288",
       "process": "CRI-2026-2341-34907-O",
@@ -1022,6 +1063,12 @@
       {
         "name": "官方文件取得入口",
         "url": "https://www.bcie.org"
+      }
+    ],
+    "329": [
+      {
+        "name": "官方文件取得入口",
+        "url": "https://infraestructura.chaco.gob.ar/seccion-licitaciones"
       }
     ]
   },
@@ -1298,7 +1345,8 @@
         "url": "https://www2.maaconsultants.com/en/about/detail.php?dpid=2"
       }
     ],
-    "328": []
+    "328": [],
+    "329": []
   },
   "translationCache": {
     "d7c6c88d61deb7c7fa5ea8c96cd982d156f402aab84768a3402841a1eafae561": "【待校訂：分段翻譯】徵聘1名行政助理 CABEI (徵聘一人,在行政股和他的能力範圍內,協助執行股行政主管) 48 月",
@@ -1516,6 +1564,9 @@
     "9cb56af676af99cbf0e61788a21bb525b5a60e3d691abbaff562f8c1568978c7": "規劃、執行和監測Yojoa湖可持續恢復方案的購置和採購(2336號貸款合同),確保忠實遵守BCIE採購政策、適用於宏都拉斯的國家條例,以及 《方案業務手冊》為貸款資源資助的所有貨物、工程、服務和諮詢規定的程式。",
     "fcc0b8b87c6b5f81c6f513cc5053045d5a951ae6360be5e11202fd5236c21a66": "http://sicc.honducompras.gob.hn/HC/procesos/ProcesoHistorico.aspx?Id0=NQAAADgAAAAwAAAA-lNy67j0DF9E%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=SAAAAE4AAABEAAAALQAAADIAAAAwAAAAMgAAADYAAAAtAAAAMgAAADMAAAAzAAAANgAAAC0AAAAzAAAAOQAAADYAAAA3AAAAMwAAAC0AAABDAAAASQAAAA%3d%3d-F30hyN73vOA%3d 協調辦公室 【待校訂：分段翻譯】專案(專案) OCP 國家森林保護和發展、保護區和野生生物研究所 ICF C. 住房、住房、住房和住房",
     "14b461d2ed578205f87d3f5ab15f3a8b81bfc0f7c704271c57648218da3fcb90": "擴大和改善El Progreso-Tela公路",
-    "3e8d09779cdf57b758d5d26cb334548ab14b1feb80af16cba0bd711795379697": "【待校訂：分段翻譯】僱用一家公司執行擴建和改善公路工程工程 -- -- El Progreso -- -- Tela, Lot 1: 埃爾普羅普雷索—聖地亞哥: 3  + 100 至 38 + 600 CA 13 (聖地亞哥橋前) 2: 聖地亞哥-特拉: 38 + 600 (聖地亞哥橋)a 68 + 348 CA 13 (杏仁)"
+    "3e8d09779cdf57b758d5d26cb334548ab14b1feb80af16cba0bd711795379697": "【待校訂：分段翻譯】僱用一家公司執行擴建和改善公路工程工程 -- -- El Progreso -- -- Tela, Lot 1: 埃爾普羅普雷索—聖地亞哥: 3  + 100 至 38 + 600 CA 13 (聖地亞哥橋前) 2: 聖地亞哥-特拉: 38 + 600 (聖地亞哥橋)a 68 + 348 CA 13 (杏仁)",
+    "93b9913313c9b7876de734b541ed18a93a5d0bf0b3458a406b40b8307cfb1c0e": "延長抵抗城市的I監獄綜合體 -- -- 工作時間 12 月 -- -- 交鑰匙模式",
+    "d4fb03f4c8f0e7f3da9ef193566c5bc78988e00523746b3163f6a4521db310b2": "擬承包工作的總體目標:擴大抵抗城市第一監獄設施並使其現代化,以便按照標準提高其收容能力,改善可居住性、安全和功能條件 這項工作力求最佳化監獄服務,保證為被剝奪自由者的康復和重新融入社會提供足夠的空間,以及加強監獄工作人員的工作條件。",
+    "a798e4a8c2efb258ac955f9160dd6b5230f6e4ffbc12f874af5a6e7a45db63d9": "基本的投標檔案可在https://infraestructura.chaco.gob.ar/seccion-licitaciones網站上下載。出版物按日期訂購,因此22/12/2026.的相應檔案必須找到。 【待校訂：分段翻譯】電子郵件地址 dirlicitaciones@chaco.gob.ar Calle Marcelo Torcuato de Alvear省政府大樓 145, 樓層 2 o,阿根廷共和國查科省抵抗城市的投標人和合同地址。 8:00 至 12:00 小時"
   }
 }
