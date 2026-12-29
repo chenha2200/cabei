@@ -25,7 +25,7 @@ const el = selector => {
 el("#search").value = "";
 const stored = new Map();
 const exportCode = fs.readFileSync("public/projects/announcement-export.js", "utf8");
-const code = fs.readFileSync("public/app.js", "utf8").replace(/initialize\(\);\s*$/, "");
+const code = fs.readFileSync("public/institution-app.js", "utf8").replace(/initialize\(\);\s*$/, "");
 const ctx = vm.createContext({
   document: { querySelector: el, querySelectorAll: () => [] },
   localStorage: {
