@@ -8,7 +8,17 @@ const $ = (selector) => document.querySelector(selector);
 const cardsEl = $("#cards");
 const emptyEl = $("#empty");
 const activeCapabilities = new Set();
-const watched = new Set(JSON.parse(localStorage.getItem("cabei-project-watchlist") || "[]"));
+function readStoredSet(key) {
+  try {
+    const value = JSON.parse(localStorage.getItem(key) || "[]");
+    return new Set(Array.isArray(value) ? value.map(String) : []);
+  } catch {
+    return new Set();
+  }
+}
+const watched = readStoredSet("cabei-project-watchlist");
+const selectedAnnouncements = readStoredSet("cabei-project-announcement-selection");
+const { DOCX_MIME, announcementFilename, buildAnnouncementDocx } = globalThis.CabeiAnnouncementExport;
 
 const capabilityGroups = [
   ["數位科技", ["軟體授權", "虛擬化", "資料中心", "系統維運", "企業軟體", "Microsoft Azure", "Microsoft 365", "AI 治理", "SaaS 導入", "電腦設備供應", "維運支援", "原廠授權確認"]],
@@ -130,10 +140,14 @@ function attachmentsTemplate(item) {
 
 function cardTemplate(item) {
   const isWatched = watched.has(item.id);
-  return `<article class="card" data-id="${escapeHTML(item.id)}">
+  const isSelected = selectedAnnouncements.has(item.id);
+  return `<article class="card ${isSelected ? "selected-for-announcement" : ""}" data-id="${escapeHTML(item.id)}">
     <div class="card-top">
       <div class="tags"><span class="tag ${fitClass(item.fit)}">適配 ${item.fit}</span><span class="tag">${escapeHTML(item.country)}</span><span class="tag">${escapeHTML(item.industry)}</span></div>
-      <button class="watch ${isWatched ? "active" : ""}" type="button" data-watch="${escapeHTML(item.id)}" aria-pressed="${isWatched}" aria-label="${isWatched ? "取消追蹤" : "加入追蹤"}">${isWatched ? "★" : "☆"}</button>
+      <div class="card-tools">
+        <button class="select-announcement ${isSelected ? "active" : ""}" type="button" data-select-announcement="${escapeHTML(item.id)}" aria-pressed="${isSelected}" aria-label="${isSelected ? "取消選取公告" : "選取公告"}：${escapeHTML(item.title)}"><span aria-hidden="true">${isSelected ? "☑" : "☐"}</span>${isSelected ? "已選" : "選公告"}</button>
+        <button class="watch ${isWatched ? "active" : ""}" type="button" data-watch="${escapeHTML(item.id)}" aria-pressed="${isWatched}" aria-label="${isWatched ? "取消追蹤" : "加入追蹤"}">${isWatched ? "★" : "☆"}</button>
+      </div>
     </div>
     <h3>${escapeHTML(item.title)}</h3>
     ${item.originalTitle && item.originalTitle !== item.title ? `<p class="original-title"><span>原文</span>${escapeHTML(item.originalTitle)}</p>` : ""}
@@ -184,12 +198,89 @@ function renderActiveFilters() {
   $("#active-filters").innerHTML = labels.map(label => `<span class="active-filter">${escapeHTML(label)}</span>`).join("");
 }
 
+function currentSelectedCount() { return opportunities.filter(item => selectedAnnouncements.has(item.id)).length; }
+
+function saveAnnouncementSelection() {
+  localStorage.setItem("cabei-project-announcement-selection", JSON.stringify([...selectedAnnouncements]));
+}
+
+function updateAnnouncementToolbar(visibleData = filteredData()) {
+  const selectedCount = currentSelectedCount();
+  const visibleSelectedCount = visibleData.filter(item => selectedAnnouncements.has(item.id)).length;
+  $("#announcement-count").textContent = `已選 ${selectedCount} 筆`;
+  $("#announcement-hint").textContent = selectedCount
+    ? `目前顯示中有 ${visibleSelectedCount} 筆已選；篩選或重新整理後仍會保留。`
+    : "在每筆商機的星號旁勾選，可一次輸出多筆公告。";
+  $("#select-visible-announcements").disabled = !visibleData.length || visibleSelectedCount === visibleData.length;
+  $("#clear-announcement-selection").disabled = selectedCount === 0;
+  $("#export-announcements").disabled = selectedCount === 0;
+  $("#export-announcements").textContent = selectedCount ? `輸出 Word 公告（${selectedCount} 筆）` : "輸出 Word 公告";
+}
+
+function updateResultMeta(visibleCount = filteredData().length) {
+  $("#result-meta").textContent = `顯示 ${visibleCount}／${opportunities.length} 筆 · 已追蹤 ${currentWatchedCount()} 筆 · 已選公告 ${currentSelectedCount()} 筆`;
+}
+
 function render() {
   const data = filteredData();
   cardsEl.innerHTML = data.map(cardTemplate).join("");
   emptyEl.style.display = data.length ? "none" : "block";
-  $("#result-meta").textContent = `顯示 ${data.length}／${opportunities.length} 筆 · 已追蹤 ${currentWatchedCount()} 筆`;
+  updateResultMeta(data.length);
+  updateAnnouncementToolbar(data);
   renderActiveFilters();
+}
+
+function setAnnouncementSelected(id, selected) {
+  selected ? selectedAnnouncements.add(id) : selectedAnnouncements.delete(id);
+  saveAnnouncementSelection();
+  const button = cardsEl.querySelector(`[data-select-announcement="${CSS.escape(id)}"]`);
+  const card = button?.closest(".card");
+  const item = opportunities.find(opportunity => opportunity.id === id);
+  if (button && item) {
+    button.classList.toggle("active", selected);
+    button.setAttribute("aria-pressed", selected);
+    button.setAttribute("aria-label", `${selected ? "取消選取公告" : "選取公告"}：${item.title}`);
+    button.innerHTML = `<span aria-hidden="true">${selected ? "☑" : "☐"}</span>${selected ? "已選" : "選公告"}`;
+  }
+  card?.classList.toggle("selected-for-announcement", selected);
+  $("#announcement-status").textContent = "";
+  updateResultMeta();
+  updateAnnouncementToolbar();
+}
+
+function exportSelectedAnnouncements() {
+  const visible = filteredData();
+  const visibleIds = new Set(visible.map(item => item.id));
+  const selectedItems = [
+    ...visible.filter(item => selectedAnnouncements.has(item.id)),
+    ...opportunities.filter(item => selectedAnnouncements.has(item.id) && !visibleIds.has(item.id))
+  ];
+  if (!selectedItems.length) return;
+  const button = $("#export-announcements");
+  const status = $("#announcement-status");
+  button.disabled = true;
+  status.textContent = "正在產生 Word…";
+  try {
+    const bytes = buildAnnouncementDocx(selectedItems, {
+      attachmentsById: officialAttachments,
+      companySuggestionsById: taiwanCompanySuggestions,
+      generatedAt: new Date()
+    });
+    const url = URL.createObjectURL(new Blob([bytes], { type: DOCX_MIME }));
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = announcementFilename(selectedItems.length);
+    document.body.append(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    status.textContent = `已產生 ${selectedItems.length} 筆公告 Word 檔。`;
+  } catch (error) {
+    console.error(error);
+    status.textContent = `Word 產生失敗：${error.message}`;
+  } finally {
+    updateAnnouncementToolbar();
+  }
 }
 
 function resetFilters() {
@@ -219,7 +310,27 @@ $("#capabilities").addEventListener("click", event => {
   render();
 });
 
+$("#select-visible-announcements").addEventListener("click", () => {
+  filteredData().forEach(item => selectedAnnouncements.add(item.id));
+  saveAnnouncementSelection();
+  $("#announcement-status").textContent = "";
+  render();
+});
+$("#clear-announcement-selection").addEventListener("click", () => {
+  selectedAnnouncements.clear();
+  saveAnnouncementSelection();
+  $("#announcement-status").textContent = "";
+  render();
+});
+$("#export-announcements").addEventListener("click", exportSelectedAnnouncements);
+
 cardsEl.addEventListener("click", event => {
+  const selectButton = event.target.closest("[data-select-announcement]");
+  if (selectButton) {
+    const id = selectButton.dataset.selectAnnouncement;
+    setAnnouncementSelected(id, !selectedAnnouncements.has(id));
+    return;
+  }
   const watchButton = event.target.closest("[data-watch]");
   if (watchButton) {
     const id = watchButton.dataset.watch;
@@ -248,6 +359,11 @@ async function initialize() {
     if (!response.ok) throw new Error(`資料載入失敗（${response.status}）`);
     const payload = await response.json();
     opportunities = Array.isArray(payload.opportunities) ? payload.opportunities : [];
+    const currentIds = new Set(opportunities.map(item => item.id));
+    [...selectedAnnouncements].forEach(id => {
+      if (!currentIds.has(id)) selectedAnnouncements.delete(id);
+    });
+    saveAnnouncementSelection();
     officialAttachments = payload.officialAttachments || {};
     taiwanCompanySuggestions = payload.taiwanCompanySuggestions || {};
     SNAPSHOT = new Date();

@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "update": "node scripts/update-data.mjs",
-    "check": "node --check public/app.js && node --check scripts/update-data.mjs"
+    "check": "node --check public/app.js && node --check public/projects/app.js && node --check public/projects/announcement-export.js && node --check scripts/update-data.mjs"
   },
   "engines": {
     "node": ">=20"
