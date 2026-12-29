@@ -1,46 +1,7 @@
 {
-  "generatedAt": "2026-12-27T05:57:10.077Z",
+  "generatedAt": "2026-12-29T01:10:18.622Z",
   "source": "https://www.bcie.org/adquisiciones-institucionales/en-curso",
   "opportunities": [
-    {
-      "id": "300000030645591",
-      "document": "830,1",
-      "process": "069/2026",
-      "country": "區域／未載明",
-      "industry": "專業顧問",
-      "category": "顧問服務",
-      "method": "公開招標",
-      "published": "2026-12-18",
-      "deadlineUtc": "2026-12-28T23:00:00.000Z",
-      "fit": 62,
-      "title": "SICA 成員國 2040 年願景規劃顧問服務",
-      "ruleTitle": "Consultoría para diseñar y conducir el proceso de formulación de una visión al año 2040 para los países del SICA",
-      "originalTitle": "069/2026 Consultoría para diseñar y conducir el proceso de formulación de una visión al año 2040 para los países del SICA",
-      "summary": "CABEI 公開採購「SICA 成員國 2040 年願景規劃顧問服務」。總體經驗應透過契約、證書、認證、接收檔案、機構參考檔案或其他可驗證的檔案進行認證，至少說明服務的物件、承包商、執行期限和簽名參與範圍。 經驗必須透過契約、證書、證書、參考信件或其他可驗證的檔案進行驗證，以便明確地確定客戶、諮詢服務的物件、提供的服務的範圍、執行期限和簽名所發揮的作用。 顧問。",
-      "capabilities": [
-        "專案顧問"
-      ],
-      "reason": "可由具相關實績的台灣團隊評估合作，但須先核對西語、在地履約及完整資格門檻。",
-      "caveat": "須依 TOR 核對原廠授權、相似實績、人員資格、語言、稅務與跨境交付條件。",
-      "noCompanyReason": "本案偏重在地人力、語言或現場履約，暫不自動列出台灣直接投標候選；建議先尋找中美洲合格主承包或專業夥伴。",
-      "amount": "未載明",
-      "documentSummary": "總體經驗應透過契約、證書、認證、接收檔案、機構參考檔案或其他可驗證的檔案進行認證，至少說明服務的物件、承包商、執行期限和簽名參與範圍。 經驗必須透過契約、證書、證書、參考信件或其他可驗證的檔案進行驗證，以便明確地確定客戶、諮詢服務的物件、提供的服務的範圍、執行期限和簽名所發揮的作用。 顧問。 顧問簽名必須是合法設立的實體，並證明其技術、運營和行政能力，以開展涉及多個國家、機構和部門的區域範圍服務。 1.4.2 至少，您必須獲得10年(10)在以下領域之一或多個相關諮詢服務的總經驗: 1.5 需要的工作團隊經驗 1.5.1 諮詢公司必須提供至少以下關鍵人員: 十五年(15)的總體經驗； 10年(10)經驗和經驗證明的參與，促進戰略對話，建立共識和管理與多個部門和機構的高層參與過程。 10年(10)在區域發展、經濟融入、戰略規劃或可持續發展議程設計方面的經驗；",
-      "qualifications": [
-        "1.4.2 至少，您必須獲得10年(10)在以下領域之一或多個相關諮詢服務的總經驗:",
-        "1.5 需要的工作團隊經驗 1.5.1 諮詢公司必須提供至少以下關鍵人員:",
-        "十五年(15)的總體經驗；",
-        "10年(10)經驗和經驗證明的參與，促進戰略對話，建立共識和管理與多個部門和機構的高層參與過程。",
-        "10年(10)在區域發展、經濟融入、戰略規劃或可持續發展議程設計方面的經驗；"
-      ],
-      "analysisMode": "offline-translation",
-      "documentUrl": "https://www.bcie.org/api/files/file/UCMFA03937719-069%202026%20T%C3%A9rminos%20de%20Referencia.pdf",
-      "translationFingerprint": "dddeb8230eba1f8378bbae6733f0e65ab3c68aec12601a1f9e53cae04b55ebfe",
-      "translationModel": "facebook/m2m100_418M (es→zh) + OpenCC s2twp",
-      "translationVersion": "offline-guard-v1",
-      "translationUpdatedAt": "2026-12-19T05:25:03.438910+00:00",
-      "translationWarnings": [],
-      "revisionSourceTitle": "069/2026 Consultoría para diseñar y conducir el proceso de formulación de una visión al año 2040 para los países del SICA"
-    },
     {
       "id": "300000030633641",
       "document": "834,1",
@@ -63,7 +24,7 @@
       "caveat": "高度依賴當地人力、許可、勞動法遵與現場管理，不建議台灣廠商單獨投標。",
       "noCompanyReason": "本案偏重在地人力、語言或現場履約，暫不自動列出台灣直接投標候選；建議先尋找中美洲合格主承包或專業夥伴。",
       "amount": "未載明",
-      "documentSummary": "確定過程元件的識別和特徵標準，包括名稱和編碼標準，以及每個過程必須保持的最低屬性，如目標、範圍、輸入、輸出、負責人、客戶和供應商。 提高每個過程的資訊，主要是透過每個過程的當前規範檔案(政策，手冊，程式，指南和格式)，採訪，如果需要，以及他認為相關的其他收集技術，確定其目標，範圍， 活動， 5 V09-2026-2 公共: 1.2 目的為 採購 1.2.1 採購公司的服務，以審查和評估 CABEI 現行過程地圖，設計機構過程地圖，並進行在該地圖中確定的過程的模擬。 承包商應當在其技術報價中詳細說明戰略、估計的努力和分配的團隊，以滿足服務期限內範圍內的所有過程。 在合夥公司的情況下，每個參與企業必須至少有五年(5)的市場存在，並具有所需的具體經驗。 1.4 契約人 1.4.1. 所需的總體和具體經驗 承包商必須至少有以下具體經驗: 銀行或金融服務、多邊銀行或國際機構專案經驗 1.5 需要的工作團隊經驗 1.5.1 承包商必須提供具有以下經驗的多學科工作團隊: BPMN 2.0 或其它等級的處理和模擬經驗，使用專門的模擬工具和 8 V09-2026-2 公共:",
+      "documentSummary": "確定過程元件的識別和特徵標準，包括名稱和編碼標準，以及每個過程必須保持的最低屬性，如目標、範圍、輸入、輸出、負責人、客戶和供應商。 提高每個過程的資訊，主要是透過每個過程的當前規範檔案(政策，手冊，程式，指南和格式)，採訪，如果需要，以及他認為相關的其他收集技術，確定其目標，範圍， 活動， 5 V09-2026-2 公共: 1.2 目的為 採購 1.2.1 採購公司的服務，以審查和評估現有 流程地圖 的 CABEI，設計 流程地圖 機構，並進行模擬在該地圖中確定的過程。 承包商應當在其技術報價中詳細說明戰略、估計的努力和分配的團隊，以滿足服務期限內範圍內的所有過程。 在合夥公司的情況下，每個參與企業必須至少有五年(5)的市場存在，並具有所需的具體經驗。 1.4 契約人 1.4.1. 所需的總體和具體經驗 承包商必須至少有以下具體經驗: 銀行或金融服務、多邊銀行或國際機構專案經驗 1.5 需要的工作團隊經驗 1.5.1 承包商必須提供具有以下經驗的多學科工作團隊: BPMN 2.0 或其它等級的處理和模擬經驗，使用專門的模擬工具和 8 V09-2026-2 公共:",
       "qualifications": [
         "1.4 契約人 1.4.1. 所需的總體和具體經驗",
         "在合夥公司的情況下，每個參與企業必須至少有五年(5)的市場存在，並具有所需的具體經驗。",
@@ -73,10 +34,10 @@
       ],
       "analysisMode": "offline-translation",
       "documentUrl": "https://www.bcie.org/api/files/file/UCMFA03934966-Anexo%204%20-%20Formato%20de%20Oferta%20T%C3%A9cnica.docx",
-      "translationFingerprint": "4412365c7b5c7add5a0b2cbc63018cb86d9d7d3f39fd3028f7a7bbabb3b6843f",
+      "translationFingerprint": "d55895d8423d6fc7cf87033ed4cff3bedf25b366f8dbc46710da5c92b4a94b9a",
       "translationModel": "facebook/m2m100_418M (es→zh) + OpenCC s2twp",
       "translationVersion": "offline-guard-v1",
-      "translationUpdatedAt": "2026-12-18T04:03:00.560825+00:00",
+      "translationUpdatedAt": "2026-12-29T01:11:01.388472+00:00",
       "translationWarnings": [],
       "revisionSourceTitle": "070/2026 Servicio de Diseño y Modelamiento del Mapa de Procesos Institucional"
     },
@@ -113,10 +74,10 @@
       ],
       "analysisMode": "offline-translation",
       "documentUrl": "https://www.bcie.org/api/files/file/UCMFA03937375-Aviso.pdf",
-      "translationFingerprint": "b33d1f0324623dad3421eb8ecb2a99e59201100ba6a7db34c1f26780d0f37e3f",
+      "translationFingerprint": "1933e41bfc8400e83075a796c8cc82572fdd4d457dfd93e81926bfefad3423a5",
       "translationModel": "facebook/m2m100_418M (es→zh) + OpenCC s2twp",
       "translationVersion": "offline-guard-v1",
-      "translationUpdatedAt": "2026-12-19T05:25:59.559754+00:00",
+      "translationUpdatedAt": "2026-12-29T01:11:45.425530+00:00",
       "translationWarnings": [
         "分段翻譯待校訂",
         "西文未完成翻譯"
@@ -137,7 +98,7 @@
       "title": "CABEI 貝里斯專案專員",
       "ruleTitle": "Project Officer for CABEI Projects in Belize",
       "originalTitle": "068/2026 Project Officer for CABEI Projects in Belize",
-      "summary": "CABEI 公開採購「CABEI 貝里斯專案專員」。12 PUBLIC ONCE APPROVED Institutional Information The Central American Bank for Economic Integration (CABEI) is a multilateral financial development institution whose purpose is to promote economic integration and the balanced economic and social development of the ",
+      "summary": "CABEI 公開採購「CABEI 貝里斯專案專員」。12 PUBLIC ONCE APPROVED Institutional Information The Central American Bank for Economic Integration (CABEI) is a multilateral financial development institution whose purpose is to promote economic integration and the balanced economic and social development of the Central American re",
       "capabilities": [
         "專案顧問"
       ],
@@ -151,10 +112,10 @@
       ],
       "analysisMode": "offline-translation",
       "documentUrl": "https://www.bcie.org/api/files/file/UCMFA03922616-Notice.pdf",
-      "translationFingerprint": "542fe1ed5753e87d92ffa5d959debaab9f216673cd3f91be21f1ca810a10cf14",
+      "translationFingerprint": "c4dec2beca3da694cfa319d451399125487e99a454356ae58146bcd3c8a4da2c",
       "translationModel": "facebook/m2m100_418M (es→zh) + OpenCC s2twp",
       "translationVersion": "offline-guard-v1",
-      "translationUpdatedAt": "2026-12-12T04:21:05.918326+00:00",
+      "translationUpdatedAt": "2026-12-29T01:12:44.795320+00:00",
       "translationWarnings": [
         "分段翻譯待校訂"
       ],
@@ -174,7 +135,7 @@
       "title": "瓜地馬拉市—La Aurora 機場—安地瓜瓜地馬拉都市纜車系統技術、經濟、環境、法律與社會預可行性研究",
       "ruleTitle": "Estudio de Prefactibilidad técnica, económica, ambiental, legal y social para la implementación de un sistema de teleférico urbano masivo entre la Ciudad de Guatemala, Aeropuerto de la Aurora y la ciudad de Antigua Guatemala",
       "originalTitle": "071/2026 Estudio de Prefactibilidad técnica, económica, ambiental, legal y social para la implementación de un sistema de teleférico urbano masivo entre la Ciudad de Guatemala, Aeropuerto de la Aurora y la ciudad de Antigua Guatemala",
-      "summary": "CABEI 公開採購「瓜地馬拉市—La Aurora 機場—安地瓜瓜地馬拉都市纜車系統技術、經濟、環境、法律與社會預可行性研究」。UNA VEZ APROBADO 1.2 顧問服務 1.2.1 CABEI 需要採購諮詢公司的服務，以制定技術、經濟、環境、法律和社會可行性研究，確定電話系統的可行性，併為其結構提供基礎。 實施。 【待校訂：分段保護翻譯】提議 DE LA 契約 和 CABEI 需要採購諮詢公司的服務，以開發技術、經濟、環境、法律和社會預先性研究，以實現城市大規模電信系統。 瓜地馬拉 , 阿羅拉機場和 古城 瓜地馬拉。",
+      "summary": "CABEI 公開採購「瓜地馬拉市—La Aurora 機場—安地瓜瓜地馬拉都市纜車系統技術、經濟、環境、法律與社會預可行性研究」。UNA VEZ APROBADO 1.2 顧問服務 1.2.1 CABEI 需要採購諮詢公司的服務，以制定 預可行性 技術、經濟、環境、法律和社會研究，確定電話系統的可行性，併為其結構提供基礎。 實施。 【待校訂：分段保護翻譯】提議 DE LA 契約 和 CABEI 需要採購諮詢公司的服務，以便進行研究。 預可行性 技術，經濟，環境，法律和社會，以實現一個系統的 都市纜車 城市之間的大規模 瓜地馬拉 , 阿羅拉機場和 古城 瓜地馬拉。",
       "capabilities": [
         "廢棄物管理",
         "環境影響評估",
@@ -183,7 +144,7 @@
       "reason": "台灣工程顧問與設備供應鏈可切入設計、技術或專案管理，但現地執照、施工與西語團隊仍需區域夥伴。",
       "caveat": "須核對當地執業資格、強制現勘、工程保險、財務門檻及聯合投標規則。",
       "amount": "未載明",
-      "documentSummary": "UNA VEZ APROBADO 1.2 顧問服務 1.2.1 CABEI 需要採購諮詢公司的服務，以制定技術、經濟、環境、法律和社會可行性研究，確定電話系統的可行性，併為其結構提供基礎。 實施。 【待校訂：分段保護翻譯】提議 DE LA 契約 和 CABEI 需要採購諮詢公司的服務，以開發技術、經濟、環境、法律和社會預先性研究，以實現城市大規模電信系統。 瓜地馬拉 , 阿羅拉機場和 古城 瓜地馬拉。 如果發現資訊漏洞，顧問必須進行初級資訊提取 • 基本需求估計(當前年份)和短期、中期和長期預測(5, 10, 20年份)。 • 至少10年(10)與多學科團隊積累的經驗，在城市交通專案，移動基礎設施或整合公共交通系統的制定，評估或設計。 至少15年(15)在城市交通或可持續移動的複雜專案協調經驗。 至少8年(8)在設計、評估或實施電纜航空運輸系統的經驗。 1.5 工作團隊經驗 需要 1.5.1 諮詢公司必須在研究的關鍵領域擁有經過驗證的經驗的多學科技術團隊。 每個團隊成員都必須具備相關的專業培訓、專業專業知識和類似專案的先前經驗，最好在拉丁美洲開展。",
+      "documentSummary": "UNA VEZ APROBADO 1.2 顧問服務 1.2.1 CABEI 需要採購諮詢公司的服務，以制定 預可行性 技術、經濟、環境、法律和社會研究，確定電話系統的可行性，併為其結構提供基礎。 實施。 【待校訂：分段保護翻譯】提議 DE LA 契約 和 CABEI 需要採購諮詢公司的服務，以便進行研究。 預可行性 技術，經濟，環境，法律和社會，以實現一個系統的 都市纜車 城市之間的大規模 瓜地馬拉 , 阿羅拉機場和 古城 瓜地馬拉。 如果發現資訊漏洞，顧問必須進行初級資訊提取 • 基本需求估計(當前年份)和短期、中期和長期預測(5, 10, 20年份)。 • 至少10年(10)與多學科團隊積累的經驗，在城市交通專案，移動基礎設施或整合公共交通系統的制定，評估或設計。 至少15年(15)在城市交通或可持續移動的複雜專案協調經驗。 至少8年(8)在設計、評估或實施電纜航空運輸系統的經驗。 1.5 工作團隊經驗 需要 1.5.1 諮詢公司必須在研究的關鍵領域擁有經過驗證的經驗的多學科技術團隊。 每個團隊成員都必須具備相關的專業培訓、專業專業知識和類似專案的先前經驗，最好在拉丁美洲開展。",
       "qualifications": [
         "• 至少10年(10)與多學科團隊積累的經驗，在城市交通專案，移動基礎設施或整合公共交通系統的制定，評估或設計。",
         "1.5 工作團隊經驗 需要 1.5.1 諮詢公司必須在研究的關鍵領域擁有經過驗證的經驗的多學科技術團隊。",
@@ -193,10 +154,10 @@
       ],
       "analysisMode": "offline-translation",
       "documentUrl": "https://www.bcie.org/api/files/file/UCMFA03937474-Aviso.pdf",
-      "translationFingerprint": "c2b18adec6e79b21e753ab520110093c61a22ba314c84d548c3248c43935f6a3",
+      "translationFingerprint": "49ad39ec81b958a185a93177bc0816dc580fdcdd24b2a577dcfdd73f3882bfaf",
       "translationModel": "facebook/m2m100_418M (es→zh) + OpenCC s2twp",
       "translationVersion": "offline-guard-v1",
-      "translationUpdatedAt": "2026-12-19T05:26:42.156284+00:00",
+      "translationUpdatedAt": "2026-12-29T01:13:19.661136+00:00",
       "translationWarnings": [
         "分段翻譯待校訂",
         "西文未完成翻譯"
@@ -217,7 +178,7 @@
       "title": "Mendoza 省都市固體廢棄物整合管理支援服務",
       "ruleTitle": "Apoyo a la Gestión Integral de Residuos Sólidos Urbanos de la provincia de Mendoza",
       "originalTitle": "068/2026 Apoyo a la Gestión Integral de Residuos Sólidos Urbanos de la provincia de Mendoza",
-      "summary": "CABEI 公開採購「Mendoza 省都市固體廢棄物整合管理支援服務」。【待校訂：分段保護翻譯】35 V09-2026-2 機構資訊和 CABEI ( ) CABEI 它是一家多邊發展金融機構，旨在促進中美洲地區的經濟和經濟和社會均衡發展，包括各國。 創始人和非創始人區域國家，照顧並與所有合作夥伴的利益相匹配。 1.3 諮詢服務 該諮詢服務將在密切協調中與孟多薩省政府指定的執行機構以及與與城市固體廢物管理相關的相關機構和機構進行協作，並與該機構進行協作。 CABEI(CABEI)和技術團隊分配跟蹤合作。",
+      "summary": "CABEI 公開採購「Mendoza 省都市固體廢棄物整合管理支援服務」。【待校訂：分段保護翻譯】35 V09-2026-2 機構資訊和 CABEI ( ) CABEI 它是一家多邊發展金融機構，旨在促進中美洲地區的經濟和經濟和社會均衡發展，包括各國。 創始人和非創始人區域國家，照顧並與所有合作夥伴的利益相匹配。 【待校訂：分段保護翻譯】1.3 到達的 顧問服務 目前的服務 顧問服務 該組織將在密切協調中與孟多薩省政府指定的執行機構以及與有關管理機構和機構進行協調。 都市固體廢棄物 與他相結合， CABEI(CABEI)和技術團隊分配跟蹤合作。",
       "capabilities": [
         "環境影響評估",
         "ESG",
@@ -226,7 +187,7 @@
       "reason": "台灣工程顧問與設備供應鏈可切入設計、技術或專案管理，但現地執照、施工與西語團隊仍需區域夥伴。",
       "caveat": "須核對當地執業資格、強制現勘、工程保險、財務門檻及聯合投標規則。",
       "amount": "未載明",
-      "documentSummary": "【待校訂：分段保護翻譯】35 V09-2026-2 機構資訊和 CABEI ( ) CABEI 它是一家多邊發展金融機構，旨在促進中美洲地區的經濟和經濟和社會均衡發展，包括各國。 創始人和非創始人區域國家，照顧並與所有合作夥伴的利益相匹配。 1.3 諮詢服務 該諮詢服務將在密切協調中與孟多薩省政府指定的執行機構以及與與城市固體廢物管理相關的相關機構和機構進行協作，並與該機構進行協作。 CABEI(CABEI)和技術團隊分配跟蹤合作。 CABEI在1960作為中美洲的融入和發展的財務手臂出現，是Sui Generis組織，因為它在其業務中具有競爭或可能發展的領域的範圍，以及其物件和基礎原則。 與此同時，Mendoza在制定和執行與外部融資專案方面積累了重要經驗。 • 制定短期、中期和長期投資計劃，包括元件預算和主要專案；實施戰略和戰略時間表。 作為這一過程的一部分，建議您熟悉現有檔案和國際基金會制定的技術規格和最終融資提議所需的其他輸入的要求。 法律、機構和能力分析框架，包括當前和潛在運營商的識別、技術、財務和機構能力以及服務運營和關稅永續性評估。 諮詢公司將負責優先投資組合的技術、經濟",
+      "documentSummary": "【待校訂：分段保護翻譯】35 V09-2026-2 機構資訊和 CABEI ( ) CABEI 它是一家多邊發展金融機構，旨在促進中美洲地區的經濟和經濟和社會均衡發展，包括各國。 創始人和非創始人區域國家，照顧並與所有合作夥伴的利益相匹配。 【待校訂：分段保護翻譯】1.3 到達的 顧問服務 目前的服務 顧問服務 該組織將在密切協調中與孟多薩省政府指定的執行機構以及與有關管理機構和機構進行協調。 都市固體廢棄物 與他相結合， CABEI(CABEI)和技術團隊分配跟蹤合作。 CABEI在1960作為中美洲的融入和發展的財務手臂出現，是Sui Generis組織，因為它在其業務中具有競爭或可能發展的領域的範圍，以及其物件和基礎原則。 與此同時，Mendoza在制定和執行與外部融資專案方面積累了重要經驗。 • 制定短期、中期和長期投資計劃，包括元件預算和主要專案；實施戰略和戰略時間表。 作為這一過程的一部分，建議您熟悉現有檔案和國際基金會制定的技術規格和最終融資提議所需的其他輸入的要求。 法律、機構和能力分析框架，包括當前和潛在運營商的識別、技術、財務和機構能力以及服務運營和關稅永續性評估。",
       "qualifications": [
         "與此同時，Mendoza在制定和執行與外部融資專案方面積累了重要經驗。",
         "作為這一過程的一部分，建議您熟悉現有檔案和國際基金會制定的技術規格和最終融資提議所需的其他輸入的要求。",
@@ -235,10 +196,10 @@
       ],
       "analysisMode": "offline-translation",
       "documentUrl": "https://www.bcie.org/api/files/file/UCMFA03917317-Enmienda%20I.pdf",
-      "translationFingerprint": "f50a0f9d4b5c0b0cef85485a34f539927fd46ffef9986f3dff5f97d3c4646c87",
+      "translationFingerprint": "aa1bb35180b7bc0f3b0ecaa50dcebf704ace1580805e6c4fb8611cacecfcb6af",
       "translationModel": "facebook/m2m100_418M (es→zh) + OpenCC s2twp",
       "translationVersion": "offline-guard-v1",
-      "translationUpdatedAt": "2026-12-12T04:21:03.863193+00:00",
+      "translationUpdatedAt": "2026-12-29T01:13:55.193817+00:00",
       "translationWarnings": [
         "分段翻譯待校訂"
       ],
@@ -266,20 +227,20 @@
       "caveat": "高度依賴當地人力、許可、勞動法遵與現場管理，不建議台灣廠商單獨投標。",
       "noCompanyReason": "本案偏重在地人力、語言或現場履約，暫不自動列出台灣直接投標候選；建議先尋找中美洲合格主承包或專業夥伴。",
       "amount": "未載明",
-      "documentSummary": "【待校訂：分段保護翻譯】UNA VEZ APROBADO 機構資訊和 CABEI ( ) CABEI 它是一家多邊發展金融機構，旨在促進中美洲地區的經濟和經濟和社會均衡發展，包括各國。 創始人和非創始人區域國家，照顧並與所有合作夥伴的利益相匹配。 此類監督應包括至少與行政官員進行每週一次面試，旨在檢查服務條件，及時檢測服務缺陷，並立即採取各案例所應的糾正措施。 至少有10年(10)的安全服務經驗。 至少四年(4)安全工作和人員監督經驗。 至少有三年(3)安全工作經驗。 1.8.7 在契約提供其安全服務的期間，將負責損害，損失或損壞，除非偶然的情況，強度或情況證明，這些事件發生在情況下，避免這些事件不在上述範圍內。 個人。 DE LA 契約 1.2.1 CABEI 要求在本文件中稱為“契約人”的合適組成的專門公司，其技術和財務能力，以便提供安全和監督服務，以便透過 CABEI代表辦公室的員工在瓜地馬拉，謹慎和保護人的生命和完整性，傢俱和房地產的安全。 提供金融機構、國際機構或具有相當大小或類似於 CABEI 的設施的企業安全服務的經驗。",
+      "documentSummary": "【待校訂：分段保護翻譯】UNA VEZ APROBADO 機構資訊和 CABEI ( ) CABEI 它是一家多邊發展金融機構，旨在促進中美洲地區的經濟和經濟和社會均衡發展，包括各國。 創始人和非創始人區域國家，照顧並與所有合作夥伴的利益相匹配。 此類監督應包括至少與行政官員進行每週一次面試，旨在檢查服務條件，及時檢測服務缺陷，並立即採取各案例所應的糾正措施。 至少有10年(10)與安全保全服務相關的經驗。 至少四年(4)安全工作和人員監督經驗。 至少有三年(3)安全工作經驗。 1.8.7 在承包商提供 安全保全服務的期間，將負責損害、損失或損壞，除非有故意的情況、強度或情況證明，這些事件發生在情況下，避免這些事件不在上述情況下。 個人。 DE LA 契約 1.2.1 CABEI 要求僱用合適成立的專門公司，如“契約人”，技術和財務能力，以便提供 安全保全服務 和監督，以便透過 CABEI代表辦公室的員工在瓜地馬拉，謹慎和保護人的生命和完整性，傢俱和房地產的安全。 安全保全服務 提供的經驗 金融機構、國際機構或具有相當或類似 CABEI 的設施的公司。",
       "qualifications": [
-        "至少有10年(10)的安全服務經驗。",
-        "提供金融機構、國際機構或具有相當大小或類似於 CABEI 的設施的企業安全服務的經驗。",
+        "至少有10年(10)與安全保全服務相關的經驗。",
+        "安全保全服務 提供的經驗 金融機構、國際機構或具有相當或類似 CABEI 的設施的公司。",
         "至少四年(4)安全工作和人員監督經驗。",
         "至少有三年(3)安全工作經驗。",
-        "DE LA 契約 1.2.1 CABEI 要求在本文件中稱為“契約人”的合適組成的專門公司，其技術和財務能力，以便提供安全和監督服務，以便透過 CABEI代表辦公室的員工在瓜地馬拉，謹慎和保護人的生命和完整性，傢俱和房地產的安全。"
+        "DE LA 契約 1.2.1 CABEI 要求僱用合適成立的專門公司，如“契約人”，技術和財務能力，以便提供 安全保全服務 和監督，以便透過 CABEI代表辦公室的員工在瓜地馬拉，謹慎和保護人的生命和完整性，傢俱和房地產的安全。"
       ],
       "analysisMode": "offline-translation",
       "documentUrl": "https://www.bcie.org/api/files/file/UCMFA03882774-065%202026%20T%C3%A9rminos%20de%20Referencia.pdf",
-      "translationFingerprint": "d1d85b7030d44336f1e85260a21542ecd35228cc37107c71b229cc2f02d7e956",
+      "translationFingerprint": "4dbbd2b556668060c82a6299d5fd38b9b6be02a42c2f65b7765975f1e9eda72b",
       "translationModel": "facebook/m2m100_418M (es→zh) + OpenCC s2twp",
       "translationVersion": "offline-guard-v1",
-      "translationUpdatedAt": "2026-12-12T04:21:06.807080+00:00",
+      "translationUpdatedAt": "2026-12-29T01:14:27.565180+00:00",
       "translationWarnings": [
         "分段翻譯待校訂",
         "西文未完成翻譯"
@@ -332,22 +293,6 @@
         "url": "https://www.bcie.org/api/files/file/UCMFA03937472-071%202026%20T%C3%A9rminos%20de%20Referencia.pdf"
       }
     ],
-    "300000030645591": [
-      {
-        "name": "069 2026 Términos de Referencia.pdf",
-        "url": "https://www.bcie.org/api/files/file/UCMFA03937719-069%202026%20T%C3%A9rminos%20de%20Referencia.pdf"
-      }
-    ],
-    "300000030518216": [
-      {
-        "name": "Enmienda I.pdf",
-        "url": "https://www.bcie.org/api/files/file/UCMFA03917317-Enmienda%20I.pdf"
-      },
-      {
-        "name": "068 2026 Términos de Referencia.pdf",
-        "url": "https://www.bcie.org/api/files/file/UCMFA03917315-068%202026%20T%C3%A9rminos%20de%20Referencia.pdf"
-      }
-    ],
     "300000030633641": [
       {
         "name": "Anexo 4 - Formato de Oferta Técnica.docx",
@@ -360,6 +305,16 @@
       {
         "name": "Aviso.pdf",
         "url": "https://www.bcie.org/api/files/file/UCMFA03934961-Aviso.pdf"
+      }
+    ],
+    "300000030518216": [
+      {
+        "name": "Enmienda I.pdf",
+        "url": "https://www.bcie.org/api/files/file/UCMFA03917317-Enmienda%20I.pdf"
+      },
+      {
+        "name": "068 2026 Términos de Referencia.pdf",
+        "url": "https://www.bcie.org/api/files/file/UCMFA03917315-068%202026%20T%C3%A9rminos%20de%20Referencia.pdf"
       }
     ]
   },
@@ -387,7 +342,7 @@
         "url": "https://www.sinotech.com.tw/tc/Services.aspx?mid=28"
       }
     ],
-    "300000030645591": [],
+    "300000030633641": [],
     "300000030518216": [
       {
         "name": "崑鼎（ECOVE）",
@@ -407,8 +362,7 @@
         "why": "環工與水利事業單位可支援環境影響評估、水資源與污染整治規劃。",
         "url": "https://www.sinotech.com.tw/tc/Services.aspx?mid=28"
       }
-    ],
-    "300000030633641": []
+    ]
   },
   "translationCache": {
     "51d9f5a7107c46af5ce8b18c49cb28b7dcd5f8a9de745800590be17c10df89f3": "CABEI Zero Waste to Landfill 認證的診斷和準備諮詢機構在其在宏都拉斯，薩爾瓦多，瓜地馬拉，哥斯大黎加和尼加拉瓜的設施",
@@ -712,6 +666,60 @@
     "386cf7a3a4455fe61484f29b369ed832fbafd319782ba4c53c17828faf7ced9f": "至少15年(15)在城市交通或可持續移動的複雜專案協調經驗。",
     "7f9fa2ed6192d327061a7ddf30729388db92f49ce1f0e9027dbecb84a1b9952b": "至少8年(8)在設計、評估或實施電纜航空運輸系統的經驗。",
     "d667cfda4b6b315d0c309b885ba136f9fe742bfce4038936d5a5a82ebfdc0f49": "1.5 工作團隊經驗 需要 1.5.1 諮詢公司必須在研究的關鍵領域擁有經過驗證的經驗的多學科技術團隊。",
-    "d40f87bb8be6250b32b711324a7ab3f95f2cfe6ebb14ada2c5c32b88aac5f669": "每個團隊成員都必須具備相關的專業培訓、專業專業知識和類似專案的先前經驗，最好在拉丁美洲開展。"
+    "d40f87bb8be6250b32b711324a7ab3f95f2cfe6ebb14ada2c5c32b88aac5f669": "每個團隊成員都必須具備相關的專業培訓、專業專業知識和類似專案的先前經驗，最好在拉丁美洲開展。",
+    "9b2b6e948767f20f7eea7fe9fc6956cc782b86ef7687a435c9b2ca0f65cd8d04": "流程地圖 制度設計和建模服務",
+    "254995959846870d9f593b708aba3c656696af3ea0478febe0d7cd94eb5fffcf": "確定過程元件的識別和特徵標準，包括名稱和編碼標準，以及每個過程必須保持的最低屬性，如目標、範圍、輸入、輸出、負責人、客戶和供應商。",
+    "0670beeaabbf14fc953ea272d4fbd67210ae713a49231da8a2b90f41f679ec97": "提高每個過程的資訊，主要是透過每個過程的當前規範檔案(政策，手冊，程式，指南和格式)，採訪，如果需要，以及他認為相關的其他收集技術，確定其目標，範圍， 活動， 5 V09-2026-2 公共:",
+    "bec53ff232411a1b1b2bf399a944b962dfdfa24ab91046b619979166c499973e": "1.2 目的為 採購 1.2.1 採購公司的服務，以審查和評估現有 流程地圖 的 CABEI，設計 流程地圖 機構，並進行模擬在該地圖中確定的過程。",
+    "f2b6870613baef46601b85c988fde86f0ff07eeaba1ad368e1f3efe2e0156122": "承包商應當在其技術報價中詳細說明戰略、估計的努力和分配的團隊，以滿足服務期限內範圍內的所有過程。",
+    "47dcd145328a64b20e4189defd9cb58d9227eb550a890899e3b5be5120a800c7": "在合夥公司的情況下，每個參與企業必須至少有五年(5)的市場存在，並具有所需的具體經驗。",
+    "457f013c8823e1085c545cbbf1796511531df59d204f7b1b5bf6d6bed7fb7e5b": "1.4 契約人 1.4.1. 所需的總體和具體經驗",
+    "191d1858070b64e69c2b2aa20a92a97550746c590fe6edd9b9044b50fbde4fea": "承包商必須至少有以下具體經驗:",
+    "0a63d6aa3ce23e41e80cc090bcfee04bd8612d4990b6c90590dc91e055009e51": "銀行或金融服務、多邊銀行或國際機構專案經驗 1.5 需要的工作團隊經驗 1.5.1 承包商必須提供具有以下經驗的多學科工作團隊:",
+    "93229ecc6ccc8494d32efe9e4603f4e041169235fe49b95da8c930d4a9d7f3fc": "BPMN 2.0 或其它等級的處理和模擬經驗，使用專門的模擬工具和 8 V09-2026-2 公共:",
+    "db5fe23b2880f27cd7ba422ada7a4265da77298ac39662a38d9047bd48731f73": "供應 客製化行事曆與筆記本 為 CABEI。",
+    "5727dd1e41b7ad5cdae047c6d192d095ad8bb4b141f5925fcaef3637eeec8226": "CABEI 透過此收購，追求以下目標:",
+    "88cc6b01bbdc96a4595ff93c912a972884521b2d45b7df8049b402a52d51240c": "這些專案應該包括關於採購的數量，服務的範圍，數量，個性化水平，以及符合協議的交付時間的詳細資訊。",
+    "b81219bdb5369ffd61178f220ba786a99829b3e392b2e16e54919c2d7c5e1ed7": "供應商必須在生產和 供應 個性化產品方面展示總體經驗，擁有超過 5 年個性化產品製造和交付經驗，最好在企業紙質或相關部門領域。",
+    "2b5625a5df058bb2efc3f164bb8f61ce4dbdfde8e7ad3d95f30d37cd15ade034": "預付保證必須在預付之前有效，並在購買訂單的持續時間相同時保持有效 假如預付被存款時，其有效期不得低於預付的全部存款，以滿足 CABEI。",
+    "e949eeb52037a2d8adf94a634233dff7df863e7f7deef767c854b38693ca19cf": "UNA VEZ APROBADO 個性化筆記本 標籤 CRITERIOS 技術 描述 評分 RANGOS DE 評分 公司或專業人士將獲得更高的評分 5 7 年或以上 10 年經驗，優先在企業紙質或相關部門領域。",
+    "48bb2ca0bf931262d38979ecb08ea538e7104938a4541ae05f2917cb92cb224e": "5 到 7 年 8 1 一般經驗在採購過程，公共和 10% 私人，為 供應 促銷商品或 2 到 5 年 4 機構，突出適應客戶的特定需求的能力。",
+    "90f31cc491c25e4b7b449ae8922e5597b64a59c110584e92b1c19feef7530c31": "【待校訂：分段保護翻譯】少於 2 年代 0 3 參考 10 向您提供服務的客戶參考 2 類似的具體經驗 10 百分比 2 參考 5 1 參考 0 • 尺寸:",
+    "03cbf9a8a7ec7ee266be2473b59b77294a4c0e55ab2d276f862a269c971bf21a": "UNA VEZ APROBADO 個性化螺旋日程 標籤 CRITERIOS 技術描述 評分 RANGOS DE 評分 將向公司或專業人士提供更高的評分，擁有超過 5 7 年或以上 10 多年的經驗，優先從事企業紙質或相關部門。",
+    "17ceab5380ee583faaa2ecd9b3d4889f35431df1409393dd544125731a49854c": "專案專員 for CABEI 專案在 貝里斯",
+    "d5d261a928b7d5e70e827c526d726cecd86210d498a9c978262ef8e2e674cbee": "12 PUBLIC ONCE APPROVED Institutional Information The Central American Bank for Economic Integration (CABEI) is a multilateral financial development institution whose purpose is to promote economic integration and the balanced economic and social development of the Central American region, which includes the founding 各國和非成立區域國家，參與並與所有成員的利益相匹配。",
+    "2cc548c31936aebe655685a260e82f44e8e92170495cf8ca20a775206af2b35f": "CABEI 出現在 1960 作為中美一體化和發展的財務手臂，是 Sui Generis 組織，無論是在其業務中有能力或可能發展的領域的廣度，以及其目的和基礎原則。",
+    "b15ab6b8c4b39e71319f0a44b5bf1149cf7e1b68deca5ae147830ace909e7dd7": "【待校訂：分段保護翻譯】1.7 首頁 〉外文書 〉文學 〉西洋文學 〉The Monthly Progress Report - First Year Twelve ( 12 ( ) 月薪支付 US 美元 3,200.00 在滿意的提交和接受。",
+    "83b6937920d3a61777ca121e16ec530a760c0760794ea8a4b4ef82aa911b7e0d": "Monthly Progress Reports - Second Year, subject to Up to twelve (12) additional monthly payments of renewal US$3,200.00 upon satisfactory submission and acceptance。",
+    "6c441b874d87a8f423d4a45df6128afd419cd6710c157cc9082c12b01c93bb82": "【待校訂：分段保護翻譯】估計的總額是 US 美元 76,800.00 至四十四( 24 月。",
+    "69f6d17ee39b55a1dfdbfb745753888e84746f87dd92c8a9b77fa915aa5686f1": "【待校訂：分段保護翻譯】初期12個月契約 US 美元 38,400.00 and may be renewed for up to twelve additional months, subject to satisfactory evaluation, availability of resources, and CABEI 需要。",
+    "bb1f8d33d7e9dfad87132baf7998a71f078c5237b7c1c9a84d8861e9413e6904": "【待校訂：分段保護翻譯】3.3.2 法定實體，其中任何在前一款所指的個人，考慮到個人或共同，擁有超過二十五%的( 25 股票或持有任何管理或代表性職位，為超過10萬美元的購買( US 美元 10,000 貨幣聯盟 美國國家，或其同等在任何其他貨幣。",
+    "144724c3c095ca0510f73ca2ae598fb7934fa11472c0c81d21dfd32e6009615a": "預可行性的技術，經濟，環境，法律和社會研究，在瓜地馬拉市，Aurora機場和瓜地馬拉古城之間實施一個大規模的都市纜車系統",
+    "8a8e5292ca0f687eea11e7c9e8f0d49ee6d235378c2bcf58e7bb083e2460718d": "UNA VEZ APROBADO 1.2 顧問服務 1.2.1 CABEI 需要採購諮詢公司的服務，以制定 預可行性 技術、經濟、環境、法律和社會研究，確定電話系統的可行性，併為其結構提供基礎。 實施。",
+    "547d807462cd73f46d87b065c841dfed177b0d904a40f60ec8f22dc8b5252fe1": "【待校訂：分段保護翻譯】提議 DE LA 契約 和 CABEI 需要採購諮詢公司的服務，以便進行研究。 預可行性 技術，經濟，環境，法律和社會，以實現一個系統的 都市纜車 城市之間的大規模 瓜地馬拉 , 阿羅拉機場和 古城 瓜地馬拉。",
+    "91ef0e3298ffcd554566e6a43aac94be40fe2dd3b86796aa1ac8d277ec9969fd": "如果發現資訊漏洞，顧問必須進行初級資訊提取 • 基本需求估計(當前年份)和短期、中期和長期預測(5, 10, 20年份)。",
+    "e1b55082f55de34cd859706d8b6c9e5abdc30347122e3e4b32785e53e76752bc": "• 至少10年(10)與多學科團隊積累的經驗，在城市交通專案，移動基礎設施或整合公共交通系統的制定，評估或設計。",
+    "290507fdc8a98ada877a52cae84073e2d9df0ffec77aaa533f290404ad38ea34": "至少15年(15)在城市交通或可持續移動的複雜專案協調經驗。",
+    "1a39cf4529034d489f337056bd5f63c4aab92273ecfd1aca4576557383a0eaf3": "至少8年(8)在設計、評估或實施電纜航空運輸系統的經驗。",
+    "d74e5c71a66e3f28a07ce1160d024a8959cb9e0dda6d90b0e04ea1686be3001e": "1.5 工作團隊經驗 需要 1.5.1 諮詢公司必須在研究的關鍵領域擁有經過驗證的經驗的多學科技術團隊。",
+    "ff7cd5f5982fffb8d69811823b999117bfa1cb8aca1f6aa383279d0ec2c7e8c9": "每個團隊成員都必須具備相關的專業培訓、專業專業知識和類似專案的先前經驗，最好在拉丁美洲開展。",
+    "fb8893107532090eeab573333e5b544d3a78676e2bf9b0ed1dc0f3acf5076910": "整合管理支援Mendoza省都市固體廢棄物",
+    "068f9c3f9190e52634c311121b8fd4ba0542d8b580cbc700daea3ef72f12f53d": "【待校訂：分段保護翻譯】35 V09-2026-2 機構資訊和 CABEI ( ) CABEI 它是一家多邊發展金融機構，旨在促進中美洲地區的經濟和經濟和社會均衡發展，包括各國。 創始人和非創始人區域國家，照顧並與所有合作夥伴的利益相匹配。",
+    "6a0664b7cb8013a33a22e96840f177e5169114c249d71258e5f6054f5e1e1241": "【待校訂：分段保護翻譯】1.3 到達的 顧問服務 目前的服務 顧問服務 該組織將在密切協調中與孟多薩省政府指定的執行機構以及與有關管理機構和機構進行協調。 都市固體廢棄物 與他相結合， CABEI(CABEI)和技術團隊分配跟蹤合作。",
+    "cef223287b787930075cf247a1c122cd40ad8784da71e5de077d18298e88565e": "CABEI在1960作為中美洲的融入和發展的財務手臂出現，是Sui Generis組織，因為它在其業務中具有競爭或可能發展的領域的範圍，以及其物件和基礎原則。",
+    "409c7c509f12b5baa224561cfbd2368999cc0db50a79fec81135cdbe938ffbe0": "與此同時，Mendoza在制定和執行與外部融資專案方面積累了重要經驗。",
+    "af701a2bf04511511c0b3cb42d793d028d6ef706a0ba24ff5f76105e833d11ec": "• 制定短期、中期和長期投資計劃，包括元件預算和主要專案；實施戰略和戰略時間表。",
+    "109add5316f4a45e2905bacc0d7e99e2d758c48dee7d3c506324829f50336c47": "作為這一過程的一部分，建議您熟悉現有檔案和國際基金會制定的技術規格和最終融資提議所需的其他輸入的要求。",
+    "acd3067729d2a093f0c30fca9ba434d4f5fa7069d41f21868fddcfeff4b54a51": "法律、機構和能力分析框架，包括當前和潛在運營商的識別、技術、財務和機構能力以及服務運營和關稅永續性評估。",
+    "10cb310012f701b73a859bc26331ee37b7fa8349b7e3686624e6ca175b59706a": "諮詢公司將負責優先投資組合的技術、經濟、財務、環境、社會、機構和法律結構，確保其與省級優先事項一致，並將其與潛在的國內和國際融資來源的要求相匹配。",
+    "21657ab57964954ac11106a4a4d2ff0a39773c057201ee6cc03911edfd4312f2": "安全保全服務 國家管理處 CABEI 共和國 瓜地馬拉",
+    "d120f35e51af64fd8cefd4c3b5f5bf7473d005c5ceb5fb4d60e46520638ed336": "【待校訂：分段保護翻譯】UNA VEZ APROBADO 機構資訊和 CABEI ( ) CABEI 它是一家多邊發展金融機構，旨在促進中美洲地區的經濟和經濟和社會均衡發展，包括各國。 創始人和非創始人區域國家，照顧並與所有合作夥伴的利益相匹配。",
+    "a72071296dbea1cc48640d7b54eeed9daa79e1f6ad96d46dd0047c9204875ba0": "此類監督應包括至少與行政官員進行每週一次面試，旨在檢查服務條件，及時檢測服務缺陷，並立即採取各案例所應的糾正措施。",
+    "9f51075cd2d5dc880bcac2df42d168987aa61e6c2eaae38dcf67cee0d8fafaa8": "至少有10年(10)與安全保全服務相關的經驗。",
+    "b53f53a6e7b14e9f92fb11ecf7a84deefb125bea50a914c3c7311ce2c46342d3": "至少四年(4)安全工作和人員監督經驗。",
+    "f0b07a2c788e764ae670d59307818138e2d1fef6626d2248f04b2a396a0323de": "至少有三年(3)安全工作經驗。",
+    "f6a0ddbbd312ed70aa4487f82a002029b8943d6cd56b64ef74bdc0c760ee2156": "1.8.7 在承包商提供 安全保全服務的期間，將負責損害、損失或損壞，除非有故意的情況、強度或情況證明，這些事件發生在情況下，避免這些事件不在上述情況下。 個人。",
+    "c1d3b8c16012c7beaa12ba0250187b322de064658e63785a674b3a05aea61c85": "DE LA 契約 1.2.1 CABEI 要求僱用合適成立的專門公司，如“契約人”，技術和財務能力，以便提供 安全保全服務 和監督，以便透過 CABEI代表辦公室的員工在瓜地馬拉，謹慎和保護人的生命和完整性，傢俱和房地產的安全。",
+    "5de7a7214f9c5f1db97670797c95957865cbb1b6523759f1401b62e637cb382b": "安全保全服務 提供的經驗 金融機構、國際機構或具有相當或類似 CABEI 的設施的公司。"
   }
 }
