@@ -66,7 +66,7 @@ assert.equal(model.sections.length,5);
 assert.equal(model.sections[0].heading,"一、專案背景與商機說明");
 assert.equal(model.sections[4].heading,"五、官方文件");
 assert.equal(model.sections[4].links[0].url,data.opportunities[0].sourceUrl);
-assert.match(exporter.announcementFilename(2,new Date("2026-12-29T01:00:00Z")),/^CABEI_商機公告_20261229_2筆\.docx$/);
+assert.match(exporter.announcementFilename(2,new Date("2026-12-29T01:00:00Z"),"專案採購"),/^CABEI_專案採購商機公告_20261229_2筆\.docx$/);
 
 const docx=exporter.buildAnnouncementDocx(data.opportunities.slice(0,2),{
  attachmentsById:data.officialAttachments,

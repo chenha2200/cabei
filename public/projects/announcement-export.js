@@ -6,7 +6,7 @@
 
   function cleanText(value) {
     return String(value ?? "")
-      .replace(/【待校訂：分段翻譯】/g, "")
+      .replace(/【待校訂：[^】]+】/g, "")
       .replace(/\s+/g, " ")
       .trim();
   }
@@ -23,13 +23,19 @@
     return `${match[1]} 年 ${Number(match[2])} 月 ${Number(match[3])} 日`;
   }
 
-  function titleFor(item) {
+  function excerpt(value, maxLength) {
+    const text = cleanText(value);
+    return text.length > maxLength ? `${text.slice(0, maxLength).trim()}…` : text;
+  }
+
+  function titleFor(item, procurementLabel = "專案採購") {
     const title = cleanText(item.title) || "未載明案件名稱";
     const country = cleanText(item.country);
-    const displayTitle = country && !title.includes(country)
-      ? `${country}${/^[A-Za-z0-9]/.test(title) ? " " : ""}${title}`
+    const usableCountry = country && !/未載明|區域/.test(country) ? country : "";
+    const displayTitle = usableCountry && !title.includes(usableCountry)
+      ? `${usableCountry}${/^[A-Za-z0-9]/.test(title) ? " " : ""}${title}`
       : title;
-    return `【商機公告】專案採購：${displayTitle}（招標案號：${cleanText(item.process) || "未載明"}）`;
+    return `【商機公告】${procurementLabel}：${displayTitle}（招標案號：${cleanText(item.process) || "未載明"}）`;
   }
 
   function amountText(item) {
@@ -46,10 +52,11 @@
     return summary.replace(/^CABEI\s*公開採購「[^」]+」。?\s*/i, "");
   }
 
-  function backgroundText(item) {
+  function backgroundText(item, defaultExecutor) {
     let summary = stripSummaryPrefix(item, item.summary);
     if (!summary) summary = cleanText(item.documentSummary).replace(/^尚未擷取附件文字；以下僅為官方公告範疇摘要：/, "");
-    const executor = cleanText(item.executor) || "招標機構";
+    summary = excerpt(summary, 240);
+    const executor = cleanText(item.executor) || cleanText(defaultExecutor) || "招標機構";
     const lead = `本案由${executor}辦理${cleanText(item.category) || "採購"}，採購標的為「${cleanText(item.title)}」。`;
     const parts = [];
     if (summary.length >= 40 && /^(本案|CABEI|INCOFER|CONAVI|ENACAL|MSPAS)/i.test(summary)) {
@@ -85,7 +92,7 @@
       !summary.includes(documentSummary) &&
       !documentSummary.includes(summary)
     ) {
-      bullets.push(`官方文件／公告摘要：${ensureSentence(documentSummary)}`);
+      bullets.push(`官方文件／公告摘要：${ensureSentence(excerpt(documentSummary, 220))}`);
     }
     const capabilities = Array.isArray(item.capabilities) ? item.capabilities.map(cleanText).filter(Boolean) : [];
     if (capabilities.length) bullets.push(`涉及能力：${capabilities.join("、")}。`);
@@ -103,9 +110,18 @@
     const qualifications = (Array.isArray(item.qualifications) ? item.qualifications : [])
       .map(cleanText)
       .filter(Boolean);
-    const base = qualifications.length
-      ? qualifications.map(ensureSentence).join("")
-      : "公開清單未擷取到明確的廠商資格條文，請直接核對官方招標文件。";
+    let base = "公開清單未擷取到明確的廠商資格條文，請直接核對官方招標文件。";
+    if (qualifications.length) {
+      const selected = [];
+      let length = 0;
+      for (const qualification of qualifications) {
+        if (selected.length && length + qualification.length > 340) break;
+        selected.push(qualification);
+        length += qualification.length;
+      }
+      base = selected.map(ensureSentence).join("");
+      if (selected.length < qualifications.length) base += "其餘資格要求請核對官方文件。";
+    }
     return `${base}投標前應確認投標資格、文件語言、保證、稅務、當地登記及利益衝突等要求。`;
   }
 
@@ -144,7 +160,7 @@
       seenUrls.add(cleanUrl);
       links.push({ label: cleanText(label) || "官方連結", url: cleanUrl });
     };
-    addLink("CABEI 官方公告", item.sourceUrl);
+    addLink("CABEI 官方公告", context.sourceUrlForItem?.(item) || item.sourceUrl);
     attachments.forEach(file => addLink(file?.name || "官方附件", file?.url));
 
     const rawAccessText = String(item.documentAccessZh || "");
@@ -163,20 +179,20 @@
     return {
       id: item.id,
       process: cleanText(item.process),
-      title: titleFor(item),
+      title: titleFor(item, context.procurementLabel),
       facts: [
         ["發布日期", chineseDate(item.published)],
-        ["招標機構", cleanText(item.executor) || "未載明"],
+        ["招標機構", cleanText(item.executor) || cleanText(context.defaultExecutor) || "未載明"],
         ["招標案號", cleanText(item.process) || "未載明"],
         ["採購類型", cleanText(item.category) || "未載明"],
         ["預算金額", amountText(item)],
-        ["投標截止", `${chineseDate(item.deadlineDate)}（確切時間及時區以正式招標文件為準）`],
+        ["投標截止", context.deadlineText?.(item) || `${chineseDate(item.deadlineDate)}（確切時間及時區以正式招標文件為準）`],
         ["招標方式", cleanText(item.method) || "未載明"],
         ["投標語言", cleanText(item.language) || "公開清單未載明；以正式招標文件為準"],
-        ["履約地點／期間", `${cleanText(item.country) || "未載明"}；期間以正式招標文件為準`]
+        ["履約地點／期間", `${/未載明|區域/.test(cleanText(item.country)) ? "未載明" : cleanText(item.country) || "未載明"}；期間以正式招標文件為準`]
       ],
       sections: [
-        { heading: "一、專案背景與商機說明", paragraphs: [backgroundText(item)] },
+        { heading: "一、專案背景與商機說明", paragraphs: [backgroundText(item, context.defaultExecutor)] },
         { heading: scopeHeading(item), bullets: scopeBullets(item) },
         { heading: "三、投標廠商資格與商務重點", paragraphs: [qualificationText(item)] },
         { heading: "四、台灣廠商切入機會", paragraphs: [taiwanOpportunityText(item, companies)] },
@@ -402,7 +418,7 @@
     ], generatedAt);
   }
 
-  function announcementFilename(count, date = new Date()) {
+  function announcementFilename(count, date = new Date(), procurementLabel = "") {
     const parts = new Intl.DateTimeFormat("en-CA", {
       timeZone: "Asia/Taipei",
       year: "numeric",
@@ -410,7 +426,7 @@
       day: "2-digit"
     }).formatToParts(date);
     const values = Object.fromEntries(parts.map(part => [part.type, part.value]));
-    return `CABEI_商機公告_${values.year}${values.month}${values.day}_${count}筆.docx`;
+    return `CABEI_${procurementLabel}商機公告_${values.year}${values.month}${values.day}_${count}筆.docx`;
   }
 
   global.CabeiAnnouncementExport = {

@@ -262,6 +262,7 @@ function exportSelectedAnnouncements() {
   status.textContent = "正在產生 Word…";
   try {
     const bytes = buildAnnouncementDocx(selectedItems, {
+      procurementLabel: "專案採購",
       attachmentsById: officialAttachments,
       companySuggestionsById: taiwanCompanySuggestions,
       generatedAt: new Date()
@@ -269,7 +270,7 @@ function exportSelectedAnnouncements() {
     const url = URL.createObjectURL(new Blob([bytes], { type: DOCX_MIME }));
     const link = document.createElement("a");
     link.href = url;
-    link.download = announcementFilename(selectedItems.length);
+    link.download = announcementFilename(selectedItems.length, new Date(), "專案採購");
     document.body.append(link);
     link.click();
     link.remove();

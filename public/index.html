@@ -5,20 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="依產業、國家、截止日期與台灣供應能力篩選 CABEI 公開採購商機。">
   <title>CABEI 機構採購｜台灣商機雷達</title>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=20261229-announcement-export">
 </head>
 <body>
   <header class="hero">
     <div class="shell">
       <nav class="topbar" aria-label="主要導覽">
         <div class="brand"><span class="brand-mark" id="brand-count">—</span><span>CABEI 台灣商機雷達｜機構採購版</span></div>
-        <a class="source-link" href="https://www.bcie.org/adquisiciones-institucionales/en-curso" target="_blank" rel="noopener">開啟 CABEI 機構採購頁 ↗</a>
+        <a class="source-link" href="/projects/">專案採購版 ↗</a><a class="source-link" href="https://www.bcie.org/adquisiciones-institucionales/en-curso" target="_blank" rel="noopener">開啟 CABEI 機構採購頁 ↗</a>
       </nav>
       <div class="hero-grid">
         <div>
           <p class="eyebrow" style="color:#9fe4cf">Institutional procurement · Green edition</p>
           <h1>把進行中採購，<br>縮成值得追的幾筆。</h1>
-          <p class="hero-copy">用台灣擅長的資通訊、資安、智慧城市、安防與專業顧問能力，快速交叉篩選 CABEI 機構採購；先看適配理由，再回官方文件做投標判斷。</p>
+          <p class="hero-copy">用台灣擅長的資通訊、資安、智慧城市、安防與專業顧問能力，快速交叉篩選 CABEI 機構採購；先看適配理由，再回官方文件做投標判斷，也可複選多筆輸出 Word 公告。</p>
           <span class="snapshot" id="snapshot">正在載入最新資料…</span>
         </div>
         <div class="hero-stats" aria-label="資料摘要">
@@ -81,6 +81,19 @@
           </select>
         </div>
         <div class="active-filters" id="active-filters"></div>
+        <div class="announcement-toolbar" aria-label="商機公告輸出">
+          <div class="announcement-toolbar-copy">
+            <strong>公告輸出</strong>
+            <span id="announcement-count">已選 0 筆</span>
+            <small id="announcement-hint">在每筆商機的星號旁勾選，可一次輸出多筆公告。</small>
+            <small class="announcement-status" id="announcement-status" role="status" aria-live="polite"></small>
+          </div>
+          <div class="announcement-toolbar-actions">
+            <button class="announcement-secondary" id="select-visible-announcements" type="button">全選目前顯示</button>
+            <button class="announcement-secondary" id="clear-announcement-selection" type="button" disabled>清除選取</button>
+            <button class="announcement-export" id="export-announcements" type="button" disabled>輸出 Word 公告</button>
+          </div>
+        </div>
         <div class="cards" id="cards"></div>
         <div class="empty" id="empty"><strong>目前沒有符合條件的商機</strong>降低最低適配分數，或移除一個供應能力條件試試。</div>
       </section>
@@ -100,11 +113,12 @@
           <div class="method-point"><strong>跨境可行性</strong><span>設備、軟體與系統整合通常高於在地人力或純土建。</span></div>
           <div class="method-point"><strong>需再核對</strong><span>資格、預算、語言、稅務與文件版本仍以官方公告為準。</span></div>
         </div>
-        <div class="disclaimer">非 CABEI 官方網站。本網站每日從 CABEI「進行中機構採購」公開資料介面同步官方欄位與附件；台灣供應鏈研判為規則式初步分類。公告若有更正、延長或撤回，請以原始文件為準。追蹤星號只儲存在你的瀏覽器。</div>
+        <div class="disclaimer">非 CABEI 官方網站。本網站每日從 CABEI「進行中機構採購」公開資料介面同步官方欄位與附件；台灣供應鏈研判為規則式初步分類。公告若有更正、延長或撤回，請以原始文件為準。追蹤星號與公告選取只儲存在你的瀏覽器；輸出的 Word 公告為草稿，寄送前請核對官方文件。</div>
       </div>
     </div>
   </footer>
 
-  <script src="app.js"></script>
+  <script src="projects/announcement-export.js?v=20261229-announcement-export"></script>
+  <script src="app.js?v=20261229-announcement-export"></script>
 </body>
 </html>

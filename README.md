@@ -23,6 +23,8 @@ Cloudflare Pages Git 整合自動部署
 - 新案件以關鍵字規則產生產業、能力、適配分數及基本中文說明；完整資格及 TOR 摘要仍應人工覆核。
 - 只有資料異動時才提交，因此 Cloudflare Pages 不會做無意義的重複部署。
 
+每筆商機在追蹤星號旁有「選公告」按鈕，可跨篩選複選多筆並一次輸出真正的 `.docx`。選取只存在瀏覽器 `localStorage`，與專案採購版共用 `public/projects/announcement-export.js`；Word 依 Gary 提供的 `CABEI_5_Announcements.docx` 版式產生（Letter、Arial／微軟正黑體、九欄事實表、五段公告、每筆換頁），標題標示「機構採購」，招標機構為 CABEI，截止時間同時列台灣時間與 UTC，缺漏明示未載明，不使用外部 AI 或 API 金鑰。輸出仍為草稿，寄送前須核對官方文件。
+
 ## GitHub Actions
 
 工作流程位於 `.github/workflows/update-cabei.yml`，每天台灣時間 08:00 執行，也可在 GitHub 的 **Actions → Update CABEI opportunities → Run workflow** 手動執行。
@@ -46,6 +48,7 @@ Cloudflare Pages Git 整合自動部署
 
 ```bash
 npm run check
+npm test
 npm run update
 npx serve public
 ```
