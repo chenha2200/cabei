@@ -1,5 +1,5 @@
 import unittest
-from translation_guard import protect, restore, issues, cache_key, apply_revision
+from translation_guard import protect, restore, issues, cache_key, apply_revision, normalize_shouting
 
 class GuardTests(unittest.TestCase):
     def test_glossary(self):
@@ -51,6 +51,39 @@ class GuardTests(unittest.TestCase):
         self.assertIn("統包工程契約", result)
         self.assertIn("電腦設備供應", result)
         self.assertIn("貝里斯", result)
+
+    def test_all_caps_title_is_not_masked_as_acronyms(self):
+        source = ("CONTRATACIÓN DE FIRMA AUDITORA EXTERNA PARA REALIZAR LA "
+                  "AUDITORÍA FINANCIERA Y OPERATIVA DEL PROGRAMA MI NUEVA "
+                  "ESCUELA FINANCIADO MEDIANTE PRÉSTAMO BCIE 2256 PARA LOS "
+                  "AÑOS 2026 Y 2027 – SEGUNDO PROCESO")
+        normalized = normalize_shouting(source)
+        self.assertIn("Contratación de", normalized)
+        self.assertIn("BCIE 2256", normalized)
+        masked, mapping = protect(source)
+        # Only glossary terms, BCIE and numbers may be masked; ordinary
+        # Spanish words must reach the model as prose.
+        self.assertIn("financiado mediante", masked)
+        self.assertIn("para los años", masked)
+        self.assertNotIn("FIRMA", masked)
+        restored = restore(masked, mapping)
+        self.assertIn("聘任", restored)
+        self.assertIn("外部審計公司", restored)
+        self.assertIn("財務與營運審計", restored)
+        self.assertIn("「Mi Nueva Escuela」計畫", restored)
+        self.assertIn("第二次採購程序", restored)
+
+    def test_mixed_case_acronyms_stay_protected(self):
+        source = "Contratación de especialistas para la Unidad Gestora del Proyecto (UGP)"
+        self.assertEqual(normalize_shouting(source), source)
+        masked, mapping = protect(source)
+        self.assertIn("UGP", mapping.values())
+
+    def test_garbled_mixed_language_is_flagged(self):
+        garbled = ("【待校訂：分段翻譯】訂立合同 DE FIRMA AUDITORA EXTERNA "
+                   "PARA REALIZAR LA 審計 FINANCIERA 與 OPERATIVA DEL PROGRAMA")
+        self.assertIn("西文未完成翻譯", issues(garbled))
+        self.assertFalse(issues("聘任外部審計公司辦理財務與營運審計"))
 
     def test_quality_and_cache(self):
         self.assertTrue(issues("fungicides"))

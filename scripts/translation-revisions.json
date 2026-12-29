@@ -87,10 +87,16 @@
       "title": "CABEI 貝里斯專案專員"
     }
   ],
-  "069/2026": {
-    "originalTitle": "069/2026 Consultoría para diseñar y conducir el proceso de formulación de una visión al año 2040 para los países del SICA",
-    "title": "SICA 成員國 2040 年願景規劃顧問服務"
-  },
+  "069/2026": [
+    {
+      "originalTitle": "069/2026 Consultoría para diseñar y conducir el proceso de formulación de una visión al año 2040 para los países del SICA",
+      "title": "SICA 成員國 2040 年願景規劃顧問服務"
+    },
+    {
+      "originalTitle": "069/2026 “Suministro de Agendas y Libretas Personalizadas para el BCIE”.",
+      "title": "CABEI 客製化行事曆與筆記本供應"
+    }
+  ],
   "ARG-2025-2301- B": {
     "originalTitle": "Supervisión de las Obras: Servicio Penitenciario Pcia. De Resistencia - Nuevo Predio Instituto de Formación Superior Resistencia",
     "title": "Resistencia 監獄管理局高等培訓學院新校區工程監造服務"
@@ -186,5 +192,55 @@
   "CABEI-WKS-004-2147/2026": {
     "originalTitle": "Construction and Equipment of Fairweather Camp Medic Centre",
     "title": "Fairweather 營區醫療中心興建與設備配置工程（貝里斯）"
+  },
+  "SLV-2026-2256-37138-CF": {
+    "originalTitle": "CONTRATACIÓN DE FIRMA AUDITORA EXTERNA PARA REALIZAR LA AUDITORÍA FINANCIERA Y OPERATIVA DEL PROGRAMA MI NUEVA ESCUELA FINANCIADO MEDIANTE PRÉSTAMO BCIE 2256 PARA LOS AÑOS 2026 Y 2027 – SEGUNDO PROCESO",
+    "title": "聘任外部審計公司，辦理 CABEI 貸款第 2256 號「Mi Nueva Escuela」計畫 2026–2027 年度財務與營運審計（第二次採購程序）",
+    "originalSummary": "CONTRATAR A UNA FIRMA AUDITORA EXTERNA PARA REALIZAR LA AUDITORÍA FINANCIERA Y OPERATIVA DEL PROGRAMA MI NUEVA ESCUELA FINANCIADO MEDIANTE PRÉSTAMO BCIE 2256 PARA LOS AÑOS 2026 Y 2027",
+    "summary": "CABEI 公開採購「聘任外部審計公司，辦理 CABEI 貸款第 2256 號「Mi Nueva Escuela」計畫 2026–2027 年度財務與營運審計（第二次採購程序）」。本案聘任外部審計公司，辦理「Mi Nueva Escuela」計畫 2026–2027 年度財務與營運審計；該計畫由 CABEI 貸款第 2256 號融資。",
+    "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：聘任外部審計公司，辦理「Mi Nueva Escuela」計畫 2026–2027 年度財務與營運審計；該計畫由 CABEI 貸款第 2256 號融資。"
+  },
+  "SLV-2026-2256-41347-CI": {
+    "originalTitle": "Contratación de 2 especialistas sociales para la Unidad Gestora del Proyecto (UGP) | Cantidad de consultores: 2 | Honorarios mensual: $2,500.00 | Plazo contractual: 9 meses",
+    "title": "專案管理單位（UGP）社會專家 2 名聘任（月費 US$2,500，聘期 9 個月）",
+    "originalSummary": "CONTRATACIÓN DE 2 ESPECIALISTAS SOCIALES PARA LA UNIDAD GESTORA DEL PROYECTO (UGP)",
+    "summary": "CABEI 公開採購「專案管理單位（UGP）社會專家 2 名聘任（月費 US$2,500，聘期 9 個月）」。本案聘任 2 名社會專家，支援專案管理單位（UGP）。",
+    "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：聘任 2 名社會專家，支援專案管理單位（UGP）。"
+  },
+  "HND-2026-2336-39681-CI": {
+    "originalTitle": "Técnico en gestión y monitero de la cuenca",
+    "title": "流域管理與監測技術員"
+  },
+  "NIC-2025-2338-16055-CF": {
+    "originalTitle": "Contratación de Servicios de Auditoria Externa Multianual para los Estados Financieros y de cumplimiento del Programa.",
+    "title": "計畫財務報表與合規多年度外部審計服務聘任"
+  },
+  "NIC-2025-2278-18945-O": {
+    "originalTitle": "Construcción de infraestructura de apoyo al manejo seguro de residuos en 22 unidades de salud a nivel nacional\"",
+    "title": "全國 22 處衛生單位安全廢棄物管理支援基礎設施興建"
+  },
+  "GTM-2026-2181DEFENSAPP-34035-O": {
+    "originalTitle": "IDPP-01 Mejora de Sede Central, Mejoramiento de las instalaciones actuales del edificio IDPP Central (Sistema de Agua)",
+    "title": "IDPP 總部改善：中央大樓現有設施升級（供水系統）"
+  },
+  "HND-2026-2333-29409-O": {
+    "originalTitle": "Ampliación y Mejoramiento de la Carretera El Progreso-Tela",
+    "title": "El Progreso–Tela 公路拓寬與改善工程"
+  },
+  "NIC-2025-2263-19928-B": {
+    "originalTitle": "Adquisición de Insumos Agrícolas para la producción de semilla",
+    "title": "種子生產用農業資材採購"
+  },
+  "ARG-2025-2301-16332-O": {
+    "originalTitle": "Ampliación del Complejo Penitenciario I en la Ciudad de Resistencia - Plazo de obra 12 meses - Modalidad llave en mano",
+    "title": "Resistencia 市第一矯正中心擴建工程（工期 12 個月，統包模式）"
+  },
+  "070/2026": {
+    "originalTitle": "070/2026 Servicio de Diseño y Modelamiento del Mapa de Procesos Institucional",
+    "title": "機構流程地圖設計與建模服務"
+  },
+  "071/2026": {
+    "originalTitle": "071/2026 Estudio de Prefactibilidad técnica, económica, ambiental, legal y social para la implementación de un sistema de teleférico urbano masivo entre la Ciudad de Guatemala, Aeropuerto de la Aurora y la ciudad de Antigua Guatemala",
+    "title": "瓜地馬拉市—La Aurora 機場—安地瓜瓜地馬拉都市纜車系統技術、經濟、環境、法律與社會預可行性研究"
   }
 }

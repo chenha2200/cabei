@@ -486,7 +486,7 @@ def main() -> None:
         apply_revision(item, revisions)
         item["translationWarnings"] = sorted(set(
             flag for value in [item["title"], item["summary"], item["documentSummary"], *item["qualifications"]]
-            for flag in (issues(value) + (["重要資料檢查未通過，保留原文"] if "【待校訂：" in value else []))
+            for flag in (issues(value) + (["分段翻譯待校訂"] if "【待校訂：" in value else []))
         ))
         translated_count += 1
         print(f"離線翻譯完成：{item.get('process')} {item.get('title')}")

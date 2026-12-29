@@ -52,10 +52,10 @@
       "published": "2026-12-17",
       "deadlineUtc": "2027-01-06T23:00:00.000Z",
       "fit": 35,
-      "title": "機構過程地圖設計與模擬服務",
+      "title": "機構流程地圖設計與建模服務",
       "ruleTitle": "Servicio de Diseño y Modelamiento del Mapa de Procesos Institucional",
       "originalTitle": "070/2026 Servicio de Diseño y Modelamiento del Mapa de Procesos Institucional",
-      "summary": "CABEI 公開採購「機構過程地圖設計與模擬服務」。確定過程元件的識別和特徵標準，包括名稱和編碼標準，以及每個過程必須保持的最低屬性，如目標、範圍、輸入、輸出、負責人、客戶和供應商。 提高每個過程的資訊，主要是透過每個過程的當前規範檔案(政策，手冊，程式，指南和格式)，採訪，如果需要，以及他認為相關的其他收集技術，確定其目標，範圍， 活動， 5 V09-2026-2 公共:",
+      "summary": "CABEI 公開採購「機構流程地圖設計與建模服務」。確定過程元件的識別和特徵標準，包括名稱和編碼標準，以及每個過程必須保持的最低屬性，如目標、範圍、輸入、輸出、負責人、客戶和供應商。 提高每個過程的資訊，主要是透過每個過程的當前規範檔案(政策，手冊，程式，指南和格式)，採訪，如果需要，以及他認為相關的其他收集技術，確定其目標，範圍， 活動， 5 V09-2026-2 公共:",
       "capabilities": [
         "設施管理"
       ],
@@ -77,7 +77,8 @@
       "translationModel": "facebook/m2m100_418M (es→zh) + OpenCC s2twp",
       "translationVersion": "offline-guard-v1",
       "translationUpdatedAt": "2026-12-18T04:03:00.560825+00:00",
-      "translationWarnings": []
+      "translationWarnings": [],
+      "revisionSourceTitle": "070/2026 Servicio de Diseño y Modelamiento del Mapa de Procesos Institucional"
     },
     {
       "id": "165014",
@@ -90,10 +91,10 @@
       "published": "2026-12-18",
       "deadlineUtc": "2027-01-08T23:00:00.000Z",
       "fit": 58,
-      "title": "供應 CABEI 個性化日程和圖書。",
+      "title": "CABEI 客製化行事曆與筆記本供應",
       "ruleTitle": "“Suministro de Agendas y Libretas Personalizadas para el BCIE”.",
       "originalTitle": "069/2026 “Suministro de Agendas y Libretas Personalizadas para el BCIE”.",
-      "summary": "CABEI 公開採購「供應 CABEI 個性化日程和圖書。」。CABEI 透過此收購，追求以下目標: 這些專案應該包括關於採購的數量，服務的範圍，數量，個性化水平，以及符合協議的交付時間的詳細資訊。",
+      "summary": "CABEI 公開採購「CABEI 客製化行事曆與筆記本供應」。CABEI 透過此收購，追求以下目標: 這些專案應該包括關於採購的數量，服務的範圍，數量，個性化水平，以及符合協議的交付時間的詳細資訊。",
       "capabilities": [
         "整批供應",
         "現場安裝"
@@ -117,8 +118,10 @@
       "translationVersion": "offline-guard-v1",
       "translationUpdatedAt": "2026-12-19T05:25:59.559754+00:00",
       "translationWarnings": [
-        "重要資料檢查未通過，保留原文"
-      ]
+        "分段翻譯待校訂",
+        "西文未完成翻譯"
+      ],
+      "revisionSourceTitle": "069/2026 “Suministro de Agendas y Libretas Personalizadas para el BCIE”."
     },
     {
       "id": "162014",
@@ -153,7 +156,7 @@
       "translationVersion": "offline-guard-v1",
       "translationUpdatedAt": "2026-12-12T04:21:05.918326+00:00",
       "translationWarnings": [
-        "重要資料檢查未通過，保留原文"
+        "分段翻譯待校訂"
       ],
       "revisionSourceTitle": "068/2026 Project Officer for CABEI Projects in Belize"
     },
@@ -168,10 +171,10 @@
       "published": "2026-12-18",
       "deadlineUtc": "2027-01-13T23:00:00.000Z",
       "fit": 72,
-      "title": "技術、經濟、環境、法律和社會可預測性研究，用於在瓜地馬拉市、Aurora機場和瓜地馬拉古城之間實施大規模城市通訊系統",
+      "title": "瓜地馬拉市—La Aurora 機場—安地瓜瓜地馬拉都市纜車系統技術、經濟、環境、法律與社會預可行性研究",
       "ruleTitle": "Estudio de Prefactibilidad técnica, económica, ambiental, legal y social para la implementación de un sistema de teleférico urbano masivo entre la Ciudad de Guatemala, Aeropuerto de la Aurora y la ciudad de Antigua Guatemala",
       "originalTitle": "071/2026 Estudio de Prefactibilidad técnica, económica, ambiental, legal y social para la implementación de un sistema de teleférico urbano masivo entre la Ciudad de Guatemala, Aeropuerto de la Aurora y la ciudad de Antigua Guatemala",
-      "summary": "CABEI 公開採購「技術、經濟、環境、法律和社會可預測性研究，用於在瓜地馬拉市、Aurora機場和瓜地馬拉古城之間實施大規模城市通訊系統」。UNA VEZ APROBADO 1.2 顧問服務 1.2.1 CABEI 需要採購諮詢公司的服務，以制定技術、經濟、環境、法律和社會可行性研究，確定電話系統的可行性，併為其結構提供基礎。 實施。 【待校訂：分段保護翻譯】提議 DE LA 契約 和 CABEI 需要採購諮詢公司的服務，以開發技術、經濟、環境、法律和社會預先性研究，以實現城市大規模電信系統。 瓜地馬拉 , 阿羅拉機場和 古城 瓜地馬拉。",
+      "summary": "CABEI 公開採購「瓜地馬拉市—La Aurora 機場—安地瓜瓜地馬拉都市纜車系統技術、經濟、環境、法律與社會預可行性研究」。UNA VEZ APROBADO 1.2 顧問服務 1.2.1 CABEI 需要採購諮詢公司的服務，以制定技術、經濟、環境、法律和社會可行性研究，確定電話系統的可行性，併為其結構提供基礎。 實施。 【待校訂：分段保護翻譯】提議 DE LA 契約 和 CABEI 需要採購諮詢公司的服務，以開發技術、經濟、環境、法律和社會預先性研究，以實現城市大規模電信系統。 瓜地馬拉 , 阿羅拉機場和 古城 瓜地馬拉。",
       "capabilities": [
         "廢棄物管理",
         "環境影響評估",
@@ -195,8 +198,10 @@
       "translationVersion": "offline-guard-v1",
       "translationUpdatedAt": "2026-12-19T05:26:42.156284+00:00",
       "translationWarnings": [
-        "重要資料檢查未通過，保留原文"
-      ]
+        "分段翻譯待校訂",
+        "西文未完成翻譯"
+      ],
+      "revisionSourceTitle": "071/2026 Estudio de Prefactibilidad técnica, económica, ambiental, legal y social para la implementación de un sistema de teleférico urbano masivo entre la Ciudad de Guatemala, Aeropuerto de la Aurora y la ciudad de Antigua Guatemala"
     },
     {
       "id": "300000030518216",
@@ -235,7 +240,7 @@
       "translationVersion": "offline-guard-v1",
       "translationUpdatedAt": "2026-12-12T04:21:03.863193+00:00",
       "translationWarnings": [
-        "重要資料檢查未通過，保留原文"
+        "分段翻譯待校訂"
       ],
       "revisionSourceTitle": "068/2026 Apoyo a la Gestión Integral de Residuos Sólidos Urbanos de la provincia de Mendoza"
     },
@@ -276,7 +281,8 @@
       "translationVersion": "offline-guard-v1",
       "translationUpdatedAt": "2026-12-12T04:21:06.807080+00:00",
       "translationWarnings": [
-        "重要資料檢查未通過，保留原文"
+        "分段翻譯待校訂",
+        "西文未完成翻譯"
       ],
       "revisionSourceTitle": "065/2026 Servicios de Seguridad para la Gerencia de País del BCIE en la República de Guatemala"
     }
@@ -580,7 +586,6 @@
     "d56833e71de8da8bea353f55346a67788ac4b233819c34f131c7269b5adc3899": "SGCN強化技術諮詢服務和ISO標準認證準備 22301 II階段",
     "b4cc02bd18d85760be016f475fc1f3745f7229f0cfb1216ff274006e9db70145": "此外，顧問還將支援審查最終 SGCN 的範圍，根據行動計劃的實施中獲得的結果進行認證。",
     "a8896a7fe2773d065b22a3e77a26dd0aff2c5029e1f385f84146ae95d5c25087": "然而，在協商的執行和雙方共同協議下，可以進行必要的方法和序列調整，以實現目標，只要不涉及在提案中考慮的範圍、努力或資源的物質變化。",
-    "1ebd46cad0e7a4a0591f74b08556a5a994e1daff04fd5522946489c6b788f671": "【待校訂：分段保護翻譯】UNA VEZ APROBADO 第一階段 - 診斷和戰略規劃 SGCN 在一年中 2025, 該銀行在專門的諮詢公司支援下，實施了專案的第一階段，其目標是建立一個國家基礎線。 SGCN 首先，要確定認證的範圍，並 要制定對規則的關閉計劃。",
     "457df266d7737624dd76f4741ffdcfccd998487113f6250225e39eb87e003aa4": "UNA VEZ APROBADO 1.2 諮詢目的為 1.2.1 CABEI 需要採購諮詢師的服務，以便在 II 業務連續性管理系統(SGCN)的強化過程中提供專門的技術諮詢，符合 ISO 標準的要求 22301:2019.",
     "0f224e500bff9edc01bfed8f15d6227252004fcfc9fc8fdf13a376b95ed16d4a": "顧問必須在實施、加強或協助專案的具體經驗，以便在ISO 22301，標準下認證業務連續性管理系統，包括進行診斷、關閉漏洞、編制和更新文件。 提供在不同組織層面的培訓，以及計劃和領導測試和業務連續性和危機管理的練習。",
     "7ff011c7cb309fc59f2e2368332abcaac695f2167df51568e016e4434517a58b": "1.5.5 提供諮詢和審查的技術建議的範圍 SGCN(微軟Word)將被認證，考慮到關鍵過程，組織依賴，資訊系統，物理位置和合理的排除。",

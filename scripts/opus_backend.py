@@ -5,15 +5,7 @@ from types import SimpleNamespace
 import torch
 from opencc import OpenCC
 from transformers import AutoTokenizer, AutoModelForSeq2SeqLM
-from translation_guard import PROTECTED, restore, cache_key
-
-def protect_identifiers(text):
-    mapping = {}
-    def replace(match):
-        token = f"ZXQ{len(mapping)}QXZ"
-        mapping[token] = match.group()
-        return token
-    return PROTECTED.sub(replace, text), mapping
+from translation_guard import protect, restore, cache_key
 
 def terminology(text):
     for source, target in {
@@ -85,7 +77,7 @@ class Translator:
                 chunks.append(pending)
             translated = []
             for chunk in chunks:
-                masked, mapping = protect_identifiers(chunk)
+                masked, mapping = protect(chunk)
                 result = restore(self.infer(masked), mapping)
                 if result is None:
                     # No raw prose fallback: translate prose around protected values.

@@ -88,7 +88,7 @@
       "translationUpdatedAt": "2026-12-12T04:21:19.257911+00:00",
       "documentAccessZh": "可在以下網址下載:www.honducompras.gob.hn,可在以下網址上下載:http://www.handucompras.gov.hn。",
       "translationWarnings": [
-        "重要資料檢查未通過，保留原文"
+        "分段翻譯待校訂"
       ],
       "revisionSourceTitle": "Diseño y Supervisión de la rehabilitación de la Carretera Tela-La Ceiba"
     },
@@ -97,7 +97,7 @@
       "document": "323",
       "process": "SLV-2026-2256-41347-CI",
       "originalTitle": "Contratación de 2 especialistas sociales para la Unidad Gestora del Proyecto (UGP) | Cantidad de consultores: 2 | Honorarios mensual: $2,500.00 | Plazo contractual: 9 meses",
-      "title": "【待校訂：分段翻譯】徵聘人員 2 為專案管理股提供社會專家 UGP 顧問人數: 2 月費:美元 2,500.00 合同期限: 9 月數",
+      "title": "專案管理單位（UGP）社會專家 2 名聘任（月費 US$2,500，聘期 9 個月）",
       "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/323-SLV-2026-2256-41347-CI",
       "officialSummary": "CONTRATACIÓN DE 2 ESPECIALISTAS SOCIALES PARA LA UNIDAD GESTORA DEL PROYECTO (UGP)",
       "executor": "Ministerio de Educación, Ciencia y Tecnología (MINEDUCYT)",
@@ -119,11 +119,11 @@
       "amount": "未載明",
       "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
       "sourceAmount": "45000.00",
-      "summary": "CABEI 公開採購「【待校訂：分段翻譯】徵聘人員 2 為專案管理股提供社會專家 UGP 顧問人數: 2 月費:美元 2,500.00 合同期限: 9 月數」。【待校訂：分段翻譯】訂立合同 DE 2 ESPECIALISTAS SOCIALES PARA LA UNIDAD GESTORA DEL PROYECTO ( UGP )",
+      "summary": "CABEI 公開採購「專案管理單位（UGP）社會專家 2 名聘任（月費 US$2,500，聘期 9 個月）」。本案聘任 2 名社會專家，支援專案管理單位（UGP）。",
       "qualifications": [
         "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
       ],
-      "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：【待校訂：分段翻譯】訂立合同 DE 2 ESPECIALISTAS SOCIALES PARA LA UNIDAD GESTORA DEL PROYECTO ( UGP )",
+      "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：聘任 2 名社會專家，支援專案管理單位（UGP）。",
       "analysisMode": "offline-translation",
       "documentAccess": "https://www.mined.gob.sv/2026/12/16/cc-20-2026-mineducyt-bcie/ https://www.comprasal.gob.sv/ Dirección de Compras Públicas -DCP-, ubicada en Alameda Juan Pablo II y Calle Guadalupe, Plan maestro, Centro de Gobierno, Edificio A-1, Segundo Nivel, San Salvador, El Salvador",
       "translationFingerprint": "94875bf8a08c958797062ef3586437e67d74f1054b7dcf096d68168fea54bb38",
@@ -131,9 +131,8 @@
       "translationVersion": "offline-opus-v2",
       "translationUpdatedAt": "2026-12-17T06:03:42.473565+00:00",
       "documentAccessZh": "https://www.mined.gob.sv/2026/12/16/cc-20-2026-mineducyt-bcie/ https://www.comprasal.gob.sv/ 公共採購局-DCP,位於Alameda Juan Pablo II和Calle Guadalupe,總計劃,政府中心,A-1大樓,二級,薩爾瓦多聖薩爾瓦多",
-      "translationWarnings": [
-        "重要資料檢查未通過，保留原文"
-      ]
+      "translationWarnings": [],
+      "revisionSourceTitle": "Contratación de 2 especialistas sociales para la Unidad Gestora del Proyecto (UGP) | Cantidad de consultores: 2 | Honorarios mensual: $2,500.00 | Plazo contractual: 9 meses"
     },
     {
       "id": "309",
@@ -268,7 +267,7 @@
       "document": "326",
       "process": "HND-2026-2336-39681-CI",
       "originalTitle": "Técnico en gestión y monitero de la cuenca",
-      "title": "流域管理和監測技術員",
+      "title": "流域管理與監測技術員",
       "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/326-HND-2026-2336-39681-CI",
       "officialSummary": "Brindar apoyo técnico y operativo a la Unidad Ejecutora del Programa (UEP) en el monitoreo y seguimiento de las acciones del Programa de Recuperación Sostenible del Lago de Yojoa en el territorio de la cuenca, verificando el avance físico de las intervenciones, el cumplimiento de las medidas ambientales, sociales y de seguridad y salud ocupacional (SSO), incluido el seguimiento al Plan SIEMAS del Programa (Anexo IV), y la articulación con actores locales, para asegurar el cumplimiento de los objetivos del Programa y la generación oportuna de informes de seguimiento, en el marco del Contrato de Préstamo No. 2336.",
       "executor": "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF)",
@@ -290,7 +289,7 @@
       "amount": "未載明",
       "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
       "sourceAmount": "72000.00",
-      "summary": "CABEI 公開採購「流域管理和監測技術員」。向方案執行股(UEP)提供技術和業務支助,以監測和監測在流域領土內的Yojoa湖可持續恢復方案的行動,核查干預措施的實際進展和措施的遵守情況 以及職業健康和安全(SSO),包括該方案的SIEMAS計劃(附件IV )的後續行動和與當地行動者的協調,以確保實現該方案的各專案標,並在該方案的框架內及時編寫後續報告。 第2336.號貸款合同",
+      "summary": "CABEI 公開採購「流域管理與監測技術員」。向方案執行股(UEP)提供技術和業務支助,以監測和監測在流域領土內的Yojoa湖可持續恢復方案的行動,核查干預措施的實際進展和措施的遵守情況 以及職業健康和安全(SSO),包括該方案的SIEMAS計劃(附件IV )的後續行動和與當地行動者的協調,以確保實現該方案的各專案標,並在該方案的框架內及時編寫後續報告。 第2336.號貸款合同",
       "qualifications": [
         "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
       ],
@@ -302,14 +301,15 @@
       "translationVersion": "offline-opus-v2",
       "translationUpdatedAt": "2026-12-22T06:50:44.016036+00:00",
       "documentAccessZh": "http://sicc.honducompras.gob.hn/HC/procesos/ProcesoHistorico.aspx?Id0=NQAAADgAAAAwAAAA-lNy67j0DF9E%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=SAAAAE4AAABEAAAALQAAADIAAAAwAAAAMgAAADYAAAAtAAAAMgAAADMAAAAzAAAANgAAAC0AAAAzAAAAOQAAADYAAAA4AAAAMQAAAC0AAABDAAAASQAAAA%3d%3d-%2fuYusdBJWSE%3d 辦公室 【待校訂：分段翻譯】專案協調員 OCP 國家森林保護和發展、保護區和野生生物研究所 ICF C. 住房、住房、住房和住房",
-      "translationWarnings": []
+      "translationWarnings": [],
+      "revisionSourceTitle": "Técnico en gestión y monitero de la cuenca"
     },
     {
       "id": "324",
       "document": "324",
       "process": "NIC-2025-2338-16055-CF",
       "originalTitle": "Contratación de Servicios de Auditoria Externa Multianual para los Estados Financieros y de cumplimiento del Programa.",
-      "title": "採購用於財務報表和方案合規的多年度外部審計服務。",
+      "title": "計畫財務報表與合規多年度外部審計服務聘任",
       "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/324-NIC-2025-2338-16055-CF",
       "officialSummary": "El objetivo de esta auditoría externa es obtener del Auditor una opinión sobre si los Estados Financieros han sido preparados, en todos sus aspectos importantes , de conformidad con los requerimientos del marco de información financiera aceptable, y suministrar información relacionada con la evaluación del sistema de control interno, que deberá efectuar con el alcance previsto en las Normas Internacionales de Auditoria.",
       "executor": "Empresa Nicaragüense de Acueductos y Alcantarillados Sanitarios (ENACAL)",
@@ -331,7 +331,7 @@
       "amount": "未載明",
       "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
       "sourceAmount": "200000.00",
-      "summary": "CABEI 公開採購「採購用於財務報表和方案合規的多年度外部審計服務。」。2. 這次外部審計的目的是徵求審計人對財務報表是否按照可接受的財務報告框架的要求在所有重要方面編制的意見,並提供與財務報表有關的資料。 在《國際審計準則》範圍內對內部控制系統進行評估。",
+      "summary": "CABEI 公開採購「計畫財務報表與合規多年度外部審計服務聘任」。2. 這次外部審計的目的是徵求審計人對財務報表是否按照可接受的財務報告框架的要求在所有重要方面編制的意見,並提供與財務報表有關的資料。 在《國際審計準則》範圍內對內部控制系統進行評估。",
       "qualifications": [
         "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
       ],
@@ -343,7 +343,8 @@
       "translationVersion": "offline-opus-v2",
       "translationUpdatedAt": "2026-12-18T04:03:14.897652+00:00",
       "documentAccessZh": "合同方向有關各方提供與這一程序有關的所有檔案:編寫建議書所需的職權範圍、評價標準、建議書格式、示範合同。 【待校訂：分段翻譯】a. 可在以下網站下載:www.nicaraguacompra.gob.nib.b. adquisiciones.pisash@enacal.com.ni 複製到 compras_a5@enacal.com.ni",
-      "translationWarnings": []
+      "translationWarnings": [],
+      "revisionSourceTitle": "Contratación de Servicios de Auditoria Externa Multianual para los Estados Financieros y de cumplimiento del Programa."
     },
     {
       "id": "306",
@@ -394,7 +395,7 @@
       "document": "328",
       "process": "SLV-2026-2256-37138-CF",
       "originalTitle": "CONTRATACIÓN DE FIRMA AUDITORA EXTERNA PARA REALIZAR LA AUDITORÍA FINANCIERA Y OPERATIVA DEL PROGRAMA MI NUEVA ESCUELA FINANCIADO MEDIANTE PRÉSTAMO BCIE 2256 PARA LOS AÑOS 2026 Y 2027 – SEGUNDO PROCESO",
-      "title": "【待校訂：分段翻譯】訂立合同 DE FIRMA AUDITORA EXTERNA PARA REALIZAR LA 審計 FINANCIERA 與 OPERATIVA DEL PROGRAMA MI NUEVA ESCUELA FINANCIADO MEDIANTE 窩 BCIE",
+      "title": "聘任外部審計公司，辦理 CABEI 貸款第 2256 號「Mi Nueva Escuela」計畫 2026–2027 年度財務與營運審計（第二次採購程序）",
       "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/328-SLV-2026-2256-37138-CF",
       "officialSummary": "CONTRATAR A UNA FIRMA AUDITORA EXTERNA PARA REALIZAR LA AUDITORÍA FINANCIERA Y OPERATIVA DEL PROGRAMA MI NUEVA ESCUELA FINANCIADO MEDIANTE PRÉSTAMO BCIE 2256 PARA LOS AÑOS 2026 Y 2027",
       "executor": "Ministerio de Educación, Ciencia y Tecnología (MINEDUCYT)",
@@ -419,11 +420,11 @@
       "amount": "未載明",
       "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
       "sourceAmount": "101700.00",
-      "summary": "CABEI 公開採購「【待校訂：分段翻譯】訂立合同 DE FIRMA AUDITORA EXTERNA PARA REALIZAR LA 審計 FINANCIERA 與 OPERATIVA DEL PROGRAMA MI NUEVA ESCUELA FINANCIADO MEDIANTE 窩 BCIE 2256 PARA LOS 歲數 2026 與 2027 – SEGUNDO PROCESO」。【待校訂：分段翻譯】CONTRATAR 至 UNA FIRMA AUDITORA EXTERNA PARA REALIZAR LA 審計 FINANCIERA 與 OPERATIVA DEL PROGRAMA MI NUEVA ESCUEL",
+      "summary": "CABEI 公開採購「聘任外部審計公司，辦理 CABEI 貸款第 2256 號「Mi Nueva Escuela」計畫 2026–2027 年度財務與營運審計（第二次採購程序）」。本案聘任外部審計公司，辦理「Mi Nueva Escuela」計畫 2026–2027 年度財務與營運審計；該計畫由 CABEI 貸款第 2256 號融資。",
       "qualifications": [
         "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
       ],
-      "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：【待校訂：分段翻譯】CONTRATAR 至 UNA FIRMA AUDITORA EXTERNA PARA REALIZAR LA 審計 FINANCIERA 與 OPERATIVA DEL PROGRAMA MI NUEVA ESCUELA FINANCIADO MEDIANTE 窩 BCIE 2256 PARA LOS 歲數 2026 與 2027",
+      "documentSummary": "尚未擷取附件文字；以下僅為官方公告範疇摘要：聘任外部審計公司，辦理「Mi Nueva Escuela」計畫 2026–2027 年度財務與營運審計；該計畫由 CABEI 貸款第 2256 號融資。",
       "analysisMode": "offline-translation",
       "documentAccess": "https://www.bcie.org Dirección de Compras Públicas -DCP-, ubicada en Alameda Juan Pablo II y Calle Guadalupe, Plan maestro, Centro de Gobierno, Edificio A-1, Segundo Nivel, San Salvador, El Salvador",
       "translationFingerprint": "631d041c12176e2373126531db85c90b040e915bf2e012b0a6a77c19eea71d2e",
@@ -431,9 +432,8 @@
       "translationVersion": "offline-opus-v2",
       "translationUpdatedAt": "2026-12-22T06:51:05.810202+00:00",
       "documentAccessZh": "https://www.bcie.org 公共採購局-DCP,位於阿拉梅達胡安·巴勃羅 II和卡列·瓜達盧佩,總計劃,政府中心,A-1大樓,二級,薩爾瓦多聖薩爾瓦多",
-      "translationWarnings": [
-        "重要資料檢查未通過，保留原文"
-      ]
+      "translationWarnings": [],
+      "revisionSourceTitle": "CONTRATACIÓN DE FIRMA AUDITORA EXTERNA PARA REALIZAR LA AUDITORÍA FINANCIERA Y OPERATIVA DEL PROGRAMA MI NUEVA ESCUELA FINANCIADO MEDIANTE PRÉSTAMO BCIE 2256 PARA LOS AÑOS 2026 Y 2027 – SEGUNDO PROCESO"
     },
     {
       "id": "325",
@@ -481,7 +481,7 @@
       "document": "321",
       "process": "NIC-2025-2278-18945-O",
       "originalTitle": "Construcción de infraestructura de apoyo al manejo seguro de residuos en 22 unidades de salud a nivel nacional\"",
-      "title": "建設基礎設施,支援全國22衛生單位的安全廢物管理",
+      "title": "全國 22 處衛生單位安全廢棄物管理支援基礎設施興建",
       "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/321-NIC-2025-2278-18945-O",
       "officialSummary": "Objetivos generales de la obra a contratar. Contratación de la(s) empresa(s) para la construcción de 22 casetas para equipos trituradores ubicadas en distintas regiones del país. Las casetas proyectadas estarán diseñadas para albergar equipos trituradores cuya capacidad operativa se ajustará a la demanda específica de cada unidad de salud, garantizando un manejo eficiente de los desechos hospitalarios generados.",
       "executor": "Ministerio de Salud (MINSA)",
@@ -505,7 +505,7 @@
       "amount": "未載明",
       "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
       "sourceAmount": "668493.00",
-      "summary": "CABEI 公開採購「建設基礎設施,支援全國22衛生單位的安全廢物管理」。公司關於在該國不同地區建造22車廂粉碎裝置的合同。 對每個保健單位的具體需求,確保有效管理醫院產生的廢物。",
+      "summary": "CABEI 公開採購「全國 22 處衛生單位安全廢棄物管理支援基礎設施興建」。公司關於在該國不同地區建造22車廂粉碎裝置的合同。 對每個保健單位的具體需求,確保有效管理醫院產生的廢物。",
       "qualifications": [
         "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
       ],
@@ -517,7 +517,8 @@
       "translationVersion": "offline-opus-v2",
       "translationUpdatedAt": "2026-12-15T19:40:03.545699+00:00",
       "documentAccessZh": "採購司https://www.gestion.nicaraguacompra.gob.ni辦公室,尼加拉瓜馬那瓜Colonia Primerro de Mayo西面國家衛生綜合體“Palacios醫生”",
-      "translationWarnings": []
+      "translationWarnings": [],
+      "revisionSourceTitle": "Construcción de infraestructura de apoyo al manejo seguro de residuos en 22 unidades de salud a nivel nacional\""
     },
     {
       "id": "319",
@@ -605,7 +606,7 @@
       "translationUpdatedAt": "2026-12-12T04:21:19.433435+00:00",
       "documentAccessZh": "https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=32885598&o=5 https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=32885598&o=5",
       "translationWarnings": [
-        "重要資料檢查未通過，保留原文"
+        "分段翻譯待校訂"
       ],
       "revisionSourceTitle": "Supervisión del Proyecto Construcción Complejo Judicial, municipio de Malacatán, San Marcos."
     },
@@ -614,7 +615,7 @@
       "document": "320",
       "process": "GTM-2026-2181DEFENSAPP-34035-O",
       "originalTitle": "IDPP-01 Mejora de Sede Central, Mejoramiento de las instalaciones actuales del edificio IDPP Central (Sistema de Agua)",
-      "title": "IDPP-01總部改進、IDPP中央大樓現有設施升級(水系統)",
+      "title": "IDPP 總部改善：中央大樓現有設施升級（供水系統）",
       "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/320-GTM-2026-2181DEFENSAPP-34035-O",
       "officialSummary": "Mejorar las instalaciones del sistema de agua en la Sede Central del Instituto de la Defensa Pública Penal, debido a que actualmente, el suministro de agua no ha sido constante y en muchas ocasiones es insuficiente para la demanda que requieren las dimensiones de la Sede Central del Instituto de la Defensa Pública Penal. Por lo tanto, se busca contar con instalaciones hidráulicas que suministren agua a la Sede Central del Instituto de la Defensa Pública Penal de forma eficiente.",
       "executor": "Instituto de la Defensa Pública Penal de Guatemala (IDPP)",
@@ -638,7 +639,7 @@
       "amount": "未載明",
       "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
       "sourceAmount": "276000.00",
-      "summary": "CABEI 公開採購「IDPP-01總部改進、IDPP中央大樓現有設施升級(水系統)」。改善公共刑事辯護研究所中央總部的供水系統設施,因為供水一直不固定,而且往往不足以滿足對研究所總部規模的需求。 公設刑事辯護處:因此,設法建立水利設施,以有效的方式向公設刑事辯護律師協會中央總部供水。",
+      "summary": "CABEI 公開採購「IDPP 總部改善：中央大樓現有設施升級（供水系統）」。改善公共刑事辯護研究所中央總部的供水系統設施,因為供水一直不固定,而且往往不足以滿足對研究所總部規模的需求。 公設刑事辯護處:因此,設法建立水利設施,以有效的方式向公設刑事辯護律師協會中央總部供水。",
       "qualifications": [
         "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
       ],
@@ -650,14 +651,15 @@
       "translationVersion": "offline-opus-v2",
       "translationUpdatedAt": "2026-12-15T19:40:08.240234+00:00",
       "documentAccessZh": "【待校訂：分段翻譯】電子地址: https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=31041493&o=5 電子地址: https://www.guatecompras.gt/concursos/consultaConcurso.aspx?nog=31041493&o=5 實際地址: 7 a. 道路 10-35 區 1, 瓜地馬拉城 14 12月31日終了年度 2026 從10:00到15:00小時,3er.辦公室級別3-12",
-      "translationWarnings": []
+      "translationWarnings": [],
+      "revisionSourceTitle": "IDPP-01 Mejora de Sede Central, Mejoramiento de las instalaciones actuales del edificio IDPP Central (Sistema de Agua)"
     },
     {
       "id": "327",
       "document": "327",
       "process": "HND-2026-2333-29409-O",
       "originalTitle": "Ampliación y Mejoramiento de la Carretera El Progreso-Tela",
-      "title": "擴大和改善El Progreso-Tela公路",
+      "title": "El Progreso–Tela 公路拓寬與改善工程",
       "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/327-HND-2026-2333-29409-O",
       "officialSummary": "Contratar una Empresa para ejecutar las obras Construcción para la Ampliación y Mejoramiento de la Carretera – El Progreso - Tela, Lote 1: El Progreso – Santiago: 3 +100 a 38+600 CA 13 (antes del Puente Santiago), Lote 2: Santiago – Tela: 38+600 (Puente Santiago) a 68+348 CA 13 (Los Almendros)",
       "executor": "Secretaría de Infraestructura y Transporte (SIT)",
@@ -681,7 +683,7 @@
       "amount": "未載明",
       "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
       "sourceAmount": "178150384.90",
-      "summary": "CABEI 公開採購「擴大和改善El Progreso-Tela公路」。【待校訂：分段翻譯】僱用一家公司執行擴建和改善公路工程工程 -- -- El Progreso -- -- Tela, Lot 1: 埃爾普羅普雷索—聖地亞哥: 3 + 100 至 38 + 600 CA 13 (聖地亞哥橋前) 2: 聖地亞哥-特拉: 38 + 600 (聖地亞哥橋)a 68 + 348 CA 13 (杏仁)",
+      "summary": "CABEI 公開採購「El Progreso–Tela 公路拓寬與改善工程」。【待校訂：分段翻譯】僱用一家公司執行擴建和改善公路工程工程 -- -- El Progreso -- -- Tela, Lot 1: 埃爾普羅普雷索—聖地亞哥: 3 + 100 至 38 + 600 CA 13 (聖地亞哥橋前) 2: 聖地亞哥-特拉: 38 + 600 (聖地亞哥橋)a 68 + 348 CA 13 (杏仁)",
       "qualifications": [
         "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
       ],
@@ -694,8 +696,9 @@
       "translationUpdatedAt": "2026-12-22T06:51:23.376031+00:00",
       "documentAccessZh": "http://sicc.honducompras.gob.hn/HC/procesos/ProcesoHistorico.aspx?Id0=MQAAADIAAAAxAAAAMQAAAA%3d%3d-%2b0e3mO0qvNI%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=TAAAAFAAAABJAAAALQAAAFMAAABJAAAAVAAAAC0AAABCAAAAQwAAAEkAAABFAAAALQAAADAAAAAwAAAAMgAAAC0AAAAyAAAAMAAAADIAAAA2AAAA-N4DkrahEf4U%3d http://sicc.honducompras.gob.hn/HC/procesos/ProcesoHistorico.aspx?Id0=MQAAADIAAAAxAAAAMQAAAA%3d%3d-%2b0e3mO0qvNI%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=TAAAAFAAAABJAAAALQAAAFMAAABJAAAAVAAAAC0AAABCAAAAQwAAAEkAAABFAAAALQAAADAAAAAwAAAAMgAAAC0AAAAyAAAAMAAAADIAAAA2AAAA-N4DkrahEf4U%3d",
       "translationWarnings": [
-        "重要資料檢查未通過，保留原文"
-      ]
+        "分段翻譯待校訂"
+      ],
+      "revisionSourceTitle": "Ampliación y Mejoramiento de la Carretera El Progreso-Tela"
     },
     {
       "id": "302",
@@ -745,7 +748,7 @@
       "document": "322",
       "process": "NIC-2025-2263-19928-B",
       "originalTitle": "Adquisición de Insumos Agrícolas para la producción de semilla",
-      "title": "獲得用於種子生產的農業投入",
+      "title": "種子生產用農業資材採購",
       "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/322-NIC-2025-2263-19928-B",
       "officialSummary": "Garantizar los requerimientos de insumos agrícolas utilizados en la producción de semillas y materiales para la siembra de categorías superiores en los cultivos de granos básicos, frutas y hortalizas establecidos por el Ministerio Agropecuario a nivel nacional.",
       "executor": "Ministerio de Hacienda y Crédito Público (MHCP)",
@@ -767,7 +770,7 @@
       "amount": "未載明",
       "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
       "sourceAmount": "460000.00",
-      "summary": "CABEI 公開採購「獲得用於種子生產的農業投入」。保障用於生產種子和材料的農業投入的要求,以便在農業部在國家一級建立的基本穀物、水果和蔬菜作物中種植更高類別的種子和材料。",
+      "summary": "CABEI 公開採購「種子生產用農業資材採購」。保障用於生產種子和材料的農業投入的要求,以便在農業部在國家一級建立的基本穀物、水果和蔬菜作物中種植更高類別的種子和材料。",
       "qualifications": [
         "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
       ],
@@ -779,7 +782,8 @@
       "translationVersion": "offline-opus-v2",
       "translationUpdatedAt": "2026-12-15T19:40:15.048641+00:00",
       "documentAccessZh": "北面蒙託亞2的https://www.nicaraguacompra.gob.ni/標誌,左手2do地板,尼加拉瓜馬那瓜。",
-      "translationWarnings": []
+      "translationWarnings": [],
+      "revisionSourceTitle": "Adquisición de Insumos Agrícolas para la producción de semilla"
     },
     {
       "id": "299",
@@ -823,7 +827,7 @@
       "translationUpdatedAt": "2026-12-12T04:21:19.434219+00:00",
       "documentAccessZh": "https://www.incofer.go.cr/incofer/proyectos-estrategicos/fase-de-inversion-tibi/ INCOFER 中央辦事處,20,大道2,太平洋站,哥斯大黎加聖何塞",
       "translationWarnings": [
-        "重要資料檢查未通過，保留原文"
+        "分段翻譯待校訂"
       ],
       "revisionSourceTitle": "Servicios de Oficina de Gestión de Proyecto (OGP/PMO) del Proyecto de diseño, construcción y equipamiento y puesta en marcha de las líneas 1 y 2 del sistema de Tren Rápido de Pasajeros en la Gran Área Metropolitana de Costa Rica por el INCOFER"
     },
@@ -876,7 +880,7 @@
       "document": "329",
       "process": "ARG-2025-2301-16332-O",
       "originalTitle": "Ampliación del Complejo Penitenciario I en la Ciudad de Resistencia - Plazo de obra 12 meses - Modalidad llave en mano",
-      "title": "延長抵抗城市的I監獄綜合體 -- -- 工作時間 12 月 -- -- 交鑰匙模式",
+      "title": "Resistencia 市第一矯正中心擴建工程（工期 12 個月，統包模式）",
       "sourceUrl": "https://www.bcie.org/adquisiciones-en-proyectos/avisos-de-adquisicion/329-ARG-2025-2301-16332-O",
       "officialSummary": "Objetivos generales de la obra a contratar: Ampliar y modernizar las instalaciones del Complejo Penitenciario I en la Ciudad de Resistencia, con el fin de incrementar su capacidad de albergue, mejorar las condiciones de habitabilidad, seguridad y funcionalidad, en cumplimiento con los estándares normativos y de derechos humanos. La obra busca optimizar los servicios penitenciarios, garantizando espacios adecuados para la rehabilitación y reinserción social de las personas privadas de libertad, así como fortalecer las condiciones laborales del personal penitenciario.",
       "executor": "Entidad de Enlace del Ministerio de Hacienda y Finanzas de la Provincia de Chaco",
@@ -898,7 +902,7 @@
       "amount": "未載明",
       "amountNote": "僅列文件明示的美元金額；API 數值欄位未標示幣別，不推定為美元。",
       "sourceAmount": "7875660.11",
-      "summary": "CABEI 公開採購「延長抵抗城市的I監獄綜合體 -- -- 工作時間 12 月 -- -- 交鑰匙模式」。擬承包工作的總體目標:擴大抵抗城市第一監獄設施並使其現代化,以便按照標準提高其收容能力,改善可居住性、安全和功能條件 這項工作力求最佳化監獄服務,保證為被剝奪自由者的康復和重新融入社會提供足夠的空間,以及加強監獄工作人員的工作條件。",
+      "summary": "CABEI 公開採購「Resistencia 市第一矯正中心擴建工程（工期 12 個月，統包模式）」。擬承包工作的總體目標:擴大抵抗城市第一監獄設施並使其現代化,以便按照標準提高其收容能力,改善可居住性、安全和功能條件 這項工作力求最佳化監獄服務,保證為被剝奪自由者的康復和重新融入社會提供足夠的空間,以及加強監獄工作人員的工作條件。",
       "qualifications": [
         "官方文件未擷取到明確的廠商資格條文，請直接核對 TOR。"
       ],
@@ -910,7 +914,8 @@
       "translationVersion": "offline-opus-v2",
       "translationUpdatedAt": "2026-12-24T06:19:29.184339+00:00",
       "documentAccessZh": "基本的投標檔案可在https://infraestructura.chaco.gob.ar/seccion-licitaciones網站上下載。出版物按日期訂購,因此22/12/2026.的相應檔案必須找到。 【待校訂：分段翻譯】電子郵件地址 dirlicitaciones@chaco.gob.ar Calle Marcelo Torcuato de Alvear省政府大樓 145, 樓層 2 o,阿根廷共和國查科省抵抗城市的投標人和合同地址。 8:00 至 12:00 小時",
-      "translationWarnings": []
+      "translationWarnings": [],
+      "revisionSourceTitle": "Ampliación del Complejo Penitenciario I en la Ciudad de Resistencia - Plazo de obra 12 meses - Modalidad llave en mano"
     },
     {
       "id": "288",
@@ -954,7 +959,7 @@
       "translationUpdatedAt": "2026-12-12T04:21:19.434950+00:00",
       "documentAccessZh": "哥斯大黎加大學法學院以西https://portal.conavi.go.cr/licitaciones/ 100米,Duo大樓,San Pedro de Montes de Oca.星期一至星期五,7:00 上午至3:00p.m。",
       "translationWarnings": [
-        "重要資料檢查未通過，保留原文"
+        "分段翻譯待校訂"
       ],
       "revisionSourceTitle": "Diseño y construcción proyecto integral ruta No. 1: corredor San José-San Ramón."
     }
@@ -1358,7 +1363,6 @@
     "5d6a3d5dd2f45795c309c50e81898cb0dca215819780cee21f53ddca6ccf079c": "資料中心 司法部",
     "86895bb3667226a36f7874f861422af3e416b83f9391f92a0c20733b8baf88c2": "這項計畫的主要目標是讓科技基礎建構現代化, 包括新服務、最新科技及世界知名品牌的裝置。",
     "6511a4b4969ff1fa1b6f48b04c30e48249b7277e70a92dec3a7c8b6e10bc4c44": "【待校訂：分段翻譯】徵聘行政主管 CABEI .(徵聘負責協助執行股行政主管的所有工作的人) 48 月",
-    "1aea3444577db2162f2f9641deccdf3de96b0e9c2c9339e830f5f7a18dd86891": "僱用專業服務, 以執行 ADMINISTRATIVO CONTABLE 的技術功能, 【待校訂：分段翻譯】建造基礎設施和拯救體育方案 FASE II - . - . . PRODEPORTE II",
     "81336a83bf93f6ff939b1958704624a42eafe5b5b7261dd825adc0b3ef9f97e4": "從 LABAL 購買物理化學和層析分析區域的裝置(用對角電容器、蛋白蒸餾器、蛋白質和乾燥櫃的基本消化器)",
     "8f3fd5fc1b62c1b356516ed0124441fbcfd4cd00356cc52534e7b8e24120930d": "食品科技實驗室(LABAL)的技術能力, 中小型企業",
     "6771b8405670dbeba40038ea8236a392055dc46506cfb5da82c8d2e74c522f58": "整合管理系統 DNM",
@@ -1376,7 +1380,6 @@
     "1a996896beac893193cfdef5a60585139bf7c4c9e321f439c23ce3f42b675ed8": "【待校訂：分段翻譯】徵聘 4 (千美元) CABEI (b) 分析和分析 48 (月)",
     "5a6aad14e6b8005820f0d23ebe29e187b40642671bcd6f9df6d8d18ac8a154de": "建設基礎建設及拯救體育計畫, II PRODEPORTE I期,",
     "0f39332389f3122490d49dc42582b1a0af63fdda9f87b59d5c5dbb7948257d13": "基礎設施和裝置、監督和審計、體育能力建設和方案管理,包括以下購置:",
-    "20b6173055582a3a553e3dcd291445cc6fb621ba81f344b523117c80a7453523": "【待校訂：分段翻譯】2362 主 席 INSTITUTO NACIONAL DE LOS DEPORTES DE 薩爾瓦多 INDES 得到的資金相當於 CIENTO CINCUENTA MILLONES DE DOLARES DE LOS ESTADOS UNIDOS DE AMERICA ( US 美元 150,000.000.00 ) CABEI 支付:",
     "b51c4158b3a8a6468c5d063cfb8ae022a63e78964a26cb5f0c3ac6075e393e91": "採購專員 (ZXQQ0Q XZ)",
     "0142b2d50869decdabc178850baebb14e02b561444c5e00ede50ab4c38cae145": "採購專家諮詢",
     "9040e9b82e3a4968568c0da203bf8c00d23618dedb2b5c4659f5ba12bfa15016": "建造土木工程和機械艙 Agua Caliente -Sandino和La Virgen-Fortuna",
@@ -1415,7 +1418,6 @@
     "821ad4510f9787f0aa0d9a6c28342bcdecbb5e464f12c0c8e934d7ace37c727e": "【待校訂：分段翻譯】adquisiciones.pisash@enacal.com.ni 複製到 adquis6.pisash@enacal.com.ni 承包者向有關各方提供與這一招標書有關的所有檔案,這是編寫投標書所必需的",
     "2ee2803ff2c2a6dad8b3742684af6d7f044570a9f037c9d5eef341237094b8c7": "為BCIE執行股徵聘4專案工程師(負責協調和監督方案技術組成部分的執行的責任(48個月))",
     "432d3e1d34023c50325fe3b439d3901149fde2f18c1c863b7b8267a27c16deab": "這項工作旨在挑選和僱用四名專業人員,作為UEP專案工程師提供服務,他們將領頭領導和協調建築公司和監測專案執行顧問。 【待校訂：分段翻譯】基礎設施與救援方案 FASE II PRODEPORTE II 確保它們按照各自確定的技術規格制定;以及專案牽頭工程師指示的其他活動;",
-    "5fef247fdb4f88900fe14055e80b2362b145409c4728b842d09ec4cd148bda37": "【待校訂：分段翻譯】2362 縮略語 INSTITUTO NACIONAL DE LOS DEPORTES DE EL SALVADOR INDES 已經獲得相當於 CIENTO CINCUENTA MILLONES DE DOLARES DE LOS ESTADOS UNIDOS DE AMERICA  ( US $  150,000.000.00 中美洲經濟一體化銀行支付下列費用:",
     "41f8bdedbec1f008761ee6712ec0352b40f0a7914e0db84c24ce397e214a5e65": "基礎設施建設和體育救援方案II PRODEPORTE I階段,並打算將部分收入用於根據該專案承包的貨物、工程、相關服務和諮詢服務的付款。",
     "bb29586d94f6b30208bdbd063af32ff6780ef7087d0cf35e0dfdbd69e17c1c2c": "採購幹事",
     "881fdb40f42133140c3d0d2ee8a66843e062bd555cfbcfe3ca1bcb56407fe246": "採購專家諮詢",
@@ -1495,7 +1497,6 @@
     "c9d7ce22c5e1ea6934f91d82d4b7d0de27faa81644eb703ac6e66832e5fcf536": "氣體探測器、呼吸裝置、ERA、A級裝置、B級裝置和熱攝像頭",
     "b015d0f358ebb3c753a345bf9a009cada69d47ad2dec4d624024290c89d0f0de": "【待校訂：分段翻譯】購置用於消防和大氣救援作業的開路自主呼吸保護裝置 IDLH 由高熱抗力的人類工程學原理構成, 180 °, 碳纖維氣瓶 4500 PSI  ( 45 (分鐘)和 * 在查科省2301公民安全方案框架內,採用綜合數字監測技術,遵守現行國際NFPA和IRAM標準。",
     "25dfa84696468da9a3d5f675684cee32659242630404b191fdd3e6a1a9077041": "https://compras.chaco.gob.ar/organismos https://compras.chaco.gob.ar/organismos機構:安全部",
-    "d5671b24c8db5d73e98d167e8242706aec668615d1c6e06b9a8a2c2e7606a5bf": "【待校訂：分段翻譯】SUMINISTRO DE EQUIPO 資訊, SOFTWARE ,  LICENCIAS 與 PROGRAMA DE FORTALECIMIENTO 技術 EN ENTORNOS COLABORATIVOS DE INTEROPERABILIDAD DIGITAL 與 SERVICIOS CONEXOS PARA LA UNIDAD EJECUTORA DEL PROGRAMA",
     "cda65a87904b823ec8672a77ab12fa8f572506450e41e60be7a041bf91c12991": "- 透過提供計算機裝置、多媒體、軟體和許可證,加強PCT-II方案協調股的業務和技術能力,以便能夠在BCIE-2237方案的規劃、監測、監測和行政管理方面有效發揮作用。 使工作人員的技術工具現代化和標準化,保證高效能裝置和軟體便於分析技術資訊、編寫報告、監督專案以及管理機構平臺和BCIE。 具備可靠和安全的技術解決辦法,並具有適當的質量標準。",
     "bc605d3d4f510434844a86e738f153194adc34087b6438d5d88399a0de8c5b68": "【待校訂：分段翻譯】- 在網站:www.comprorasal.gob.sv 免費下載。 09:00 小時 26 聯 合 國 2026 直到 23:55 小時 28 一月份的會費 2027. - 公共工程和運輸部從今天起下載www.mop.gob.sv.。 26 聯 合 國 【待校訂：分段翻譯】2026. 要完成透過上述網站的下載程式, 您必須傳送電子郵件到地址 ucp@mop.gob.sv ;透過提供公司名稱、電子郵件和電話號碼進行聯絡,否則程序將無法完成 公共工程和運輸部公共採購股辦公室,Modulo“E”,Plantel La Lechuza Km. 5 1⁄2 Carretera a Santa Tecla對面武裝部隊總參謀部,聖薩爾瓦多,薩爾瓦多,C.A。",
     "166e2e15e482e8f27989f7ea9a0ea1f9e24ac536f2c6be9ce5d64e8d57de6ff2": "社會管理顧問",
@@ -1511,8 +1512,6 @@
     "f7623c008786f8b9985a2b3244a2dd68c50e0100f9bc1df7d0f56ea87b01400b": "【待校訂：分段翻譯】網址:comprasal.gob.sv UCP 的 MOPT ,位於千米內。 5 1⁄2 聖塔特克拉,聖薩爾瓦多萊丘扎普朗特爾",
     "9b1a396ea21abae6eac62ecff2f166c76168c8c7dab73087a36f3229dfe6d8e2": "監督聖馬科斯馬拉卡坦市司法綜合建設專案。",
     "59013f2f3e7cc6f5cfa765daaa04b3e5094ef61fc61cc83270a8df9e36c1dd68": "【待校訂：分段翻譯】3.1 擬進行的諮詢的一般目標:設立一個顧問公司,從技術和行政角度監督、檢查、監督、控制和監測工程,以確保高效率地開展這項工作。 【待校訂：分段翻譯】聖馬科斯馬拉卡坦市“Construcción Complejo 司法部門”的工作,負責執行貸款合同特別股 UEEP - 司法部門、司法部門投資和現代化方案",
-    "b52f532a657c38f4796b16e16f74fc214c00d9dd91b68591eb96a8dc89264050": "【待校訂：分段翻譯】訂立合同 DE ESPECIALISTA DE ADQUISICIONES PARA LA UGP EN APOYO 至 LA 方向 DE COMPRAS 公眾 CANTIDAD DE CONSULTORES :  1  |  PERIODO DE CONTRATACION :  11 MESES  |  HONORARIO MENSUAL : $ 3,000.00",
-    "afe0bde4d3d1814edd158ebb3d04100993d714373e5c9f81c47eefc9d91d4544": "【待校訂：分段翻譯】訂立合同 DE ESPECIALISTA DE ADQUISICIONES PARA LA UGP EN APOYO 至 LA 方向 DE COMPRAS 公眾",
     "066b92bb3074339579c37f5468e39b9da992116bd62e542c7b563e376ecfdffc": "https://www.mined.gob.sv/2026/12/04/cc-16-2026-mineducyt-bcie/ https://www.comprasal.gob.sv/ 公共採購局-DCP,位於Alameda Juan Pablo II和Calle Guadalupe,總計劃,政府中心,A-1大樓,二級,薩爾瓦多聖薩爾瓦多",
     "0ef6c3394fada62bcd98af8c9f982f6492bb79ee6d4ed4f0f341df5eee4bb516": "從司法部司法救助事務副部長分權辦公室購置兒童護理用具和資產",
     "f626e9b8414d3c32fd27a66d26f8e89b346ecb9a3415f8a32e1485848bcc2dc7": "徵聘工作旨在為領土和移動裝置遊樂圖書館購置成套用品、操作一般裝置和機構傳播材料,目的是加強副國務秘書的業務和地域護理能力。 正義。",
@@ -1528,13 +1527,8 @@
     "e96283e9fdc6b71db722af862e9b2661880232c0e027eec1679b6d23654f898c": "僱用一名總方案協調員的個人諮詢服務,該協調員必須全時從事為實現第2336.號貸款合同規定的目標所需的活動 在貸款合同、BCIE規則和國家立法的範圍內,執行、規劃、指導和行政控制方案,確保及時開展與業務及其組成部分有關的所有活動。",
     "52158a87bab7053863114f2cb17d5a180d8dd72a8b1aebc6a66ea870059e1200": "http://sicc.honducompras.gob.hn/HC/procesos/ProcesoHistorico.aspx?Id0=NQAAADgAAAAwAAAA-lNy67j0DF9E%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=MgAAADAAAAAyAAAANgAAAC0AAAAyAAAAMwAAADMAAAA2AAAALQAAADMAAAA5AAAANgAAADcAAAAxAAAALQAAAEMAAABJAAAA-4PgC6aoG5V0%3d森林保護研究所,辦事處 專案協調員,設在M.D.C.Comayagüela的Brisas de Olancho殖民地。",
     "c3fd13b8d94d17287e72729ab8e756fd6e9c3bdc6df512c1883e300c0184dac0": "【待校訂：分段翻譯】徵聘人員 2 專案管理股控制專家 UGP 顧問人數: 2 月費:美元 2,500.00 合同期限: 9 月數",
-    "a4eebf09a3534e247cc17a4e7858f6d829c5c501bb6ee11c51baa80e0de64a63": "【待校訂：分段翻譯】訂立合同 DE 2 ESPECIALISTAS DE CONTROL PARA LA UNIDAD GESTORA DE PROYECTOS  ( UGP )",
     "2f3681f2baa98065aa93e4f4db7290b5c98b44ddbfd6a447ea103122ad2be3a0": "https://www.mined.gob.sv/2026/12/09/cc-21-2026-mineducyt-bcie/ https://www.comprasal.gob.sv/ 公共採購局-DCP,位於Alameda Juan Pablo II和Calle Guadalupe,總計劃,政府中心,A-1大樓,二級,薩爾瓦多聖薩爾瓦多",
-    "42f999af614fc53ef626947c1de0f166ae67b4d63afe019f4418f6cc72b6c0fe": "【待校訂：分段翻譯】訂立合同 DE TRES ESPECIALISTAS EN 九頭蛇 PARA LA UNIDAD GESTORA DE PROYECTOS  ( UGP ).  CANTIDAD DE CONSULTORES :  3  |  HONORARIO MENSUAL : $ 3,000.00  |  PERIODO DE 訂 約: 10 MESES",
-    "e62ffcd4a7105198ff9972fd212b81b8d129e89b1c6e7a3aceb7c2ccb1cbef3c": "【待校訂：分段翻譯】訂立合同 DE TRES ESPECIALISTAS EN 九頭蛇 PARA LA UNIDAD GESTORA DE PROYECTOS  ( UGP )",
     "8190f67fe070a50aad0b1439d829967a6c85fb31cee0a17055c5045499d29755": "https://www.mined.gob.sv/2026/12/09/cc-18-2026-mineducyt-bcie/ https://www.comprasal.gob.sv/ 公共採購局-DCP,位於Alameda Juan Pablo II和Calle Guadalupe,總計劃,政府中心,A-1大樓,二級,薩爾瓦多聖薩爾瓦多",
-    "174ebae6bcdb7b2d173c0f7e9247e7379c24b417abf451ab1691dd980b9524bf": "【待校訂：分段翻譯】訂立合同 DE TRES ESPECIALISTAS EN ESTRUCTURAS PARA LA UNIDAD GESTORA DE PROYECTOS  ( UGP ).  CANTIDAD DE CONSULTORES :  3  |  HONORARIO MENSUAL : $ 3,000.00  |  PERIODO DE 訂 約: 10 MESES",
-    "f9312b7571a02b510365c3876bd03e0e5a5aebcbc48d68e74ab65e39ef4c1e45": "【待校訂：分段翻譯】訂立合同 DE TRES ESPECIALISTAS EN ESTRUCTURAS PARA LA UNIDAD GESTORA DE PROYECTOS  ( UGP )",
     "273e1bc9d8f53df9ee63202a6e8a127e1cdf0bee637331ec35d02410c4ac7028": "https://www.mined.gob.sv/2026/12/09/cc-17-2026-mineducyt-bcie/ https://www.comprasal.gob.sv/ 公共採購局-DCP,位於Alameda Juan Pablo II和Calle Guadalupe,總計劃,政府中心,A-1大樓,二級,薩爾瓦多聖薩爾瓦多",
     "36adfcad7785d24e873966411238573804c3a2a5c08849193f8701486c73d174": "Santa Rosa de Copán-Cucuyagua公路改善的最後設計",
     "779e42e31c630a3ec8f6a3fd30b941ad67f4893e7ff01d88d9791b30fdfd18d9": "該專案包括詳細設計(調整、鋪路結構和補充工程)和評價整體可行性——技術、財政、環境、社會和氣候——以改善Santa Rosa de Copán-Cucuyagua公路的27.06公里。 干預包括處理8個地質故障點。",
@@ -1549,7 +1543,6 @@
     "45cb6685890dc14ee209f3a45637a24d4e0f4b20d3fa80be22c559f750945e90": "保障用於生產種子和材料的農業投入的要求,以便在農業部在國家一級建立的基本穀物、水果和蔬菜作物中種植更高類別的種子和材料。",
     "21028e2805fdb2fb78025424d2b88b22495cf044a7f63c5d670a8f809cb0ee2e": "北面蒙託亞2的https://www.nicaraguacompra.gob.ni/標誌,左手2do地板,尼加拉瓜馬那瓜。",
     "d14842a199f49be6a919614f3ecb4bfc71dc9db6b9b6b4b2e2305e9d2f429248": "【待校訂：分段翻譯】徵聘人員 2 為專案管理股提供社會專家 UGP 顧問人數: 2 月費:美元 2,500.00 合同期限: 9 月數",
-    "7c8580914c578aacb588fc1670429c125e72fb6b507cda60171c6d9ecc0dd5ee": "【待校訂：分段翻譯】訂立合同 DE 2 ESPECIALISTAS SOCIALES PARA LA UNIDAD GESTORA DEL PROYECTO  ( UGP )",
     "8a729c227ec71848fa06df86ad3b0ae7e64d32d61bbbbacf64733c07db21d960": "https://www.mined.gob.sv/2026/12/16/cc-20-2026-mineducyt-bcie/ https://www.comprasal.gob.sv/ 公共採購局-DCP,位於Alameda Juan Pablo II和Calle Guadalupe,總計劃,政府中心,A-1大樓,二級,薩爾瓦多聖薩爾瓦多",
     "c0231fd6fdc50cc6a77e52a566ec0633ff6acd195e345cdd7dc197d81f12d354": "採購用於財務報表和方案合規的多年度外部審計服務。",
     "c44bdf32fa5bc39d00e14ef0ede97fcd78383dffc2449d0e72bbdb94bd216a98": "2. 這次外部審計的目的是徵求審計人對財務報表是否按照可接受的財務報告框架的要求在所有重要方面編制的意見,並提供與財務報表有關的資料。 在《國際審計準則》範圍內對內部控制系統進行評估。",
@@ -1557,8 +1550,6 @@
     "e702f66b91790a97cdf2e88bcf95f4862e06191d29c102d7611968e78be13b77": "流域管理和監測技術員",
     "4af7a906cad4eed66a2e0df49e47904a893a294bfa364e74d5b19c6af87b6f9f": "向方案執行股(UEP)提供技術和業務支助,以監測和監測在流域領土內的Yojoa湖可持續恢復方案的行動,核查干預措施的實際進展和措施的遵守情況 以及職業健康和安全(SSO),包括該方案的SIEMAS計劃(附件IV )的後續行動和與當地行動者的協調,以確保實現該方案的各專案標,並在該方案的框架內及時編寫後續報告。 第2336.號貸款合同",
     "a0264ca6a9e214b253ea0fa42626a36663ba76f8aff08b4cd4f1749dd719ee91": "http://sicc.honducompras.gob.hn/HC/procesos/ProcesoHistorico.aspx?Id0=NQAAADgAAAAwAAAA-lNy67j0DF9E%3d&Id1=MQAAAA%3d%3d-OFoziWLXW%2fg%3d&Id2=SAAAAE4AAABEAAAALQAAADIAAAAwAAAAMgAAADYAAAAtAAAAMgAAADMAAAAzAAAANgAAAC0AAAAzAAAAOQAAADYAAAA4AAAAMQAAAC0AAABDAAAASQAAAA%3d%3d-%2fuYusdBJWSE%3d 辦公室 【待校訂：分段翻譯】專案協調員 OCP 國家森林保護和發展、保護區和野生生物研究所 ICF C. 住房、住房、住房和住房",
-    "2e62fb0a4ea593b6ce4aa61771676069f12942013ec289a64b51d6c26917842f": "【待校訂：分段翻譯】訂立合同 DE FIRMA AUDITORA EXTERNA PARA REALIZAR LA 審計 FINANCIERA 與 OPERATIVA DEL PROGRAMA MI NUEVA ESCUELA FINANCIADO MEDIANTE 窩 BCIE 2256 PARA LOS 歲數 2026 與 2027  –  SEGUNDO PROCESO",
-    "5e6e25e5c04a6b326d81edf6e9374946aa870b193adacad1b920e49ba3665428": "【待校訂：分段翻譯】CONTRATAR 至 UNA FIRMA AUDITORA EXTERNA PARA REALIZAR LA 審計 FINANCIERA 與 OPERATIVA DEL PROGRAMA MI NUEVA ESCUELA FINANCIADO MEDIANTE 窩 BCIE 2256 PARA LOS 歲數 2026 與 2027",
     "53abecbe3a8acefb227289e8644b60e7a1c427a6150f16264a27419c87f0911b": "https://www.bcie.org 公共採購局-DCP,位於阿拉梅達胡安·巴勃羅 II和卡列·瓜達盧佩,總計劃,政府中心,A-1大樓,二級,薩爾瓦多聖薩爾瓦多",
     "bf01b6b9c8caed346685a88369331aa3edafbc703c6db4654c3077996c6a612a": "採購專家",
     "9cb56af676af99cbf0e61788a21bb525b5a60e3d691abbaff562f8c1568978c7": "規劃、執行和監測Yojoa湖可持續恢復方案的購置和採購(2336號貸款合同),確保忠實遵守BCIE採購政策、適用於宏都拉斯的國家條例,以及 《方案業務手冊》為貸款資源資助的所有貨物、工程、服務和諮詢規定的程式。",

@@ -2,7 +2,7 @@
 import hashlib
 import json
 import re
-VERSION = "procurement-guard-v1"
+VERSION = "procurement-guard-v2"
 GLOSSARY = {
  "Banco Centroamericano de Integración Económica":"CABEI",
  "BCIE":"CABEI", "insecticidas":"殺蟲劑", "fungicidas":"殺菌劑",
@@ -49,6 +49,16 @@ GLOSSARY = {
  "project officer":"專案專員", "Belize":"貝里斯",
  "consultoría":"顧問服務", "adquisición de":"採購",
  "suministro de":"供應", "contratación de":"聘任",
+ "programa mi nueva escuela":"「Mi Nueva Escuela」計畫",
+ "mi nueva escuela":"Mi Nueva Escuela",
+ "firma auditora externa":"外部審計公司",
+ "auditoría financiera y operativa":"財務與營運審計",
+ "auditoria financiera y operativa":"財務與營運審計",
+ "segundo proceso":"第二次採購程序",
+ "préstamo":"貸款", "prestamo":"貸款",
+ "teleférico urbano":"都市纜車", "prefactibilidad":"預可行性",
+ "agendas y libretas personalizadas":"客製化行事曆與筆記本",
+ "mapa de procesos":"流程地圖",
 }
 PATTERN = re.compile(
  "|".join(re.escape(x) for x in sorted(GLOSSARY,key=len,reverse=True))
@@ -57,7 +67,43 @@ PATTERN = re.compile(
 TERMS = re.compile("|".join(re.escape(x) for x in sorted(GLOSSARY,key=len,reverse=True)),re.I)
 LOWER_GLOSSARY = {key.lower(): value for key, value in GLOSSARY.items()}
 PROTECTED = re.compile(r"https?://[^\s<>]+|[\w.+-]+@[\w.-]+\.[a-zA-Z]{2,}|\b[A-Z][A-Z0-9-]{1,}\b|\d[\d.,:/-]*")
+ACRONYMS = {
+ "BCIE","CABEI","UGP","UE","IDPP","INCOFER","SNIP","TOR","USD","SIEPAC",
+ "DCP","MINEDUCYT","APCA","LPI","OGP","PMO","EPR","FILEON","CCTV","II","III","IV",
+}
+def normalize_shouting(text):
+    """All-caps prose is not a string of acronyms.
+
+    BCIE sometimes publishes whole titles/summaries in uppercase. Without
+    this step PROTECTED masks every word as an identifier, the model can
+    only translate the few accented words left over, and the result is
+    Spanish prose with stray Chinese words. Lowercase shouting text first,
+    restoring known acronyms and alphanumeric codes.
+    """
+    letters = [c for c in text if c.isalpha()]
+    if len(letters) < 20:
+        return text
+    if sum(c.isupper() for c in letters) / len(letters) < 0.85:
+        return text
+    parts = re.split(r"(https?://[^\s<>]+|[\w.+-]+@[\w.-]+\.[a-zA-Z]{2,})", text)
+    output = []
+    for part in parts:
+        if re.match(r"https?://|[\w.+-]+@", part):
+            output.append(part)
+            continue
+        lowered = part.lower()
+        lowered = re.sub(
+            r"\b(?=[a-z0-9-]*\d)[a-z][a-z0-9-]{2,}\b",
+            lambda m: m.group().upper(), lowered)
+        for acronym in ACRONYMS:
+            lowered = re.sub(r"\b" + acronym.lower() + r"\b", acronym, lowered)
+        output.append(lowered)
+    result = "".join(output)
+    result = re.sub(r"(^\s*[a-záéíóúüñ])|([.!?]\s+[a-záéíóúüñ])",
+                    lambda m: m.group().upper(), result)
+    return result
 def protect(text):
+    text = normalize_shouting(text)
     matches = [(m.start(),m.end(),LOWER_GLOSSARY[m.group().lower()]) for m in TERMS.finditer(text)]
     for m in PROTECTED.finditer(text):
         if not any(a<=m.start()<b for a,b,_ in matches):
@@ -81,6 +127,13 @@ def issues(text):
     if re.search(r"ZXQ\d|917304",text): flags.append("保護標記殘留")
     if re.search(r"\b(?:adquisici[oó]n|contrataci[oó]n|fungicides|insecticidas|licitaci[oó]n)\b",text,re.I):
         flags.append("採購術語未完成翻譯")
+    spanish = re.findall(
+        r"\b(?:de|del|la|el|los|las|una|uno|para|con|por|mediante|"
+        r"financiera|operativa|programa|firma|externa|realizar)\b", text, re.I)
+    shouting = [w for w in re.findall(r"\b[A-ZÁÉÍÓÚÜÑ]{3,}\b", text)
+                if w not in ACRONYMS]
+    if len(spanish) >= 3 or len(shouting) >= 4:
+        flags.append("西文未完成翻譯")
     if not re.search(r"[\u3400-\u9fff]",text): flags.append("未產生中文")
     if re.search(r"(.{6,25})\1\1",text): flags.append("重複文字")
     return flags
