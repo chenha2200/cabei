@@ -24,7 +24,7 @@ const el = selector => {
 };
 el("#search").value = "";
 const stored = new Map();
-const exportCode = fs.readFileSync("public/projects/announcement-export.js", "utf8");
+const exportCode = fs.readFileSync("public/announcement-export.js", "utf8");
 const code = fs.readFileSync("public/institution-app.js", "utf8").replace(/initialize\(\);\s*$/, "");
 const ctx = vm.createContext({
   document: { querySelector: el, querySelectorAll: () => [] },
@@ -72,7 +72,7 @@ for (const item of data.opportunities) {
 
 const indexHtml = fs.readFileSync("public/index.html", "utf8");
 assert.ok(indexHtml.includes('id="export-announcements"'));
-assert.ok(indexHtml.indexOf("projects/announcement-export.js") < indexHtml.indexOf("app.js?v="));
+assert.ok(indexHtml.indexOf("announcement-export.js") < indexHtml.indexOf("institution-app.js?v="));
 const firstCard = run("cardTemplate(opportunities[0])");
 assert.ok(firstCard.indexOf("data-select-announcement") < firstCard.indexOf("data-watch"));
 assert.ok(firstCard.includes("選公告"));

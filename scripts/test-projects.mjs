@@ -6,8 +6,8 @@ const els=new Map();
 const el=s=>{if(!els.has(s))els.set(s,{value:s==="#fit"?"0":s==="#sort"?"fit":"all",textContent:"",innerHTML:"",insertedHTML:"",style:{},dataset:{},disabled:false,addEventListener(){},insertAdjacentHTML(position,html){this.insertedHTML+=html;},querySelector:()=>null,classList:{add(){},toggle(){},remove(){},contains:()=>false}});return els.get(s);};
 el("#search").value="";
 const stored=new Map();
-const exportCode=fs.readFileSync("public/projects/announcement-export.js","utf8");
-const code=fs.readFileSync("public/projects/app.js","utf8").replace(/initialize\(\);\s*$/,"");
+const exportCode=fs.readFileSync("public/announcement-export.js","utf8");
+const code=fs.readFileSync("public/projects/project-app.js","utf8").replace(/initialize\(\);\s*$/,"");
 const ctx=vm.createContext({document:{querySelector:el,querySelectorAll:()=>[]},localStorage:{getItem:key=>stored.get(key)||null,setItem:(key,value)=>stored.set(key,value)},console,Intl,Date,Set,TextEncoder,CSS:{escape:value=>String(value).replace(/"/g,'\\"')}});
 vm.runInContext(exportCode,ctx);
 vm.runInContext(code+"\nopportunities="+JSON.stringify(data.opportunities)+";taiwanCompanySuggestions="+JSON.stringify(data.taiwanCompanySuggestions)+";officialAttachments="+JSON.stringify(data.officialAttachments)+";",ctx);
@@ -48,7 +48,7 @@ for(const item of data.opportunities){
 }
 const indexHtml=fs.readFileSync("public/projects/index.html","utf8");
 assert.ok(indexHtml.includes('id="export-announcements"'));
-assert.ok(indexHtml.indexOf("announcement-export.js")<indexHtml.indexOf("app.js?v="));
+assert.ok(indexHtml.indexOf("announcement-export.js")<indexHtml.indexOf("project-app.js?v="));
 const firstCard=run("cardTemplate(opportunities[0])");
 assert.ok(firstCard.indexOf("data-select-announcement")<firstCard.indexOf("data-watch"));
 assert.ok(firstCard.includes("選公告"));
