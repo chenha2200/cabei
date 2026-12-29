@@ -37,7 +37,7 @@ function unique(values) { return [...new Set(values)].sort((a, b) => a.localeCom
 function daysUntil(iso) { return Math.max(0, Math.ceil((new Date(iso) - SNAPSHOT) / 86400000)); }
 function dateLabel(date) { return new Intl.DateTimeFormat("zh-TW", {year:"numeric", month:"2-digit", day:"2-digit"}).format(new Date(`${date}T12:00:00+08:00`)); }
 function taiwanDeadline(iso) { return new Intl.DateTimeFormat("zh-TW", {timeZone:"Asia/Taipei", year:"numeric", month:"2-digit", day:"2-digit", hour:"2-digit", minute:"2-digit", hour12:false}).format(new Date(iso)); }
-function utcDeadline(iso) { return iso.replace("T", " ").replace(":00Z", " UTC"); }
+function utcDeadline(iso) { return iso.replace("T", " ").replace(/:00\.000Z$/, " UTC").replace(/:00Z$/, " UTC"); }
 function detailUrl(item) { return `${SOURCE_BASE}/${item.id}?documentNumber=${encodeURIComponent(item.document)}`; }
 function escapeHTML(value) { return String(value).replace(/[&<>'"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","'":"&#39;",'"':"&quot;"}[c])); }
 function companiesFor(item) { return taiwanCompanySuggestions[item.id] || []; }

@@ -49,6 +49,7 @@ vm.runInContext(
 );
 const run = source => vm.runInContext(source, ctx);
 
+assert.equal(run('utcDeadline("2027-01-13T23:00:00.000Z")'), "2027-01-13 23:00 UTC");
 run("populateControls()");
 assert.equal(run("filteredData().length"), data.opportunities.length);
 el("#industry").value = data.opportunities[0].industry;
